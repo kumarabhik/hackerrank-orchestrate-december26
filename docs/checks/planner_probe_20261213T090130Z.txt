@@ -1,0 +1,10 @@
+clock (UTC): 2026-12-13T09:01:30Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+model is GPT-OSS (reasoning_effort sent): True; live calls today 63 of 200; run cap 3
+planner max_tokens 1500; attempts per case 1
+case      finish   in_tok out_tok parsed cache check
+case_01   stop       1542     429 True   False fallback: rationale is 342 characters (at most 300)
+case_02   stop       1691     123 True   False ok: accepted
+case_03   stop       1803     781 True   False fallback: evidence_refs[1].source_id 'secondary-report' is not in the context
+live calls: 3; 429 waits: 0; cut off or not parsed: []

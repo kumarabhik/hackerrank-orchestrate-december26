@@ -1,0 +1,38 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# Runtime data written by the agent: usage log and LLM cache (code/traces/, code/cache/)
+code/traces/
+code/cache/
+
+# Secrets (keys come from environment variables only)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Submission artifacts and the development log (AGENTS.md: keep out of version control)
+log.txt
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+submission-stage/
+
+# Local tooling output
+docs/graph/
+
+# Quarantined files holding an account identifier (E76, D16); never packaged or committed
+docs/checks/quarantine/
+
+# Copies of generated submission files (AGENTS.md: keep submission files out of version control)
+docs/checks/old_zips/
+docs/checks/output_partial_*.csv

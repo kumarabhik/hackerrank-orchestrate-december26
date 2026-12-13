@@ -1,0 +1,9 @@
+clock (UTC): 2026-12-12T18:47:07Z
+ported extractor: 20 requirements in 20 requests; finalise.py: 20 in 20; identical: True
+text or mixed requirements in the scored file: 11 in 11 requests
+-- python -B code/main.py with GROQ_API_KEY and OPENAI_API_KEY removed from the environment
+exit code: 2
+stdout: (empty)
+stderr: STOPPED: GROQ_API_KEY is not set, and 11 requests have 11 text or mixed creative requirements ({'mixed': 6, 'text': 5}). Without the key the creative gate marks those ads unknown and excludes them by rule, so the plans would be wrong. No output was written. Set GROQ_API_KEY as an environment variable and run again.
+files added at the repo root: []; output.csv exists: False
+GUARD CHECK: PASS

@@ -1,0 +1,6 @@
+case_01 ab-test_01 (cost per outcome, uninstall %): code [(6, 12), (9, 4)]; worked finding: video $6 and 12%, text $9 and 4% -> match
+case_34 video-segment_473 (window, clicks, starts, per 100): code ('00:04–00:07.8', 29, 549, 5.28); worked reference 00:04–00:07.8, rationale '29 CTA clicks across 549 starts ... (5.28 per 100)' -> match
+case_636 test (estimated cost, available, fits): code (50, 60, True) (S4 ok, cache); worked (50, 60, True) -> match
+case_637 test (estimated cost, available, fits): code None (S4 failed); worked (50, 30, False) -> MISMATCH
+evaluator on the 37 sample rows (deterministic writer, no planner text): PASS 19, PENDING 18, WARN 0, FAIL 0
+code numbers match the worked samples: False

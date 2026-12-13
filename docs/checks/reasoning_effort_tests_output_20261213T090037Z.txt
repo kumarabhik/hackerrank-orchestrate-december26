@@ -1,0 +1,15 @@
+test_cache_key_changes_only_with_extras (test_reasoning_effort.ReasoningEffort.test_cache_key_changes_only_with_extras) ... ok
+test_caller_cannot_choose_another_value (test_reasoning_effort.ReasoningEffort.test_caller_cannot_choose_another_value) ... ok
+test_finish_reason_is_returned (test_reasoning_effort.ReasoningEffort.test_finish_reason_is_returned) ... ok
+test_gpt_oss_gets_low (test_reasoning_effort.ReasoningEffort.test_gpt_oss_gets_low) ... ok
+test_vision_and_other_models_do_not (test_reasoning_effort.ReasoningEffort.test_vision_and_other_models_do_not) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.127s
+
+OK
+
+  openai/gpt-oss-120b -> reasoning_effort='low'
+
+  openai/gpt-oss-20b -> reasoning_effort='low'
+  vision -> False; other model -> False; GPT-OSS without the flag -> False

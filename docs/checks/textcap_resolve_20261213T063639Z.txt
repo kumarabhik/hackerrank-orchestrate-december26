@@ -1,0 +1,40 @@
+clock (UTC): 2026-12-13T06:36:39Z; scipy 1.17.1
+
+== STEP 7. Re-solve all 500 scored requests
+plans changed vs docs/checks/plans_after_fixA.json: 9 ['case_82', 'case_207', 'case_221', 'case_332', 'case_333', 'case_375', 'case_392', 'case_416', 'case_523']
+   case_id      cap  before  after  covered-ad spend after  result
+   case_82      110     125    110  changed  at or below the cap  (was over)
+   case_143     145     145    145  same     at or below the cap
+   case_165     125     125    125  same     at or below the cap
+   case_207     105     120    105  changed  at or below the cap  (was over)
+   case_221     115     130    115  changed  at or below the cap  (was over)
+   case_264     140     140    140  same     at or below the cap
+   case_332     105     120    105  changed  at or below the cap  (was over)
+   case_333     135     150    135  changed  at or below the cap  (was over)
+   case_375     130     145    130  changed  at or below the cap  (was over)
+   case_383     120     120    120  same     at or below the cap
+   case_386     140     140    140  same     at or below the cap
+   case_392     125     140    125  changed  at or below the cap  (was over)
+   case_401     120     120    120  same     at or below the cap
+   case_416     125     140    125  changed  at or below the cap  (was over)
+   case_495     120     120    120  same     at or below the cap
+   case_500     130     130    130  same     at or below the cap
+   case_515     150     150    150  same     at or below the cap
+   case_523     105     120    105  changed  at or below the cap  (was over)
+requests with a shared cap: 18; were over before: 9 ['case_82', 'case_207', 'case_221', 'case_332', 'case_333', 'case_375', 'case_392', 'case_416', 'case_523']; all at or below the cap now: True
+changed plans outside the capped requests: []
+
+== STEP 8. Solver status of every solve (objective solve and tie-order solve per request)
+solves: 978; statuses: {(0, 'Optimization terminated successfully'): 978}
+non-optimal solves: 0 []
+requests solved by the alternatives MILP (status checked inside it, raises on non-optimal): 9
+
+== STEP 9. The 37 samples
+sample allocations: 37/37 []
+samples with a shared cap (so this rule is not exercised by the samples): 0
+
+== STEP 10. Determinism
+requests that differ between run 1 and run 2: 0 []
+
+saved: docs/checks/plans_after_textcap_20261213T063639Z.json
+TEXT-CAP RESOLVE: PASS

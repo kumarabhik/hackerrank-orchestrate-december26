@@ -1,0 +1,7 @@
+clock (UTC): 2026-12-13T05:44:29Z
+scored requests: 500
+text search finds: 193 requests; by kind: {'price': 40, 'per-ad value': 6, 'test': 185}
+detector fires on: 281 requests
+found by the text search and fired by the detector: 193
+MISSES (text search finds, detector does not fire): 0
+misses by kind: {}

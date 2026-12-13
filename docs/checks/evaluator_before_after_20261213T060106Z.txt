@@ -1,0 +1,9 @@
+clock (UTC): 2026-12-13T06:01:06Z
+samples BEFORE (recorded, evaluator_label_diff_20261213T052011Z.txt): PASS 23, PENDING 14, WARN 0, FAIL 0
+samples AFTER  (fresh, sample_writer_20261213T060042Z.csv): PASS 23, PENDING 14, WARN 0, FAIL 0
+drafts written: draft_scored_before_20261213T060106Z.csv, draft_scored_after_20261213T060106Z.csv (500 rows each)
+scored BEFORE (no shared-cap constraint): PASS 208, PENDING 289, WARN 2, FAIL 1
+scored AFTER  (shared caps as hard constraints): PASS 208, PENDING 289, WARN 2, FAIL 1
+verdict changes on the scored set: 0
+scored FAIL verdicts after: 1 ['case_597']
+   case_597: ad_09/scope_642 primary.value None vs 0

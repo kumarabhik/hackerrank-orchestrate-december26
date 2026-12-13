@@ -1,0 +1,38 @@
+clock (UTC): 2026-12-12T18:45:27Z
+GROQ_API_KEY set: False (value never read or printed here)
+gate status: gate skipped: no GROQ_API_KEY
+gate skipped: no GROQ_API_KEY
+requests with a creative requirement: 20 (scored 20, sample 0)
+requirements: 20; by type: {'visual': 9, 'mixed': 6, 'text': 5}
+(request, ad) pairs: 40; pairs with a text or mixed requirement: 22
+verdicts: {'unknown': 40}; gate decisions: {'excluded_for_review': 40}
+live calls: 0; cache hits: 0; quote rejections: 0
+gate-free plans equal docs/checks/plans_after_fixA.json for all 500 scored requests: True
+scored plans that change vs the gate-free plans: 20 ['case_61', 'case_64', 'case_132', 'case_157', 'case_171', 'case_242', 'case_257', 'case_267', 'case_276', 'case_304', 'case_326', 'case_407', 'case_451', 'case_452', 'case_516', 'case_572', 'case_581', 'case_595', 'case_599', 'case_610']
+   case_61: gate-free [('ad_63', 'scope_1087', 140.0)] -> gated [] unallocated 140.0
+   case_64: gate-free [('ad_131', 'scope_1089', 120.0)] -> gated [] unallocated 120.0
+   case_132: gate-free [('ad_09', 'scope_1127', 125.0)] -> gated [] unallocated 125.0
+   case_157: gate-free [('ad_97', 'scope_1141', 130.0)] -> gated [] unallocated 130.0
+   case_171: gate-free [('ad_67', 'scope_1151', 145.0)] -> gated [] unallocated 145.0
+   case_242: gate-free [('ad_97', 'scope_1188', 130.0)] -> gated [] unallocated 130.0
+   case_257: gate-free [('ad_63', 'scope_1192', 140.0)] -> gated [] unallocated 140.0
+   case_267: gate-free [('ad_46', 'scope_1194', 120.0)] -> gated [] unallocated 120.0
+   case_276: gate-free [('ad_46', 'scope_1204', 120.0)] -> gated [] unallocated 120.0
+   case_304: gate-free [('ad_123', 'scope_1227', 155.0)] -> gated [] unallocated 155.0
+   case_326: gate-free [('ad_58', 'scope_1240', 135.0)] -> gated [] unallocated 135.0
+   case_407: gate-free [('ad_50', 'scope_1279', 125.0)] -> gated [] unallocated 125.0
+   case_451: gate-free [('ad_50', 'scope_1294', 125.0)] -> gated [] unallocated 125.0
+   case_452: gate-free [('ad_71', 'scope_1296', 150.0)] -> gated [] unallocated 150.0
+   case_516: gate-free [('ad_09', 'scope_1325', 125.0)] -> gated [] unallocated 125.0
+   case_572: gate-free [('ad_131', 'scope_1337', 120.0)] -> gated [] unallocated 120.0
+   case_581: gate-free [('ad_67', 'scope_1344', 145.0)] -> gated [] unallocated 145.0
+   case_595: gate-free [('ad_71', 'scope_1355', 150.0)] -> gated [] unallocated 150.0
+   case_599: gate-free [('ad_58', 'scope_1358', 135.0)] -> gated [] unallocated 135.0
+   case_610: gate-free [('ad_123', 'scope_1369', 155.0)] -> gated [] unallocated 155.0
+scored requests left with no allocation (gated): 22 ['case_61', 'case_64', 'case_132', 'case_157', 'case_171', 'case_242', 'case_257', 'case_267', 'case_276', 'case_304', 'case_326', 'case_407', 'case_429', 'case_451', 'case_452', 'case_470', 'case_516', 'case_572', 'case_581', 'case_595', 'case_599', 'case_610']
+   of which already empty without the gate: 2 ['case_429', 'case_470']
+sample matches (gated): 37 of 37
+
+WARNING: the final 500-row run must not happen in this state. With no GROQ_API_KEY every text and mixed
+requirement is unknown, so the gate excludes those ads from funding by rule, not by judgement. The run entry
+point (code/main.py) refuses to run in this state.

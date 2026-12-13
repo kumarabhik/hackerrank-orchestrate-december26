@@ -1,0 +1,7 @@
+pre-flight passed: {'groq_key_set': True, 'text_or_mixed_requirements': 11, 'requests_affected': 11, 'by_type': {'mixed': 6, 'text': 5}, 'saved_verdicts_cover_all': True}
+rows 500; ids match the scored file True; header exact True
+text: LLM 11, template 489
+validator failures: 0 {}
+evaluator: PASS 101, PENDING 382, WARN 17, FAIL 0
+written: code/evaluation/evaluation.md (500 verdicts); traces code/traces/runs/run_20261213T115021Z
+written: output.csv (500 rows)

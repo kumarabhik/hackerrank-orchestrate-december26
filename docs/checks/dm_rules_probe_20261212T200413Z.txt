@@ -1,0 +1,32 @@
+clock (UTC): 2026-12-12T20:04:13Z
+ 270  eligible table rows
+   4  has spend_usd/qualifying_outcomes: False | ps=confirmed
+ 266  has spend_usd/qualifying_outcomes: True | ps=confirmed
+   4  key order ('ad_variant_id', 'scope', 'primary', 'secondary')
+ 266  key order ('ad_variant_id', 'scope', 'spend_usd', 'qualifying_outcomes', 'primary', 'secondary')
+ 270  limit == float(secondary_limit_pct)
+ 270  meets_limit agrees
+ 270  operator == request
+ 266  primary key order ('name', 'unit', 'value', 'status')
+   4  primary key order ('name', 'value', 'unit', 'status')
+ 244  primary name | objective cost_per_outcome -> cost_per_outcome (USD)
+  10  primary name | objective max_confirmed_outcomes -> max_confirmed_outcomes (count)
+  16  primary name | objective net_value -> net_value (USD)
+ 270  primary status agrees
+ 270  primary value agrees
+ 266  qualifying_outcomes agrees
+  37  reported == eligible set
+ 270  reported rows
+   4  secondary key order ('name', 'unit', 'value', 'numerator', 'denominator', 'status', 'limit', 'operator', 'meets_limit')
+ 262  secondary key order ('name', 'unit', 'value', 'status', 'limit', 'operator', 'meets_limit')
+   4  secondary key order ('name', 'value', 'unit', 'status', 'operator', 'limit', 'meets_limit')
+ 270  secondary name == request secondary_metric
+ 270  secondary status agrees
+ 270  secondary unit percent
+ 270  secondary value agrees
+ 266  spend_usd agrees
+row order agreement (samples whose metric rows follow this order exactly, of 37):
+     6  table order
+    36  first delivery (date, id)
+     7  first delivery id number
+rows without spend_usd/qualifying_outcomes: [('case_01', 'ad_13', 'scope_110', 'confirmed', 12), ('case_01', 'ad_12', 'scope_110', 'confirmed', 8), ('case_01', 'ad_13', 'scope_29', 'confirmed', 15), ('case_01', 'ad_12', 'scope_29', 'confirmed', 9)]

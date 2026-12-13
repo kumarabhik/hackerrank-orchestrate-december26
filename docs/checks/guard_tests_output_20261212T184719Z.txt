@@ -1,0 +1,13 @@
+test_key_set_passes (test_guard.Guard.test_key_set_passes) ... ok
+test_message_never_contains_the_key (test_guard.Guard.test_message_never_contains_the_key) ... ok
+test_no_key_and_text_requirement_stops (test_guard.Guard.test_no_key_and_text_requirement_stops) ... ok
+test_visual_only_does_not_need_the_key (test_guard.Guard.test_visual_only_does_not_need_the_key) ... ok
+test_main_stops_without_key_and_writes_nothing (test_guard.MainEntryPoint.test_main_stops_without_key_and_writes_nothing) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.219s
+
+OK
+
+  exit=2
+  stderr: STOPPED: GROQ_API_KEY is not set, and 11 requests have 11 text or mixed creative requirements ({'mixed': 6, 'text': 5}). Without the key the creative gate marks those ads unknown and excludes them by rule, so the plans would be wrong. No output was written. Set GROQ_API_KEY as an environment variable and run again.

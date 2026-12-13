@@ -1,0 +1,20 @@
+clock (UTC): 2026-12-13T05:42:58Z
+case_82   as_of 2026-10-06 text caps [('2026-09-29', '133'), ('2026-10-05', '110')] -> in force 110.0; budget 125; planned total 125; funded scopes and max_spend {'scope_1381': 125.0, 'scope_1382': 125.0}; OVER THE TEXT CAP
+case_143  as_of 2026-02-04 text caps [('2026-01-28', '153'), ('2026-02-03', '145')] -> in force 145.0; budget 145; planned total 145; funded scopes and max_spend {'scope_1385': 110.0, 'scope_1386': 90.0}; within
+case_165  as_of 2026-10-06 text caps [('2026-09-29', '133'), ('2026-10-05', '125')] -> in force 125.0; budget 125; planned total 125; funded scopes and max_spend {'scope_1388': 125.0, 'scope_1389': 125.0}; within
+case_207  as_of 2026-08-25 text caps [('2026-08-18', '128'), ('2026-08-24', '105')] -> in force 105.0; budget 120; planned total 120; funded scopes and max_spend {'scope_1394': 105.0, 'scope_1395': 85.0}; OVER THE TEXT CAP
+case_221  as_of 2026-11-11 text caps [('2026-11-04', '138'), ('2026-11-10', '115')] -> in force 115.0; budget 130; planned total 130; funded scopes and max_spend {'scope_1396': 90.0, 'scope_1397': 75.0}; OVER THE TEXT CAP
+case_264  as_of 2026-02-18 text caps [('2026-02-11', '148'), ('2026-02-17', '140')] -> in force 140.0; budget 140; planned total 140; funded scopes and max_spend {'scope_1400': 115.0, 'scope_1401': 140.0}; within
+case_332  as_of 2026-08-19 text caps [('2026-08-12', '128'), ('2026-08-18', '105')] -> in force 105.0; budget 120; planned total 120; funded scopes and max_spend {'scope_1411': 120.0, 'scope_1412': 85.0}; OVER THE TEXT CAP
+case_333  as_of 2026-05-19 text caps [('2026-05-12', '158'), ('2026-05-18', '135')] -> in force 135.0; budget 150; planned total 150; funded scopes and max_spend {'scope_1413': None, 'scope_1414': 150.0}; OVER THE TEXT CAP
+case_375  as_of 2026-02-04 text caps [('2026-01-28', '153'), ('2026-02-03', '130')] -> in force 130.0; budget 145; planned total 145; funded scopes and max_spend {'scope_1415': 110.0, 'scope_1416': 90.0}; OVER THE TEXT CAP
+case_383  as_of 2026-11-17 text caps [('2026-11-10', '128'), ('2026-11-16', '120')] -> in force 120.0; budget 120; planned total 120; funded scopes and max_spend {'scope_1417': 120.0, 'scope_1418': 120.0}; within
+case_386  as_of 2026-10-21 text caps [('2026-10-14', '148'), ('2026-10-20', '140')] -> in force 140.0; budget 140; planned total 140; funded scopes and max_spend {'scope_1419': None, 'scope_1420': None}; within
+case_392  as_of 2026-02-18 text caps [('2026-02-11', '148'), ('2026-02-17', '125')] -> in force 125.0; budget 140; planned total 140; funded scopes and max_spend {'scope_1421': 115.0, 'scope_1422': 140.0}; OVER THE TEXT CAP
+case_401  as_of 2026-08-19 text caps [('2026-08-12', '128'), ('2026-08-18', '120')] -> in force 120.0; budget 120; planned total 120; funded scopes and max_spend {'scope_1423': 120.0, 'scope_1424': 85.0}; within
+case_416  as_of 2026-10-21 text caps [('2026-10-14', '148'), ('2026-10-20', '125')] -> in force 125.0; budget 140; planned total 140; funded scopes and max_spend {'scope_1429': None, 'scope_1430': None}; OVER THE TEXT CAP
+case_495  as_of 2026-08-25 text caps [('2026-08-18', '128'), ('2026-08-24', '120')] -> in force 120.0; budget 120; planned total 120; funded scopes and max_spend {'scope_1433': 105.0, 'scope_1434': 85.0}; within
+case_500  as_of 2026-11-11 text caps [('2026-11-04', '138'), ('2026-11-10', '130')] -> in force 130.0; budget 130; planned total 130; funded scopes and max_spend {'scope_1435': 90.0, 'scope_1436': 75.0}; within
+case_515  as_of 2026-05-19 text caps [('2026-05-12', '158'), ('2026-05-18', '150')] -> in force 150.0; budget 150; planned total 150; funded scopes and max_spend {'scope_1437': None, 'scope_1438': 150.0}; within
+case_523  as_of 2026-11-17 text caps [('2026-11-10', '128'), ('2026-11-16', '105')] -> in force 105.0; budget 120; planned total 120; funded scopes and max_spend {'scope_1439': 120.0, 'scope_1440': 120.0}; OVER THE TEXT CAP
+requests with a shared cap in the question: 18; plans over the cap in force at as_of: 9

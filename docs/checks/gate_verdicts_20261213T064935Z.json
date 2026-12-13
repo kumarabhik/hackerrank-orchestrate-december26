@@ -1,0 +1,202 @@
+[
+ {
+  "case_id": "case_61",
+  "ad_id": "ad_64",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_61",
+  "ad_id": "ad_63",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_64",
+  "ad_id": "ad_132",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_64",
+  "ad_id": "ad_131",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_132",
+  "ad_id": "ad_09",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_132",
+  "ad_id": "ad_11",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_157",
+  "ad_id": "ad_97",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_157",
+  "ad_id": "ad_98",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_171",
+  "ad_id": "ad_68",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_171",
+  "ad_id": "ad_67",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_242",
+  "ad_id": "ad_97",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_242",
+  "ad_id": "ad_98",
+  "verdict": "fail"
+ },
+ {
+  "case_id": "case_257",
+  "ad_id": "ad_63",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_257",
+  "ad_id": "ad_64",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_267",
+  "ad_id": "ad_47",
+  "verdict": "pass"
+ },
+ {
+  "case_id": "case_267",
+  "ad_id": "ad_46",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_276",
+  "ad_id": "ad_46",
+  "verdict": "pass"
+ },
+ {
+  "case_id": "case_276",
+  "ad_id": "ad_47",
+  "verdict": "pass"
+ },
+ {
+  "case_id": "case_304",
+  "ad_id": "ad_124",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_304",
+  "ad_id": "ad_123",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_326",
+  "ad_id": "ad_61",
+  "verdict": "pass"
+ },
+ {
+  "case_id": "case_326",
+  "ad_id": "ad_58",
+  "verdict": "fail"
+ },
+ {
+  "case_id": "case_407",
+  "ad_id": "ad_51",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_407",
+  "ad_id": "ad_50",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_451",
+  "ad_id": "ad_50",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_451",
+  "ad_id": "ad_51",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_452",
+  "ad_id": "ad_72",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_452",
+  "ad_id": "ad_71",
+  "verdict": "fail"
+ },
+ {
+  "case_id": "case_516",
+  "ad_id": "ad_11",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_516",
+  "ad_id": "ad_09",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_572",
+  "ad_id": "ad_131",
+  "verdict": "pass"
+ },
+ {
+  "case_id": "case_572",
+  "ad_id": "ad_132",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_581",
+  "ad_id": "ad_67",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_581",
+  "ad_id": "ad_68",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_595",
+  "ad_id": "ad_71",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_595",
+  "ad_id": "ad_72",
+  "verdict": "fail"
+ },
+ {
+  "case_id": "case_599",
+  "ad_id": "ad_58",
+  "verdict": "pass"
+ },
+ {
+  "case_id": "case_599",
+  "ad_id": "ad_61",
+  "verdict": "fail"
+ },
+ {
+  "case_id": "case_610",
+  "ad_id": "ad_123",
+  "verdict": "unknown"
+ },
+ {
+  "case_id": "case_610",
+  "ad_id": "ad_124",
+  "verdict": "unknown"
+ }
+]

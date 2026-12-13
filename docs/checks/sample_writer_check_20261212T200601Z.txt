@@ -1,0 +1,14 @@
+clock (UTC): 2026-12-12T20:06:01Z
+wrote 37 rows to docs/checks/sample_writer_20261212T200601Z.csv
+allocations_json ok: 37
+unallocated_budget_usd ok: 37
+metric rows compared: 270
+metric rows equal on every sample field: 266
+MISMATCHES in solver-producible fields: 4
+   ('case_636', "decision_metrics ('ad_139', 'scope_327')", ['secondary.numerator', 'secondary.denominator'], '')
+   ('case_636', "decision_metrics ('ad_142', 'scope_327')", ['secondary.numerator', 'secondary.denominator'], '')
+   ('case_637', "decision_metrics ('ad_139', 'scope_328')", ['secondary.numerator', 'secondary.denominator'], '')
+   ('case_637', "decision_metrics ('ad_142', 'scope_328')", ['secondary.numerator', 'secondary.denominator'], '')
+row order differs from the sample (ordering is not a content field): 1 ['case_02']
+fields we write that a sample row does not carry (not mismatches): {'qualifying_outcomes': 4, 'spend_usd': 4}
+SAMPLE WRITER CHECK: FAIL

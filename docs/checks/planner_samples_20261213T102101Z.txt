@@ -1,0 +1,28 @@
+clock (UTC): 2026-12-13T10:21:01Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+daily cap 200 (default); live calls today so far 121; left today 79; pacing 30/min (default)
+gate verdicts: gate_verdicts_20261213T064935Z.json (0 sample pairs)
+token pacing: 8000 tokens per minute (GROQ_TPM default); planner max_tokens 1500
+live-call cap for this run: 6 (S4 0, planner 6); planner attempts per case: 3 (a 429 is waited out and does not count)
+   case_01   s4=ok(cache) planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['I13 the question asks for a test, but comparisons has no proposed test']]
+   case_06   s4=no_signal planner=fallback attempts=3 live=3 finish=['stop', 'stop', 'stop'] reasons=[['numbers not in the context, the request or the derived list: [37, 105]'], ['numbers not in the context, the request or the derived list: [4.11, 4.53]'], ['numbers not in the context, the request or the derived list: [37, 105]']]
+
+live calls: S4 0, planner 5, total 5 (cap 6); S4: {'requests': 2, 'with_signal': 1, 'ok': 1, 'failed': [], 'live_calls': 0, 'cache_hits': 1, 'rejected_values': 0}
+429 waits: 0 (seconds requested []); token-window waits: 4 (total 174.0 s)
+planner cache hits: 0
+attempts: 5; finish reason length: 0 (cases []); parse failures: 0; rationale-length retries: 0; evidence refs dropped for unknown ids: 0
+planner status: {'ok': 1, 'fallback': 1}; failed cases (three-failure rule): []; fallbacks: ['case_06']
+decision cells unchanged vs the writer row: 2/2
+validator I1-I11 failures: 0 {}
+evaluator verdicts: {'PENDING': 1, 'PASS': 1}
+sample allocations: 2/2
+   comparisons | analyzed: 1
+   comparisons | proposed: 1
+   comparisons_json | worked empty, we have: 0
+   comparisons_json | worked has, we do not: 0
+   comparisons_json | worked has, we have: 1
+   creative_recommendations_json | worked empty, we have: 0
+   creative_recommendations_json | worked has, we do not: 1
+   creative_recommendations_json | worked has, we have: 0
+rows written: planner_samples_20261213T102101Z.csv; traces: code/traces/runs/20261213T102101Z (2 files)

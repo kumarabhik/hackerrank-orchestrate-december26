@@ -1,0 +1,26 @@
+# python -I code/providers/test_providers.py   (Python 3.11.9, run 2026-12-12T16:02:06Z, no network, fake client)
+test_live_call_cap_refuses_extra_calls (__main__.Behaviour.test_live_call_cap_refuses_extra_calls) ... ok
+test_no_retry_on_auth_or_bad_request_and_key_redacted (__main__.Behaviour.test_no_retry_on_auth_or_bad_request_and_key_redacted) ... ok
+test_retry_on_429_then_success (__main__.Behaviour.test_retry_on_429_then_success) ... ok
+test_retry_stops_after_4_attempts (__main__.Behaviour.test_retry_stops_after_4_attempts) ... ok
+test_usage_and_cache_hit (__main__.Behaviour.test_usage_and_cache_hit) ... ok
+test_usage_log_has_no_prompt_or_response_text (__main__.Behaviour.test_usage_log_has_no_prompt_or_response_text) ... ok
+test_vision_sends_base64_data_url (__main__.Behaviour.test_vision_sends_base64_data_url) ... ok
+test_model_changes_key (__main__.T1CacheKey.test_model_changes_key) ... ok
+test_one_image_byte_changes_key (__main__.T1CacheKey.test_one_image_byte_changes_key) ... ok
+test_provider_max_tokens_system_user_change_key (__main__.T1CacheKey.test_provider_max_tokens_system_user_change_key) ... ok
+test_same_inputs_same_key (__main__.T1CacheKey.test_same_inputs_same_key) ... ok
+test_temperature_changes_key (__main__.T1CacheKey.test_temperature_changes_key) ... ok
+test_groq_base_url_and_key_from_env (__main__.T2Guards.test_groq_base_url_and_key_from_env) ... ok
+test_missing_groq_key_names_variable (__main__.T2Guards.test_missing_groq_key_names_variable) ... ok
+test_missing_openai_key_names_variable (__main__.T2Guards.test_missing_openai_key_names_variable) ... ok
+test_non_vision_model_refused_before_any_call (__main__.T2Guards.test_non_vision_model_refused_before_any_call) ... ok
+test_openai_uses_library_default_base_url (__main__.T2Guards.test_openai_uses_library_default_base_url) ... ok
+test_unlisted_and_placeholder_models_refused (__main__.T2Guards.test_unlisted_and_placeholder_models_refused) ... ok
+test_vision_guard_runs_even_without_key (__main__.T2Guards.test_vision_guard_runs_even_without_key) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.266s
+
+OK
+exit=0

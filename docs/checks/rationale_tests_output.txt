@@ -1,0 +1,14 @@
+test_capped_scope_is_never_flagged (test_rationale.Rationale.test_capped_scope_is_never_flagged) ... ok
+test_equal_to_history_is_not_flagged (test_rationale.Rationale.test_equal_to_history_is_not_flagged) ... ok
+test_flagged_row_gets_the_flag_text (test_rationale.Rationale.test_flagged_row_gets_the_flag_text) ... ok
+test_no_history_is_not_flagged (test_rationale.Rationale.test_no_history_is_not_flagged) ... ok
+test_unflagged_row_has_no_flag (test_rationale.Rationale.test_unflagged_row_has_no_flag) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+flagged:    Funded $160 to ad_127 in scope_352; funded above observed historical spend.
+
+unflagged:  Funded $100 to ad_01 in scope_1.

@@ -1,0 +1,14 @@
+{
+  "_comment": "Model names are configuration, not code. Every entry below is a PLACEHOLDER: replace 'name' with a model id the provider's list_models() reports, set 'placeholder' to false, and set 'vision' to true only after confirming the model accepts images. A placeholder model is refused before any call.",
+  "groq": {
+    "models": [
+      {"name": "REPLACE_WITH_GROQ_TEXT_MODEL", "roles": ["text"], "vision": false, "placeholder": true},
+      {"name": "REPLACE_WITH_GROQ_VISION_MODEL", "roles": ["vision"], "vision": false, "placeholder": true}
+    ]
+  },
+  "openai": {
+    "models": [
+      {"name": "REPLACE_WITH_OPENAI_TEXT_MODEL", "roles": ["text"], "vision": false, "placeholder": true}
+    ]
+  }
+}

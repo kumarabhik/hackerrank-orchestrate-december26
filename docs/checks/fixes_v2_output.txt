@@ -1,0 +1,168 @@
+
+==============================================================================
+0. code/solver reproduces the decisions.py MILP when indivisible rows are off
+==============================================================================
+scored plans differing from decisions.py BASE (pipeline behind decisions_output.txt): 0 []
+
+==============================================================================
+1a. Rows whose date-selected limit reason says 'no partial placement' or 'indivisible'
+==============================================================================
+  case_54   ad_41   scope_336   ad-limit_713   booking=$150 ad_cap_in_table=150.0 matched='indivisible booking'
+  case_54   ad_42   scope_336   ad-limit_715   booking=$71 ad_cap_in_table=71.0 matched='indivisible booking'
+  case_63   ad_28   scope_345   ad-limit_707   booking=$131 ad_cap_in_table=131.0 matched='indivisible booking'
+  case_63   ad_29   scope_345   ad-limit_709   booking=$62 ad_cap_in_table=62.0 matched='indivisible booking'
+  case_197  ad_75   scope_417   ad-limit_725   booking=$69 ad_cap_in_table=69.0 matched='indivisible booking'
+  case_197  ad_76   scope_417   ad-limit_727   booking=$142 ad_cap_in_table=142.0 matched='indivisible booking'
+  case_247  ad_131  scope_451   ad-limit_731   booking=$53 ad_cap_in_table=53.0 matched='indivisible booking'
+  case_247  ad_132  scope_451   ad-limit_733   booking=$107 ad_cap_in_table=107.0 matched='indivisible booking'
+  case_307  ad_41   scope_480   ad-limit_716   booking=$75 ad_cap_in_table=75.0 matched='indivisible booking'
+  case_307  ad_42   scope_480   ad-limit_718   booking=$151 ad_cap_in_table=151.0 matched='indivisible booking'
+  case_308  ad_131  scope_482   ad-limit_734   booking=$112 ad_cap_in_table=112.0 matched='indivisible booking'
+  case_308  ad_132  scope_482   ad-limit_736   booking=$55 ad_cap_in_table=55.0 matched='indivisible booking'
+  case_440  ad_28   scope_556   ad-limit_710   booking=$65 ad_cap_in_table=65.0 matched='indivisible booking'
+  case_440  ad_29   scope_556   ad-limit_712   booking=$138 ad_cap_in_table=138.0 matched='indivisible booking'
+  case_477  ad_12   scope_568   ad-limit_719   booking=$116 ad_cap_in_table=116.0 matched='indivisible booking'
+  case_477  ad_13   scope_568   ad-limit_721   booking=$57 ad_cap_in_table=57.0 matched='indivisible booking'
+  case_520  ad_12   scope_596   ad-limit_722   booking=$60 ad_cap_in_table=60.0 matched='indivisible booking'
+  case_520  ad_13   scope_596   ad-limit_724   booking=$123 ad_cap_in_table=123.0 matched='indivisible booking'
+  case_586  ad_75   scope_638   ad-limit_728   booking=$139 ad_cap_in_table=139.0 matched='indivisible booking'
+  case_586  ad_76   scope_638   ad-limit_730   booking=$73 ad_cap_in_table=73.0 matched='indivisible booking'
+rows: 20 in 10 requests (scored 10, sample 0)
+matched phrases: {'indivisible booking': 20}
+rows where booking amount != ad cap used by the solver: 0
+example reason (ad-limit_713): Signed indivisible booking for the next flight: $150 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.
+
+==============================================================================
+1c. Re-solve all 500 with all-or-nothing rows (ungated, as in decisions_output.txt)
+==============================================================================
+plans booking a partial amount of an indivisible row: before (decisions.py BASE) 10; after 0
+scored plans changed vs decisions.py BASE: 10 ['case_54', 'case_63', 'case_197', 'case_247', 'case_307', 'case_308', 'case_440', 'case_477', 'case_520', 'case_586']
+   case_54: before [('ad_41', 'scope_336', 89.0), ('ad_42', 'scope_336', 71.0)] un=0.0 -> after [('ad_41', 'scope_336', 150.0)] un=10.0
+   case_63: before [('ad_28', 'scope_345', 83.0), ('ad_29', 'scope_345', 62.0)] un=0.0 -> after [('ad_28', 'scope_345', 131.0)] un=14.0
+   case_197: before [('ad_75', 'scope_417', 69.0), ('ad_76', 'scope_417', 86.0)] un=0.0 -> after [('ad_76', 'scope_417', 142.0)] un=13.0
+   case_247: before [('ad_131', 'scope_451', 53.0), ('ad_132', 'scope_451', 67.0)] un=0.0 -> after [('ad_132', 'scope_451', 107.0)] un=13.0
+   case_307: before [('ad_41', 'scope_480', 75.0), ('ad_42', 'scope_480', 85.0)] un=0.0 -> after [('ad_42', 'scope_480', 151.0)] un=9.0
+   case_308: before [('ad_131', 'scope_482', 65.0), ('ad_132', 'scope_482', 55.0)] un=0.0 -> after [('ad_131', 'scope_482', 112.0)] un=8.0
+   case_440: before [('ad_28', 'scope_556', 65.0), ('ad_29', 'scope_556', 80.0)] un=0.0 -> after [('ad_29', 'scope_556', 138.0)] un=7.0
+   case_477: before [('ad_12', 'scope_568', 73.0), ('ad_13', 'scope_568', 57.0)] un=0.0 -> after [('ad_12', 'scope_568', 116.0)] un=14.0
+   case_520: before [('ad_12', 'scope_596', 60.0), ('ad_13', 'scope_596', 70.0)] un=0.0 -> after [('ad_13', 'scope_596', 123.0)] un=7.0
+   case_586: before [('ad_75', 'scope_638', 82.0), ('ad_76', 'scope_638', 73.0)] un=0.0 -> after [('ad_75', 'scope_638', 139.0)] un=16.0
+samples matching sample_output.csv: 37/37
+
+==============================================================================
+2. Creative gate v2 (LLM text judgment; keyword coverage only orders candidates)
+==============================================================================
+gate model: none; skip reason: GROQ_API_KEY not set
+2b skipped: GROQ_API_KEY not set. Every text and mixed pair is marked unknown; visual-only pairs are unknown by rule.
+requirements reused: 20 in 20 requests; (request, ad) pairs: 40
+  case_61   ad_63   unknown [visual] req="football-season first-app-session explainer" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.20 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_61   ad_64   unknown [visual] req="football-season first-app-session explainer" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.60 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_64   ad_131  unknown [mixed] req="views-without-conversions creative and copy" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.00 (order only) | old keyword verdict=fail | gate=excluded_for_review
+  case_64   ad_132  unknown [mixed] req="views-without-conversions creative and copy" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.50 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_132  ad_09   unknown [visual] req="Apple Watch close-up" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=1.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_132  ad_11   unknown [visual] req="Apple Watch close-up" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_157  ad_97   unknown [mixed] req="first app order browsing wording and visual" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.75 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_157  ad_98   unknown [mixed] req="first app order browsing wording and visual" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.75 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_171  ad_67   unknown [visual] req="weekend retailer availability multipack video" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.50 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_171  ad_68   unknown [visual] req="weekend retailer availability multipack video" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.75 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_242  ad_97   unknown [mixed] req="early-access drop wording and visual" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=1.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_242  ad_98   unknown [mixed] req="early-access drop wording and visual" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.00 (order only) | old keyword verdict=fail | gate=excluded_for_review
+  case_257  ad_63   unknown [visual] req="Battle Royale first-session explainer" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.50 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_257  ad_64   unknown [visual] req="Battle Royale first-session explainer" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.50 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_267  ad_46   unknown [text] req="cost and capacity sizing guide message" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.25 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_267  ad_47   unknown [text] req="cost and capacity sizing guide message" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=1.00 (order only) | old keyword verdict=pass | gate=excluded_for_review
+  case_276  ad_46   unknown [text] req="AI factory build and infrastructure guide message" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.80 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_276  ad_47   unknown [text] req="AI factory build and infrastructure guide message" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.60 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_304  ad_123  unknown [visual] req="QuietComfort Coastal Collection headphones creative" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.50 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_304  ad_124  unknown [visual] req="QuietComfort Coastal Collection headphones creative" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=1.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_326  ad_58   unknown [text] req="scheduled-post preview wording with checklist" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.25 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_326  ad_61   unknown [text] req="scheduled-post preview wording with checklist" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=1.00 (order only) | old keyword verdict=pass | gate=excluded_for_review
+  case_407  ad_50   unknown [visual] req="Country Home play-focused creative" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_407  ad_51   unknown [visual] req="Country Home play-focused creative" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.67 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_451  ad_50   unknown [mixed] req="Cozy Cottage unboxing or gift-focused copy" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.67 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_451  ad_51   unknown [mixed] req="Cozy Cottage unboxing or gift-focused copy" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.00 (order only) | old keyword verdict=fail | gate=excluded_for_review
+  case_452  ad_71   unknown [mixed] req="Parbhani participating parlour wording and storefront creative" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.33 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_452  ad_72   unknown [mixed] req="Parbhani participating parlour wording and storefront creative" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=1.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_516  ad_09   unknown [visual] req="AirPods Max 2 creative" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_516  ad_11   unknown [visual] req="AirPods Max 2 creative" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=1.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_572  ad_131  unknown [text] req="first sandbox publish walkthrough copy" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.75 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_572  ad_132  unknown [text] req="first sandbox publish walkthrough copy" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.00 (order only) | old keyword verdict=fail | gate=excluded_for_review
+  case_581  ad_67   unknown [visual] req="festive get-together multipack video" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.50 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_581  ad_68   unknown [visual] req="festive get-together multipack video" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.25 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_595  ad_71   unknown [mixed] req="Panchvati, Nashik parlour wording and storefront creative" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=1.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_595  ad_72   unknown [mixed] req="Panchvati, Nashik parlour wording and storefront creative" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.33 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_599  ad_58   unknown [text] req="calendar-first text proof with no checklist" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.20 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_599  ad_61   unknown [text] req="calendar-first text proof with no checklist" quote="" | text judgment skipped: GROQ_API_KEY not set | keyword_cov=0.20 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_610  ad_123  unknown [visual] req="Coastal Collection open-ear earbuds still" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=1.00 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+  case_610  ad_124  unknown [visual] req="Coastal Collection open-ear earbuds still" quote="" | visual-only requirement; not judged (no vision model) | keyword_cov=0.40 (order only) | old keyword verdict=unknown | gate=excluded_for_review
+verdict totals: pass=0 fail=0 unknown=40
+requirement types: {'visual': 9, 'mixed': 6, 'text': 5}
+Groq live calls used: 0 (cap 40); cache hits: 0; quote rejections: 0; mixed passes capped to unknown: 0
+keyword-only passes demoted: 2 [('case_267', 'ad_47'), ('case_326', 'ad_61')]
+keyword-only fails no longer fail (keywords cannot decide): 4 [('case_64', 'ad_131'), ('case_242', 'ad_98'), ('case_451', 'ad_51'), ('case_572', 'ad_132')]
+review list (unknown -> excluded from funding, listed in the rationale):
+   case_61: ['ad_64', 'ad_63']
+   case_64: ['ad_132', 'ad_131']
+   case_132: ['ad_09', 'ad_11']
+   case_157: ['ad_97', 'ad_98']
+   case_171: ['ad_68', 'ad_67']
+   case_242: ['ad_97', 'ad_98']
+   case_257: ['ad_63', 'ad_64']
+   case_267: ['ad_47', 'ad_46']
+   case_276: ['ad_46', 'ad_47']
+   case_304: ['ad_124', 'ad_123']
+   case_326: ['ad_61', 'ad_58']
+   case_407: ['ad_51', 'ad_50']
+   case_451: ['ad_50', 'ad_51']
+   case_452: ['ad_72', 'ad_71']
+   case_516: ['ad_11', 'ad_09']
+   case_572: ['ad_131', 'ad_132']
+   case_581: ['ad_67', 'ad_68']
+   case_595: ['ad_71', 'ad_72']
+   case_599: ['ad_58', 'ad_61']
+   case_610: ['ad_123', 'ad_124']
+
+==============================================================================
+2. Offline self-test of the reply validation rules (fake replies, no API call)
+==============================================================================
+  text pass, verbatim quote        -> pass    rejected=False capped=False expected=pass OK
+  text pass, paraphrased quote     -> unknown rejected=True capped=False expected=unknown OK
+  text fail, empty quote           -> unknown rejected=True capped=False expected=unknown OK
+  mixed pass, verbatim quote       -> unknown rejected=False capped=True expected=unknown OK
+  mixed fail, verbatim quote       -> fail    rejected=False capped=False expected=fail OK
+  not JSON                         -> unknown rejected=True capped=False expected=unknown OK
+self-test: 6/6 as expected
+
+==============================================================================
+2h. Full pipeline: indivisible rows + gate v2, then tie rule
+==============================================================================
+samples matching sample_output.csv: 37/37
+scored plans changed vs previous (keyword) gate, both with all-or-nothing rows: 2 ['case_267', 'case_326']
+   case_267: previous gate [('ad_47', 'scope_1194', 120.0)] -> gate v2 []
+   case_326: previous gate [('ad_61', 'scope_1240', 135.0)] -> gate v2 []
+scored plans changed vs finalise.py gated plans (keyword gate, no all-or-nothing): 12
+scored requests with no allocation: 22 total; of which gated requirement requests: 20 ['case_61', 'case_64', 'case_132', 'case_157', 'case_171', 'case_242', 'case_257', 'case_267', 'case_276', 'case_304', 'case_326', 'case_407', 'case_451', 'case_452', 'case_516', 'case_572', 'case_581', 'case_595', 'case_599', 'case_610']
+scored requests with no allocation for other reasons: 2 ['case_429', 'case_470']
+scored plans changed vs decisions.py BASE (all fixes together): 30
+invariant violations on 500 full plans: 0 {}
+partial indivisible bookings in full plans: 0
+
+==============================================================================
+3. NULL-cap allocations: funded amount / historical pooled spend of the (ad, scope) pair
+==============================================================================
+NULL-cap allocations in full plans: 69 in 67 requests
+ratio > 1.0: 5 allocations in 5 requests; max ratio: 2.06
+   case_ids: ['case_70', 'case_74', 'case_348', 'case_422', 'case_634']
+   case_74   ad_127  scope_352   funded=160 historical_spend=77.56 ratio=2.06 rationale_flag='funded above observed historical spend'
+   case_634  ad_37   scope_653   funded=155 historical_spend=94.36 ratio=1.64 rationale_flag='funded above observed historical spend'
+   case_70   ad_92   scope_351   funded=125 historical_spend=79.45 ratio=1.57 rationale_flag='funded above observed historical spend'
+   case_422  ad_01   scope_547   funded=120 historical_spend=83.53 ratio=1.44 rationale_flag='funded above observed historical spend'
+   case_348  ad_33   scope_506   funded=150 historical_spend=135.61 ratio=1.11 rationale_flag='funded above observed historical spend'
+(reference) same measure on decisions.py BASE plans: 75 NULL-cap allocations; ratio>1.0: 5; max ratio 2.06
+
+==============================================================================
+MILP statuses (code/solver raises on anything but 0)
+==============================================================================
+{(0, 'Optimization terminated successfully'): 3980}
+
+Done.

@@ -1,0 +1,11 @@
+trace folder code/traces/runs/20261213T090817Z: 29 traces; rows with a final result 28; planner status {'ok': 25, 'fallback': 3}; fallbacks ['case_06', 'case_07', 'case_20']
+validator I1-I11 failures: 0 {}
+evaluator on these 28 rows: PASS 17, PENDING 11, WARN 0, FAIL 0
+allocations equal to the worked samples: 28/28
+case_01 planner comparisons: [{"status": "analyzed", "comparison_id": "ab-test_01", "arms": ["arm_01", "arm_02"], "varied": ["caption", "attachment"], "held_fixed": ["copy", "CTA label", "offer", "audience", "placement", "delivery dates", "total arm spend"], "finding": "Boston control (ad_13, scope_110) 12 outcomes, CPO $6, secondary uninstall 12%; treatment (ad_12, scope_110) 8 outcomes, CPO $9, secondary uninstall 4%. Primary lift meets cost target, secondary meets ≤10% rule."}]
+case_01 worked comparisons:  [{"status": "analyzed", "comparison_id": "ab-test_01", "arms": ["arm_01", "arm_02"], "varied": ["video attached versus text only"], "held_fixed": ["copy", "CTA", "offer", "audience", "placement", "spend"], "finding": "Video was cheaper at $6 per fulfilled order, but 12% uninstalls missed the 10% limit. Text passed at 4% and cost $9 per order."}, {"status": "proposed", "comparison_id": null, "arms": ["current opening", "order ahead shown first"], "varied": ["opening scene"], "held_fixed": ["Seattle audience", "copy", "CTA", "offer", "placement"], "decision_rule": "Switch if the edit lowers cost
+case_01 planner creative: []
+case_01 planner rationale: Allocate $55 to Boston ad_12 (scope_110) per fixed plan, $110 to Seattle ad_13 (scope_29) and $15 unallocated. Seattle text pending cannot affect today’s spend because its outcome data is not yet settled; the plan relies only on completed Boston test.
+case_34: not in this run (not reached before the cap)
+case_636: not in this run (not reached before the cap)
+case_637: not in this run (not reached before the cap)

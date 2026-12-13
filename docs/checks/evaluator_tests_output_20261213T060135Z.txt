@@ -1,0 +1,12 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.055s
+
+OK
+  late + unknown citation -> FAIL unknown ids ['ad-limit_999999'] | records after as_of ['outcome-report_01@2026-05-29']
+
+  case_13 -> PASS: no allocation, matching the worked sample
+
+  case_34 -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; no allocation, matching the worked sample
+
+  wrong spend -> FAIL ad_03/scope_54 spend_usd 66.0 vs 65.0

@@ -1,0 +1,10 @@
+test_planner_attempt_record_has_no_org_id (test_redact_org.RedactOrg.test_planner_attempt_record_has_no_org_id) ... ok
+test_redact_org_function (test_redact_org.RedactOrg.test_redact_org_function) ... ok
+test_stored_error_text_has_no_org_id (test_redact_org.RedactOrg.test_stored_error_text_has_no_org_id) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.519s
+
+OK
+
+  stored error text: groq: PlantedOrgError after 1 attempt(s): Error code: 400 - Bad request for model in organization `<redacted-org>` service tier on_demand

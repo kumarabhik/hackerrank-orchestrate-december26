@@ -1,0 +1,5 @@
+clock (UTC): 2026-12-13T05:29:32Z
+.env modification time (UTC): 2026-12-13T05:28:55Z
+saved live list: docs/checks/groq_models_20261213T051804Z.txt (11 ids)
+GROQ_TEXT_MODEL: set (source .env); matches live list: yes
+GROQ_VISION_MODEL: set (source .env); matches live list: yes; image in input_modalities: yes

@@ -1,0 +1,40 @@
+prompt version planner-v2; max_tokens 1500; input limit 2000; system prompt 433 tokens (estimate)
+   case_01   1871
+   case_02   1847
+   case_03   1995
+   case_04   2023
+   case_05   2071
+   case_06   1927
+   case_07   1958
+   case_08   1842
+   case_09   1724
+   case_10   1819
+   case_11   1810
+   case_12   1831
+   case_13   1794
+   case_14   1922
+   case_15   1740
+   case_16   1830
+   case_17   1809
+   case_18   1744
+   case_19   1763
+   case_20   1888
+   case_21   1694
+   case_22   1732
+   case_23   1938
+   case_24   1756
+   case_25   1673
+   case_26   1814
+   case_27   1806
+   case_28   1740
+   case_29   1763
+   case_30   1809
+   case_31   1812
+   case_32   1476
+   case_33   1067
+   case_34   1292
+   case_35   1152
+   case_636  1198
+   case_637  1217
+samples: 37 requests; input tokens min 1067, median 1809, max 2071 (case_05); over 2000: 2 [('case_04', 2023), ('case_05', 2071)]; ids the check accepts that are missing from the prompt: 0; record ids of the full context not shown (ineligible-scope records and segments the question does not ask about; not citable): 768
+scored: 500 requests; input tokens min 1104, median 1294.5, max 2119 (case_249); over 2000: 6 [('case_127', 2047), ('case_249', 2119), ('case_394', 2117), ('case_612', 2047), ('case_638', 2007), ('case_639', 2009)]; ids the check accepts that are missing from the prompt: 0; record ids of the full context not shown (ineligible-scope records and segments the question does not ask about; not citable): 1255

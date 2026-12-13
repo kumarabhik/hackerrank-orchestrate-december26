@@ -1,0 +1,38 @@
+case_01   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_02   PASS     evidence, eligibility and numbers check out
+case_03   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_04   PASS     evidence, eligibility and numbers check out
+case_05   PASS     evidence, eligibility and numbers check out
+case_06   PASS     evidence, eligibility and numbers check out
+case_07   PASS     evidence, eligibility and numbers check out
+case_08   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_09   PASS     evidence, eligibility and numbers check out
+case_10   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_11   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_12   PASS     evidence, eligibility and numbers check out
+case_13   PASS     no allocation, matching the worked sample
+case_14   PASS     evidence, eligibility and numbers check out
+case_15   PASS     evidence, eligibility and numbers check out
+case_16   PASS     evidence, eligibility and numbers check out
+case_17   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_18   PASS     evidence, eligibility and numbers check out
+case_19   PASS     evidence, eligibility and numbers check out
+case_20   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_21   PASS     evidence, eligibility and numbers check out
+case_22   PASS     evidence, eligibility and numbers check out
+case_23   PASS     evidence, eligibility and numbers check out
+case_24   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_25   PASS     evidence, eligibility and numbers check out
+case_26   PASS     evidence, eligibility and numbers check out
+case_27   PASS     evidence, eligibility and numbers check out
+case_28   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_29   PASS     evidence, eligibility and numbers check out
+case_30   PASS     evidence, eligibility and numbers check out
+case_31   PASS     evidence, eligibility and numbers check out
+case_32   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_33   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_34   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet; no allocation, matching the worked sample
+case_35   PASS     evidence, eligibility and numbers check out
+case_636  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_637  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+TOTAL cases 37: PASS 23, PENDING 14, WARN 0, FAIL 0; requests with no row: 0

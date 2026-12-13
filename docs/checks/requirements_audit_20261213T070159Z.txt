@@ -1,0 +1,230 @@
+draft: docs\checks\draft_scored_after_20261213T060130Z.csv (500 rows)
+R01 | problem_statement.md:7 | "recommends which ads to fund, where to run them, and how to split the budget"
+      satisfied by: code/solver (MILP), writer allocations_json
+      status: done | check: validator_500_20261213T060021Z.txt PASS=True; draft rows with allocations 498/500
+R02 | problem_statement.md:7 | "Leave unsupported spending unallocated and explain what would change the plan."
+      satisfied by: solver unallocated; planner rationale (S5)
+      status: partial | check: unallocated computed by solver; 'what would change' text needs the planner (S5); planner modules: ['code\\planner\\__init__.py', 'code\\planner\\context.py', 'code\\planner\\planner.py']
+R03 | problem_statement.md:11 | "Build tools to retrieve the client's brief"
+      satisfied by: brief retrieval tool (missing)
+      status: partial | check: non-test code files reading campaign_briefs: ['code\\planner\\context.py']
+R04 | problem_statement.md:11 | "query performance"
+      satisfied by: code/evidence/pack.py
+      status: done | check: evidence_port_check_20261212T200255Z.txt '0 differences'=True
+R05 | problem_statement.md:11 | "inspect creative details that could change the decision"
+      satisfied by: code/gate/creative.py; media pre-pass (S6)
+      status: partial | check: text gate exists True; code sending images to a vision model: ['code\\gate\\creative.py', 'code\\providers\\base.py', 'code\\providers\\envconfig.py', 'code\\providers\\groq_provider.py']; media captions in output: 0
+R06 | problem_statement.md:11 | "Where a comparison is relevant, use the available results or propose what to test next."
+      satisfied by: comparisons_json (missing)
+      status: not started | check: draft rows with comparisons 0/500; code reading ab_tests: ['code\\evidence\\data.py']
+R07 | problem_statement.md:12 | "Write and run evals for the whole agent."
+      satisfied by: code/evaluation/
+      status: partial | check: deterministic checks E1-E8 in code/evaluation/evaluator.py; LLM judge not built; evaluation.md size 0
+R08 | problem_statement.md:12 | "whether its comparisons support its claims, and whether the final decision stayed within the client's limits"
+      satisfied by: evaluator E1-E8 + judge (S7b)
+      status: partial | check: evaluator files reading comparisons_json: ['code\\evaluation\\evaluator.py']; claim support not checked
+R09 | problem_statement.md:16 | "Use each delivery ID to match the ad with its own performance reports."
+      satisfied by: code/evidence/pack.py
+      status: done | check: evidence_port_check_20261212T200255Z.txt '0 differences'=True
+R10 | problem_statement.md:16 | "Inspect the text, image, or video when a creative detail could affect what you fund or test."
+      satisfied by: gate + media pre-pass
+      status: partial | check: text gate exists True; code sending images to a vision model: ['code\\gate\\creative.py', 'code\\providers\\base.py', 'code\\providers\\envconfig.py', 'code\\providers\\groq_provider.py']; media captions in output: 0
+R11 | problem_statement.md:28 | "Give a specific element credit only when the comparison isolates it."
+      satisfied by: comparison analysis (missing)
+      status: partial | check: code with held_fixed/isolation logic: ['code\\planner\\context.py', 'code\\planner\\planner.py']
+R12 | problem_statement.md:30 | "check both the language of the ad copy and the audience's language setting"
+      satisfied by: language check (missing)
+      status: not verified | check: code mentioning 'language': ['code\\planner\\context.py', 'code\\planner\\planner.py']
+R13 | problem_statement.md:32 | "use both arms to explain what changed, how the two metrics moved"
+      satisfied by: comparisons_json analyzed
+      status: not started | check: draft analyzed comparisons 0
+R14 | problem_statement.md:32 | "recommend a future A/B test. State what you"
+      satisfied by: comparisons_json proposed
+      status: not started | check: draft rows with comparisons 0/500; code reading ab_tests: ['code\\evidence\\data.py']
+R15 | problem_statement.md:34 | "When the request gives test prices, add the cost of both arms and any one-time fees."
+      satisfied by: extractor test prices + comparisons
+      status: partial | check: extractor files with test prices: ['code\\extract\\extractor.py', 'code\\extract\\signals.py', 'code\\planner\\context.py']; draft comparisons with estimated_cost_usd: 0
+R16 | problem_statement.md:34 | "include the time needed for both delivery and reporting"
+      satisfied by: extractor test_deadlines + fits_deadline
+      status: partial | check: extractor files with test_deadlines: ['code\\extract\\extractor.py']; draft fits_deadline: 0
+R17 | problem_statement.md:34 | "is calculated from the rollout allocations alone"
+      satisfied by: solver + validator
+      status: done | check: validator I-checks incl. budget reconciliation, failures 0=True
+R18 | problem_statement.md:38 | "cite the exact timestamp, image detail, or line of copy"
+      satisfied by: creative_recommendations reference
+      status: not started | check: draft creative recommendations with a reference: 0
+R19 | problem_statement.md:44 | "include the window"
+      satisfied by: video segment windows
+      status: not started | check: code loading video_segment_metrics: ['code\\evidence\\data.py']; draft recommendations citing a time window: 0
+R20 | problem_statement.md:46 | "Use supplied peer performance as a benchmark only when the goal, audience, and measurement window are comparable."
+      satisfied by: peer handling
+      status: not verified | check: code mentioning peer: ['code\\planner\\context.py', 'code\\planner\\planner.py']; no check that peer benchmarks are comparable
+R21 | problem_statement.md:48 | "When a request asks for a new creative, give the client a brief they could use to make it."
+      satisfied by: planner new-creative brief
+      status: not started | check: draft new-creative recommendations (null ad id): 0
+R22 | problem_statement.md:71 | "Write one plan per row in `marketing_requests.csv`."
+      satisfied by: pipeline + writer
+      status: partial | check: draft rows 500, ids match marketing_requests.csv True; output.csv at root exists False
+R23 | README.md:69 | "Write `output.csv` with these columns in this exact order."
+      satisfied by: code/writer/csvfile.py
+      status: done | check: draft header == template == README header: True
+R24 | problem_statement.md:88 | "Write each `_json` cell as an array of objects. Use `[]` when there are no entries."
+      satisfied by: code/writer/format.py
+      status: done | check: draft JSON cells that are not arrays of objects: 0
+R25 | problem_statement.md:88 | "Add forecasts, uncertainty bounds, or test feasibility fields when the request calls for them."
+      satisfied by: planner/extractor (missing)
+      status: not started | check: no forecast/uncertainty/feasibility fields are produced (no code path)
+R26 | problem_statement.md:98 | "give one verdict per scored `case_id`"
+      satisfied by: code/evaluation/evaluation.md
+      status: not started | check: code/evaluation/evaluation.md size 0
+R27 | problem_statement.md:92 | "Review each case from evidence retrieval to the recommendation"
+      satisfied by: evaluator E1-E8 + judge
+      status: partial | check: evidence (E1-E3) and decision (E4-E8) checks exist; reasoning checks for creative claims and test design do not
+R28 | problem_statement.md:104 | "List the model providers and model names used, the number of model calls, and the input and output token counts."
+      satisfied by: code/evaluation/usage_report.md
+      status: not started | check: code/evaluation/usage_report.md size 0
+R29 | problem_statement.md:105 | "Report total tokens and average tokens per request, plus estimated total cost and estimated cost per request."
+      satisfied by: code/evaluation/usage_report.md
+      status: not started | check: code/evaluation/usage_report.md size 0
+R30 | problem_statement.md:108 | "Keep API keys, credentials, and sensitive configuration values out of all submission files."
+      satisfied by: api_usage_check.py key scan
+      status: partial | check: api_usage_output_20261213T070043Z.txt key-pattern matches 0=True; packages not built yet
+R31 | SUBMISSION.md:3 | "Prepare these three files at the repository root and keep them out of version control."
+      satisfied by: .gitignore + packager
+      status: partial | check: .gitignore covers all three True; present {'output.csv': False, 'code.zip': False, 'chat_transcript.zip': False}
+R32 | SUBMISSION.md:13 | "runtime configuration templates, dependency manifests or lockfiles, and a solution README"
+      satisfied by: code/requirements.txt, code/README.md, code/.env.example
+      status: partial | check: missing in code/: ['requirements.txt', 'README.md', '.env.example']
+R33 | SUBMISSION.md:13 | "Include the scored agent traces and both reports."
+      satisfied by: code/traces/ + evaluation/*.md
+      status: partial | check: code/traces/ contains ['runs', 'usage.jsonl']; no per-case agent traces
+R34 | SUBMISSION.md:13 | "In the README, give setup instructions and one command to reproduce `output.csv`."
+      satisfied by: code/README.md
+      status: not started | check: code/README.md exists False
+R35 | SUBMISSION.md:13 | "Explain how the solution uses comparison results, how the evaluator reviews decisions, and any model costs or nondeterminism"
+      satisfied by: code/README.md
+      status: not started | check: code/README.md exists False
+R36 | SUBMISSION.md:17 | "Do not put a second ZIP or another archive inside it."
+      satisfied by: docs/checks/package_code_zip.py
+      status: partial | check: package_code_zip.py exists True; code.zip not built
+R37 | SUBMISSION.md:35 | "Run your solution through its API using the supplied release inputs"
+      satisfied by: code/main.py pipeline
+      status: not started | check: code/main.py still returns EXIT_PIPELINE_MISSING (3): True (E50)
+R38 | SUBMISSION.md:35 | "must not edit it by hand, patch individual rows"
+      satisfied by: process; 5i regeneration
+      status: not verified | check: process rule; checked in 5i by regenerating output.csv and comparing hashes
+R39 | SUBMISSION.md:40 | "Count parsed CSV records and match every `case_id` against the scored request file."
+      satisfied by: writer + check
+      status: partial | check: draft rows 500, ids match marketing_requests.csv True; output.csv at root exists False
+R40 | SUBMISSION.md:42 | "The file uses UTF-8, LF line endings, and compact, single-line JSON in populated JSON cells."
+      satisfied by: code/writer/csvfile.py
+      status: done | check: draft utf8 True, CRLF False, BOM False, multi-line JSON cells 0; pending-as-0 scan pending_scan_20261213T061408Z.txt
+R41 | SUBMISSION.md:46 | "The outer archive needs these two files at its root, with no enclosing directory"
+      satisfied by: chat_transcript.zip
+      status: not started | check: chat_transcript.zip exists False
+R42 | SUBMISSION.md:56 | "Append the real conversation as work happens."
+      satisfied by: log.txt
+      status: partial | check: log.txt 72688 bytes, prefix hash intact True, CRLF False; appended until the session ends
+R43 | SUBMISSION.md:62 | "to export the relevant sessions, inspect them, and create `agent-trace.zip`"
+      satisfied by: agent-trace.zip
+      status: not started | check: agent-trace/ exists False; Kiro export format unverified
+R44 | README.md:29 | "Write the generated file to `output.csv` in the repository root."
+      satisfied by: pipeline run (5i)
+      status: not started | check: output.csv at root exists False
+R45 | README.md:30 | "Run your evaluator on the agent traces for the scored requests and include the results in `code.zip`."
+      satisfied by: evaluator on traces
+      status: not started | check: evaluator runs on plans, not on per-case agent traces; none exist yet
+R46 | README.md:75 | "Include a creative recommendation or A/B comparison where the request calls for one."
+      satisfied by: planner
+      status: not started | check: draft rows with creative recs 0, with comparisons 0
+R47 | README.md:117 | "archive the contents of `code/` so the reports land at `evaluation/evaluation.md`"
+      satisfied by: package_code_zip.py
+      status: partial | check: package_code_zip.py archives code/ contents at the zip root; reports are still empty
+R48 | README.md:115 | "Include setup instructions and commands to reproduce `output.csv` and the evaluator results in your solution README."
+      satisfied by: code/README.md
+      status: not started | check: code/README.md exists False
+R49 | agent_trace_instructions.md:10 | "Create a fresh `agent-trace/` directory at the repository root. Create one subdirectory per tool you used."
+      satisfied by: agent-trace/kiro, agent-trace/claude-code
+      status: not started | check: agent-trace/ exists False; Kiro export format unverified
+R50 | agent_trace_instructions.md:84 | "Inspect the staged copies for API keys, tokens, passwords, cookies, private keys, and personal data."
+      satisfied by: trace key scan
+      status: not started | check: no staged traces to scan
+R51 | agent_trace_instructions.md:12 | "Record missing exports, incomplete history, and any redactions in `log.txt`."
+      satisfied by: log.txt
+      status: not started | check: no trace omissions recorded yet
+R52 | AGENTS.md:11 | "Use `as_of` as the cutoff for historical evidence."
+      satisfied by: code/evidence
+      status: done | check: code/evidence/test_evidence.py covers snapshot <= as_of (8 tests)
+R53 | AGENTS.md:11 | "Cite the records behind each claim and check the eligible markets, audiences, and channels."
+      satisfied by: evidence_refs_json + validator
+      status: partial | check: draft rows with evidence refs 500/500; eligibility checked by validator; creative/comparison citations missing
+R54 | AGENTS.md:12 | "check the cost and timing of any proposed test against the request"
+      satisfied by: comparisons feasibility
+      status: partial | check: extractor files with test_deadlines: ['code\\extract\\extractor.py']; draft fits_deadline: 0
+R55 | AGENTS.md:7 | "Keep the participant-facing kickoff inputs under `dataset/` intact."
+      satisfied by: protected_hashes_v2.py
+      status: done | check: protected_hashes_v2.py verify rc=0: PROTECTED FILES (v2 baseline): ALL MATCH
+R56 | AGENTS.md:18 | "Write UTF-8 with LF line endings and preserve earlier entries."
+      satisfied by: log.txt appends
+      status: done | check: log.txt CRLF present False
+R57 | dataset/output_json.md:25 | "Set `meets_limit` to `true` for a pass, `false` for a fail, or `null` if the evidence can't establish either."
+      satisfied by: code/writer/format.py
+      status: done | check: draft metric status/meets_limit values outside the guide: 0
+R58 | dataset/output_json.md:69 | "For a completed test, set `status` to `analyzed` and use the recorded comparison and arm IDs."
+      satisfied by: comparisons_json
+      status: not started | check: draft analyzed comparisons 0
+R59 | dataset/output_json.md:98 | "If the request gives prices, include `estimated_cost_usd` for both arms and any fees"
+      satisfied by: comparisons_json feasibility
+      status: partial | check: extractor files with test prices: ['code\\extract\\extractor.py', 'code\\extract\\signals.py', 'code\\planner\\context.py']; draft comparisons with estimated_cost_usd: 0
+
+SUMMARY requirements: 59; quotes not found verbatim: 0
+SUMMARY status counts: done 11, not started 23, not verified 3, partial 22
+NOT DONE:
+  R02 [partial] solver unallocated; planner rationale (S5)
+  R03 [partial] brief retrieval tool (missing)
+  R05 [partial] code/gate/creative.py; media pre-pass (S6)
+  R06 [not started] comparisons_json (missing)
+  R07 [partial] code/evaluation/
+  R08 [partial] evaluator E1-E8 + judge (S7b)
+  R10 [partial] gate + media pre-pass
+  R11 [partial] comparison analysis (missing)
+  R12 [not verified] language check (missing)
+  R13 [not started] comparisons_json analyzed
+  R14 [not started] comparisons_json proposed
+  R15 [partial] extractor test prices + comparisons
+  R16 [partial] extractor test_deadlines + fits_deadline
+  R18 [not started] creative_recommendations reference
+  R19 [not started] video segment windows
+  R20 [not verified] peer handling
+  R21 [not started] planner new-creative brief
+  R22 [partial] pipeline + writer
+  R25 [not started] planner/extractor (missing)
+  R26 [not started] code/evaluation/evaluation.md
+  R27 [partial] evaluator E1-E8 + judge
+  R28 [not started] code/evaluation/usage_report.md
+  R29 [not started] code/evaluation/usage_report.md
+  R30 [partial] api_usage_check.py key scan
+  R31 [partial] .gitignore + packager
+  R32 [partial] code/requirements.txt, code/README.md, code/.env.example
+  R33 [partial] code/traces/ + evaluation/*.md
+  R34 [not started] code/README.md
+  R35 [not started] code/README.md
+  R36 [partial] docs/checks/package_code_zip.py
+  R37 [not started] code/main.py pipeline
+  R38 [not verified] process; 5i regeneration
+  R39 [partial] writer + check
+  R41 [not started] chat_transcript.zip
+  R42 [partial] log.txt
+  R43 [not started] agent-trace.zip
+  R44 [not started] pipeline run (5i)
+  R45 [not started] evaluator on traces
+  R46 [not started] planner
+  R47 [partial] package_code_zip.py
+  R48 [not started] code/README.md
+  R49 [not started] agent-trace/kiro, agent-trace/claude-code
+  R50 [not started] trace key scan
+  R51 [not started] log.txt
+  R53 [partial] evidence_refs_json + validator
+  R54 [partial] comparisons feasibility
+  R58 [not started] comparisons_json
+  R59 [partial] comparisons_json feasibility

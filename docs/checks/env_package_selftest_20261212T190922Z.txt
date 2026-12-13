@@ -1,0 +1,44 @@
+clock (UTC): 2026-12-12T19:09:22Z
+copied the repo (without .git, docs/graph, __pycache__) to a temporary folder: 276 entries
+planted (names only): ['.env', 'code/.env', 'code/providers/.env.local'] plus code/.env.example (empty value)
+---- dry-run listing (against the temporary copy)
+code dir: <tmp>/repo/code
+WOULD PACK (22 files):
+   + .env.example
+   + evaluation/evaluation.md
+   + evaluation/main.py
+   + evaluation/usage_report.md
+   + gate/__init__.py
+   + gate/creative.py
+   + gate/guard.py
+   + gate/requirements.py
+   + gate/test_gate.py
+   + gate/test_guard.py
+   + main.py
+   + providers/__init__.py
+   + providers/base.py
+   + providers/groq_provider.py
+   + providers/models.json
+   + providers/openai_provider.py
+   + providers/test_providers.py
+   + solver/__init__.py
+   + solver/flags.py
+   + solver/milp.py
+   + solver/rationale.py
+   + solver/test_rationale.py
+EXCLUDED (0 files):
+REFUSED env files (2; names only, contents not read):
+   ! .env
+   ! providers/.env.local
+env files at the repository root, outside the packed tree (not packed, not read): ['.env']
+key-pattern hits in packed files: 0 []
+STOP: env file(s) found in the build tree: ['.env', 'providers/.env.local']. They were not read and nothing was written. Move them out of code/.
+---- checks
+dry-run exit code: 3 (3 = stopped because env files were found)
+.env or .env.local listed for packing: 0 []
+refusal names code/.env and providers/.env.local: True
+root .env reported as outside the packed tree: True
+.env.example is packed: True
+the fake value appears in the build output: False
+ENV PACKAGE SELF-TEST: PASS
+temporary folder removed: True

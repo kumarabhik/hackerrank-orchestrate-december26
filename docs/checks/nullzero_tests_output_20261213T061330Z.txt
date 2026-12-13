@@ -1,0 +1,11 @@
+test_measured_zero_is_written_as_0 (test_nullzero.NullAndZero.test_measured_zero_is_written_as_0) ... ok
+test_pending_is_never_written_as_0 (test_nullzero.NullAndZero.test_pending_is_never_written_as_0) ... ok
+test_pending_is_written_as_null (test_nullzero.NullAndZero.test_pending_is_written_as_null) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+  measured zero -> primary.value=0 secondary.value=0.0 numerator=0
+  pending -> primary={'name': 'max_confirmed_outcomes', 'unit': 'count', 'value': None, 'status': 'pending'} secondary.value=None numerator=None

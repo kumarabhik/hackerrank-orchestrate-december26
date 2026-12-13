@@ -1,0 +1,56 @@
+case_44: cache entry found (key d352aef723b3…)
+{
+ "per_ad_values": [
+  {
+   "ad_id": "ad_50",
+   "value_usd": "22",
+   "basis": "per qualifying unit",
+   "quote": "the signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50"
+  },
+  {
+   "ad_id": "ad_51",
+   "value_usd": "25",
+   "basis": "per qualifying unit",
+   "quote": "the signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51"
+  }
+ ],
+ "effective_date": {
+  "date": "2026-12-15",
+  "quote": "effective on 2026-12-15"
+ },
+ "gates": [],
+ "test_prices": [],
+ "ordering": [],
+ "named_records": [],
+ "caps": [],
+ "scenario_spends": [],
+ "test_deadlines": []
+}
+case_158: cache entry found (key 9f3d3a0ebf3d…)
+{
+ "per_ad_values": [
+  {
+   "ad_id": "ad_123",
+   "value_usd": "22",
+   "basis": "per qualifying unit",
+   "quote": "are $22 per qualifying unit for ad_123"
+  },
+  {
+   "ad_id": "ad_124",
+   "value_usd": "25",
+   "basis": "per qualifying unit",
+   "quote": "are $25 for ad_124"
+  }
+ ],
+ "effective_date": {
+  "date": "2026-06-16",
+  "quote": "effective on 2026-06-16"
+ },
+ "gates": [],
+ "test_prices": [],
+ "ordering": [],
+ "named_records": [],
+ "caps": [],
+ "scenario_spends": [],
+ "test_deadlines": []
+}

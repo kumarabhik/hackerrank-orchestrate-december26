@@ -1,0 +1,18 @@
+test_429_requested_wait_is_honoured_and_written_to_usage (test_pacing.RateLimit.test_429_requested_wait_is_honoured_and_written_to_usage) ... ok
+test_provider_waits_for_token_window (test_pacing.RateLimit.test_provider_waits_for_token_window) ... ok
+test_retry_after_header_wins (test_pacing.RateLimit.test_retry_after_header_wins) ... ok
+test_429_does_not_count (test_pacing.StopRule.test_429_does_not_count) ... ok
+test_non_429_error_counts (test_pacing.StopRule.test_non_429_error_counts) ... ok
+test_call_waits_when_the_window_is_full (test_pacing.TokenWindow.test_call_waits_when_the_window_is_full) ... ok
+test_estimate_and_tpm_default (test_pacing.TokenWindow.test_estimate_and_tpm_default) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.683s
+
+OK
+  429 x2 -> slept [46.69, 63.0]; rate_limit_waits [46.19, 62.5]; live calls 3; usage lines 3
+  token window in provider -> waited [60.01]
+  5 x 429 then reply -> planner ok, attempts 1, live calls 6
+  3 x 503 -> planner call_failed, attempts 3, live calls 3
+
+  window full -> waited [45.01] s

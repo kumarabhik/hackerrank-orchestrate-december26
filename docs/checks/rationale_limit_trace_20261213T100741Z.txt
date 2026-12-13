@@ -1,0 +1,6 @@
+problem_statement.md:86: | `rationale` | A brief explanation of how the plan fits the client's goal, budget, and secondary metric limit. |
+README.md:72: case_id,allocations_json,unallocated_budget_usd,decision_metrics_json,creative_recommendations_json,comparisons_json,evidence_refs_json,rationale
+README.md:75: Include exactly 500 data rows, one per scored `case_id`. Each plan gives the recommended ad variants, scopes, and amounts, plus the unallocated budget, supporting metrics and citations, and a brief rationale. Include a creative recommendation or A/B comparison where the request calls for one.
+README.md:83: Scoring considers whether each plan uses eligible ads and placements, reconciles to the request budget, and supports the client’s objective and secondary limit. It also considers whether the metrics, creative recommendations, comparison findings or test proposals, citations, and rationale follow from the evidence available by `as_of`.
+lines that mention the rationale AND a length word with a number: 0
+RESULT: no limit stated

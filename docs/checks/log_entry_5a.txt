@@ -1,0 +1,23 @@
+## [STAMP] Kiro block 5a END: requirement audit, E70 closed, D13 and D14 final
+
+User Prompt:
+Block 5a (12 steps): number every requirement from the challenge files; map each to what satisfies it with a status and a check; add roadmap items for the gaps; print the output, JSON and package requirements against the writer output; fix E70 with a test and before/after counts; decide and apply D13; re-run samples and shared caps; validator and evaluator on 500; write docs/PLAN_REMAINING.md; live calls and days per stage; record D13 and D14, close E70 and E71. (summary; no secrets)
+
+Agent Response Summary:
+Requirements: 59 numbered from problem_statement.md, SUBMISSION.md, README.md, agent_trace_instructions.md, AGENTS.md and dataset/output_json.md; every quote found verbatim; status done 11, partial 19, not started 27, not verified 2. The first audit run had two loose checks (R37 looked for the wrong main.py string; R19 counted a table loader as use); both fixed at the check and re-run, first output kept. Gap items G1 to G10 added to the roadmap. Format: header equal to the template; 500 rows; allocation, metric and evidence fields match the worked samples; creative recommendations and comparisons are empty in 500 of 500 rows (samples fill each in 7 of 37); the package lacks README.md, requirements.txt and .env.example. E70: evaluator check E9 makes a case PENDING while it depends on a stage the producing run did not execute; 500 drafts PASS 209 -> 101, PENDING 289 -> 397, WARN 2, FAIL 0; samples PASS 23 -> 19, PENDING 14 -> 18; 2 new tests. D13: 10 zero-outcome rows under cost_per_outcome; the solver already excluded them; 0 allocations removed, 0 plans changed; the writer already wrote null with status confirmed; the rule is now named in the code and tested. Samples 37/37, shared caps 18 of 18, 978 solves optimal, plans equal to the 4d plans for 500 of 500, fresh draft byte-identical. Validator 5500 checks, 0 failures. Remaining live calls 1,509 to 4,696 (8 to 24 days at 200 a day). D13 and D14 final; E70 and E71 closed; every roadmap owner set to kiro (52 owner fields).
+
+Actions:
+- Live calls this block: 0 (usage.jsonl 22 lines at the start and at the end)
+- Edited code/evaluation/evaluator.py (E9, stage_dependencies, done_stages), code/evaluation/main.py (--done-stages), code/evaluation/test_evaluator.py (2 tests), code/solver/allocate.py (D13 comment only), code/writer/test_nullzero.py (D13 test). Pre-edit copies: docs/checks/evaluator_pre_5a_20261213T063341Z.py.txt, evaluation_main_pre_5a_20261213T063341Z.py.txt, roadmap_pre_5a_owners_20261213T064051Z.md.txt
+- Created docs/checks/requirements_audit.py, format_contract_check.py, d13_impact.py, remaining_calls.py, roadmap_owners.py, log_append.py; docs/PLAN_REMAINING.md
+- New outputs (docs/checks): requirements_audit_20261213T063117Z.txt (two loose checks, kept) and requirements_audit_20261213T063147Z.txt, format_contract_20261213T063237Z.txt, e70_before_scored/samples_20261213T063328Z.txt, e70_after_scored/samples_20261213T063449Z.txt, evaluator_tests_output_20261213T063436Z.txt, d13_impact_20261213T063548Z.txt, nullzero_tests_output_20261213T063620Z.txt, textcap_resolve_20261213T063639Z.txt with plans_after_textcap_20261213T063639Z.json, sample_writer_check_20261213T063643Z.txt, validator_500_20261213T063703Z.txt, evaluator_before_after_20261213T063714Z.txt with two drafts, call_budget_20261213T063756Z.txt, remaining_calls_20261213T063854Z.txt, api_usage_output_20261213T064125Z.txt, test_inventory_20261213T064128Z.txt (120 of 120 tests)
+- Edited docs/DECISIONS_v2.md (D13, D14), docs/system.md (E70, E71 closed), docs/roadmap.md (owners, current step, P7 G1-G10, K4g, K5a)
+- Failures and corrections: two loose audit checks (fixed, re-run); a cited file stamp in system.md was wrong (063326Z, corrected to 063328Z after listing the files); a log helper had a backslash inside an f-string expression (fixed before running).
+- Protected hashes 147 of 147 match; key-pattern matches 0; .env never opened; no output.csv; no commits
+
+Context:
+tool=Kiro CLI
+model=Auto
+Branch: main
+Open: E61, E63 (Block 5b), E50, E34, E54, E56, E65, E21, E25.
+Next: Block 5b step 1

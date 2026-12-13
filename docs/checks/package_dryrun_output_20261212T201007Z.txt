@@ -1,0 +1,53 @@
+code dir: C:/Users/kumar/Downloads/XOXO/hackerrank(2)/hackerrank-orchestrate-december26/code
+WOULD PACK (38 files):
+   + evaluation/evaluation.md
+   + evaluation/evaluator.py
+   + evaluation/main.py
+   + evaluation/test_evaluator.py
+   + evaluation/usage_report.md
+   + evidence/__init__.py
+   + evidence/data.py
+   + evidence/pack.py
+   + evidence/test_evidence.py
+   + gate/__init__.py
+   + gate/creative.py
+   + gate/guard.py
+   + gate/requirements.py
+   + gate/test_gate.py
+   + gate/test_guard.py
+   + main.py
+   + providers/__init__.py
+   + providers/base.py
+   + providers/envconfig.py
+   + providers/groq_provider.py
+   + providers/models.json
+   + providers/openai_provider.py
+   + providers/test_envconfig.py
+   + providers/test_providers.py
+   + solver/__init__.py
+   + solver/allocate.py
+   + solver/flags.py
+   + solver/milp.py
+   + solver/rationale.py
+   + solver/test_rationale.py
+   + traces/usage.jsonl
+   + validator/__init__.py
+   + validator/checks.py
+   + validator/test_validator.py
+   + writer/__init__.py
+   + writer/csvfile.py
+   + writer/format.py
+   + writer/test_writer.py
+EXCLUDED (9 files):
+   - providers/__pycache__/__init__.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/base.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/envconfig.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/groq_provider.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/openai_provider.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/test_providers.cpython-311.pyc   [directory __pycache__/]
+   - solver/__pycache__/__init__.cpython-311.pyc   [directory __pycache__/]
+   - solver/__pycache__/flags.cpython-311.pyc   [directory __pycache__/]
+   - solver/__pycache__/milp.cpython-311.pyc   [directory __pycache__/]
+REFUSED env files (0; names only, contents not read):
+env files at the repository root, outside the packed tree (not packed, not read): ['.env']
+key-pattern hits in packed files: 0 []

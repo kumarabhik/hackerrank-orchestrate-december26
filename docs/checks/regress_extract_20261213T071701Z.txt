@@ -1,0 +1,26 @@
+....................
+----------------------------------------------------------------------
+Ran 20 tests in 0.324s
+
+OK
+
+  case_28 -> gates kept ['Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.'] rejected=[('gates', 'quote is not verbatim in the question (item has no value to locate)')]
+
+  cache -> client calls=1, second cache_hit=True, live=0
+
+  non-verbatim -> kept 1 per_ad_values, rejected=[('per_ad_values', "value of 'value_usd' is not in the question"), ('gates', "value of 'value' is not in the question")]
+
+  retry limit -> status=failed attempts=4 client calls=4 error='ProviderCallError: groq: FakeStatusError after 1 attempt(s):'
+
+  retry -> status=ok attempts=2 client calls=3 sleeps=[1]
+
+  verbatim -> status=ok per_ad_values=[{'ad_id': 'ad_09', 'value_usd': '22', 'basis': 'per qualifying unit', 'quote': 'The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11.', 'model_quote': '$22 per qualifying unit for ad_09', 'model_quote_verbatim': True}] rejected=[]
+
+  E61 -> kept [('ad_50', '22'), ('ad_51', '25')] rejected=[] verbatim=[False, False]
+  two sentences -> kept [('110', '2026-10-05')] rejected=[('caps', "the item's values are not together in one sentence of the question")]
+
+  placeholder -> per_ad_values=[] rejected=[('per_ad_values', "ad_id 'ad_N' is not an ad id (placeholder or malformed)")]
+  test price -> test_prices=[{'amount_usd_per_arm': '25', 'quote': 'The release-notes team can reserve an experiment at $25 of media for each arm.', 'model_quote': 'reserve an experiment at $25 of media for each arm', 'model_quote_verbatim': True}] rejected=[]
+
+  caps -> kept [{'amount_usd': '110', 'effective_date': '2026-10-05', 'quote': 'The shared cap published and effective on 2026-10-05 is $110.', 'model_quote': 'The shared cap published and effective on 2026-10-05 is $110', 'model_quote_verbatim': True}] rejected=[('caps', "value of 'amount_usd' is not in the question")]
+  ad ids -> kept ['ad_09'] rejected=[('per_ad_values', "ad_id 'ad_000' does not appear in the question text")]

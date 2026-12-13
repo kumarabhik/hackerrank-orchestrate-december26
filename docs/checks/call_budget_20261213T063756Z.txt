@@ -1,0 +1,23 @@
+clock (UTC): 2026-12-13T06:37:56Z
+scored requests: 500
+
+S4 directive extraction: 281 requests with at least one signal (1 call each)
+   per_ad_value   6 requests
+   extra_gate     80 requests
+   test_price     14 requests
+   ordering       3 requests
+   named_record   57 requests
+   text_cap       18 requests
+   scenario_spend 2 requests
+   test_design    185 requests
+   other_price    40 requests
+
+S2a creative judgement: 22 text/mixed (request, ad) pairs (1 call each; gate cap 40); visual-only pairs not sent to the text model: 18
+
+S5 planner text: minimum 500 (1 call per request); upper bound 4500 (8 tool calls + 1 repair per request)
+
+(context, not in the total) S6 media pre-pass: 88 files, 84 unique by sha256, by type {'.mp4': 28, '.jpg': 60}; at least 84 vision calls, more for video frames (stage blocked)
+
+LLM_DAILY_REQUEST_CAP: not set; default 200 used
+TOTAL live calls (S4 + S2a + S5): minimum 803, upper bound 4803
+days at the daily cap: minimum 5, upper bound 25 (cache hits on a re-run cost 0 calls)

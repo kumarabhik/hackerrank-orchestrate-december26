@@ -1,0 +1,6 @@
+clock (UTC): 2026-12-12T20:02:58Z
+requests: scored 500, sample 37
+1. code/evidence reproduces challenge.candidates for 537 requests (2100 candidate rows): 0 differences []
+2. sample allocations 37/37
+3. scored plans equal docs/checks/plans_after_fixA.json: 500/500 []
+EVIDENCE PORT CHECK: PASS

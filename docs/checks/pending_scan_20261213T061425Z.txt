@@ -1,0 +1,8 @@
+clock (UTC): 2026-12-13T06:14:25Z; draft: planted.csv
+pending source values: 67
+written as null: 66
+written as 0: 1
+written as another value: 0
+eligible row missing from the draft: 0
+   ('case_597', 'ad_09', 'scope_642', 'primary.value = 0')
+PENDING SCAN: FAIL

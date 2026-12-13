@@ -1,0 +1,21 @@
+case_636: cache entry found (key 84cff4e66239…)
+{
+ "per_ad_values": [
+  {
+   "ad_id": "ad_N",
+   "value_usd": "25",
+   "basis": "per arm",
+   "quote": "reserve an experiment at $25 of media for each arm"
+  }
+ ],
+ "effective_date": null,
+ "gates": [],
+ "test_prices": [],
+ "ordering": [
+  {
+   "instruction": "book the current Copilot ad with mature results up to the Northeast rollout cap",
+   "quote": "First book the current Copilot ad with mature results up to the Northeast rollout cap"
+  }
+ ],
+ "named_records": []
+}

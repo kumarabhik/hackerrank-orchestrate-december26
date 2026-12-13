@@ -1,0 +1,11 @@
+clock (UTC): 2026-12-13T07:17:36Z
+docs/checks/planner_samples_20261213T065841Z.txt  sha256 b9842b009761b420fe2b24c9f3a1e94f2bd869611bbcdf193eaa5ebbaecfea35  id matches 1
+   moved to docs/checks/quarantine/planner_samples_20261213T065841Z.txt (hash unchanged True)
+   redacted copy docs/checks/planner_samples_20261213T065841Z_redacted_20261213T071736Z.txt (id matches 0)
+code/traces/runs/20261213T065841Z/case_01.json  sha256 46c4df65a223abc7cf23774c0cb526d452e7c30e3b36ca99e922917ba7471562  id matches 2
+   moved to docs/checks/quarantine/runs_20261213T065841Z/case_01.json (hash unchanged True)
+   redacted copy code/traces/runs/20261213T065841Z_redacted_20261213T071736Z/case_01.json (id matches 0)
+code/traces/runs/20261213T065841Z/case_02.json  sha256 b3c49ebe3a810f5d29e368437d5e796528e0f9e03a620498c5a11c6959723c52  id matches 3
+   moved to docs/checks/quarantine/runs_20261213T065841Z/case_02.json (hash unchanged True)
+   redacted copy code/traces/runs/20261213T065841Z_redacted_20261213T071736Z/case_02.json (id matches 0)
+original run folder now holds: []

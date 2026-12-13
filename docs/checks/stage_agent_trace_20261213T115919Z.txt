@@ -1,0 +1,11 @@
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/00bba643/hackerrank-orchestrate-december26/docs/checks/planner_token_sizes.py
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/54d80b45/hackerrank-orchestrate-december26/.env.example
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/552c20a0/hackerrank-orchestrate-december26/.env.example
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/7697d49a/hackerrank-orchestrate-december26/docs/checks/planner_token_sizes.py
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/7e1f2499/hackerrank-orchestrate-december26/.env.example
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/b37bde65/hackerrank-orchestrate-december26/docs/checks/planner_token_sizes.py
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/e1efd3f1/hackerrank-orchestrate-december26/docs/checks/planner_token_sizes.py
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/f6047491/hackerrank-orchestrate-december26/docs/checks/token_calibration.py
+   skipped by name: kiro/5f5516b9ca5a2b48/sess_c3e6861e-cb8b-4e99-a276-f74fc2a8ba20/snapshots/f93efef2/hackerrank-orchestrate-december26/docs/checks/planner_token_sizes.py
+staged files 1017; skipped 9; key patterns redacted 0; organisation ids redacted 1 (in 1 files); left after redaction: keys 0, ids 0
+wrote agent-trace.zip: 1017 members; integrity OK

@@ -1,0 +1,74 @@
+clock (UTC): 2026-12-13T06:11:17Z
+case_82 (as_of 2026-10-06): match
+   older  2026-09-29: The shared cap published and effective on 2026-09-29 was $133.
+   newer  2026-10-05: The shared cap published and effective on 2026-10-05 is $110.
+   cap used by the solver: 110.0; cap stated in the newer sentence: 110.0; newer sentence in force at as_of: True
+case_143 (as_of 2026-02-04): match
+   older  2026-01-28: The shared cap published and effective on 2026-01-28 was $153.
+   newer  2026-02-03: The shared cap published and effective on 2026-02-03 is $145.
+   cap used by the solver: 145.0; cap stated in the newer sentence: 145.0; newer sentence in force at as_of: True
+case_165 (as_of 2026-10-06): match
+   older  2026-09-29: The shared cap published and effective on 2026-09-29 was $133.
+   newer  2026-10-05: The shared cap published and effective on 2026-10-05 is $125.
+   cap used by the solver: 125.0; cap stated in the newer sentence: 125.0; newer sentence in force at as_of: True
+case_207 (as_of 2026-08-25): match
+   older  2026-08-18: The shared cap published and effective on 2026-08-18 was $128.
+   newer  2026-08-24: The shared cap published and effective on 2026-08-24 is $105.
+   cap used by the solver: 105.0; cap stated in the newer sentence: 105.0; newer sentence in force at as_of: True
+case_221 (as_of 2026-11-11): match
+   older  2026-11-04: The shared cap published and effective on 2026-11-04 was $138.
+   newer  2026-11-10: The shared cap published and effective on 2026-11-10 is $115.
+   cap used by the solver: 115.0; cap stated in the newer sentence: 115.0; newer sentence in force at as_of: True
+case_264 (as_of 2026-02-18): match
+   older  2026-02-11: The shared cap published and effective on 2026-02-11 was $148.
+   newer  2026-02-17: The shared cap published and effective on 2026-02-17 is $140.
+   cap used by the solver: 140.0; cap stated in the newer sentence: 140.0; newer sentence in force at as_of: True
+case_332 (as_of 2026-08-19): match
+   older  2026-08-12: The shared cap published and effective on 2026-08-12 was $128.
+   newer  2026-08-18: The shared cap published and effective on 2026-08-18 is $105.
+   cap used by the solver: 105.0; cap stated in the newer sentence: 105.0; newer sentence in force at as_of: True
+case_333 (as_of 2026-05-19): match
+   older  2026-05-12: The shared cap published and effective on 2026-05-12 was $158.
+   newer  2026-05-18: The shared cap published and effective on 2026-05-18 is $135.
+   cap used by the solver: 135.0; cap stated in the newer sentence: 135.0; newer sentence in force at as_of: True
+case_375 (as_of 2026-02-04): match
+   older  2026-01-28: The shared cap published and effective on 2026-01-28 was $153.
+   newer  2026-02-03: The shared cap published and effective on 2026-02-03 is $130.
+   cap used by the solver: 130.0; cap stated in the newer sentence: 130.0; newer sentence in force at as_of: True
+case_383 (as_of 2026-11-17): match
+   older  2026-11-10: The shared cap published and effective on 2026-11-10 was $128.
+   newer  2026-11-16: The shared cap published and effective on 2026-11-16 is $120.
+   cap used by the solver: 120.0; cap stated in the newer sentence: 120.0; newer sentence in force at as_of: True
+case_386 (as_of 2026-10-21): match
+   older  2026-10-14: The shared cap published and effective on 2026-10-14 was $148.
+   newer  2026-10-20: The shared cap published and effective on 2026-10-20 is $140.
+   cap used by the solver: 140.0; cap stated in the newer sentence: 140.0; newer sentence in force at as_of: True
+case_392 (as_of 2026-02-18): match
+   older  2026-02-11: The shared cap published and effective on 2026-02-11 was $148.
+   newer  2026-02-17: The shared cap published and effective on 2026-02-17 is $125.
+   cap used by the solver: 125.0; cap stated in the newer sentence: 125.0; newer sentence in force at as_of: True
+case_401 (as_of 2026-08-19): match
+   older  2026-08-12: The shared cap published and effective on 2026-08-12 was $128.
+   newer  2026-08-18: The shared cap published and effective on 2026-08-18 is $120.
+   cap used by the solver: 120.0; cap stated in the newer sentence: 120.0; newer sentence in force at as_of: True
+case_416 (as_of 2026-10-21): match
+   older  2026-10-14: The shared cap published and effective on 2026-10-14 was $148.
+   newer  2026-10-20: The shared cap published and effective on 2026-10-20 is $125.
+   cap used by the solver: 125.0; cap stated in the newer sentence: 125.0; newer sentence in force at as_of: True
+case_495 (as_of 2026-08-25): match
+   older  2026-08-18: The shared cap published and effective on 2026-08-18 was $128.
+   newer  2026-08-24: The shared cap published and effective on 2026-08-24 is $120.
+   cap used by the solver: 120.0; cap stated in the newer sentence: 120.0; newer sentence in force at as_of: True
+case_500 (as_of 2026-11-11): match
+   older  2026-11-04: The shared cap published and effective on 2026-11-04 was $138.
+   newer  2026-11-10: The shared cap published and effective on 2026-11-10 is $130.
+   cap used by the solver: 130.0; cap stated in the newer sentence: 130.0; newer sentence in force at as_of: True
+case_515 (as_of 2026-05-19): match
+   older  2026-05-12: The shared cap published and effective on 2026-05-12 was $158.
+   newer  2026-05-18: The shared cap published and effective on 2026-05-18 is $150.
+   cap used by the solver: 150.0; cap stated in the newer sentence: 150.0; newer sentence in force at as_of: True
+case_523 (as_of 2026-11-17): match
+   older  2026-11-10: The shared cap published and effective on 2026-11-10 was $128.
+   newer  2026-11-16: The shared cap published and effective on 2026-11-16 is $105.
+   cap used by the solver: 105.0; cap stated in the newer sentence: 105.0; newer sentence in force at as_of: True
+requests: 18; match: 18; mismatch: 0

@@ -1,0 +1,14 @@
+clock (UTC): 2026-12-13T10:18:20Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+daily cap 200 (default); live calls today so far 116; left today 84; pacing 30/min (default)
+gate verdicts: gate_verdicts_20261213T064935Z.json (0 sample pairs)
+token pacing: 8000 tokens per minute (GROQ_TPM default); planner max_tokens 1500
+live-call cap for this run: 6 (S4 1, planner 5); planner attempts per case: 3 (a 429 is waited out and does not count)
+   case_01   s4=ok(cache) planner=fallback attempts=3 live=3 finish=['stop', 'stop', 'stop'] reasons=[['comparisons[0].varied must be a list of strings'], ['comparisons[1].arms must list at least two arms'], ['comparisons[0].varied must be a list of strings']]
+   case_06   s4=no_signal planner=stopped attempts=3 live=2 finish=['stop', 'stop', ''] reasons=[['rationale is 625 characters (at most 600)'], ['rationale is 656 characters (at most 600)'], 'CallCapExceeded: groq: live call cap of 5 reached; call refu']
+
+live calls: S4 0, planner 5, total 5 (cap 6); S4: {'requests': 2, 'with_signal': 1, 'ok': 1, 'failed': [], 'live_calls': 0, 'cache_hits': 1, 'rejected_values': 0}
+429 waits: 0 (seconds requested []); token-window waits: 3 (total 112.1 s)
+planner cache hits: 0
+STOP at case_06: stopped (CallCapExceeded: groq: live call cap of 5 reached; call refused). Cases done are cached; resume with: python -B -I docs/checks/planner_samples_run.py --cap 150

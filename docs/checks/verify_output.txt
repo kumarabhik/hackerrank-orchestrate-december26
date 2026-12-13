@@ -1,0 +1,598 @@
+
+==============================================================================
+A1. dataset/ files: size and sha256 (identical hashes grouped)
+==============================================================================
+ab_tests.sqlite                                  221184  b6710b43a4bdd51d917506df2896c56ee8331ae3c1e54def7d15923df96a1cb9
+ad_limits.sqlite                                 184320  eac1f09d82df866917ae7a4fd39e9e1f7ec14fd65e8f28cc3034b931868c15e2
+ads.sqlite                                        81920  1d643d1cacc879c695c28936f6e266aba109cc5faaf305ee978781b0387c9d1a
+campaign_briefs/amazon.md                           656  05d360b3d8222b3f64a3e7872cc8d9cc795aa127b46879b36a8f96be2a585f0d
+campaign_briefs/amul.md                             657  a14e05521cf02ed71c990100dfe157c08eb9fd5647345e155240bef1a3b04137
+campaign_briefs/apple.md                            722  4d733b55cde6ac15203d850c657c82db3dca3629e0ed30b12bd791e70715afc2
+campaign_briefs/att.md                             1102  d32de9be75bee0ac9acf9eed265d8c6121074b2ef7566b9370e6c3b8ffd7cc08
+campaign_briefs/barnes-and-noble.md                 829  db02299a26da24526eeba7fb15d969383d66ab82be56e6bb683c295afb46d246
+campaign_briefs/bose.md                             726  c268a0c4d1978ffa9ebcf8e33f9d88e19fdae0601a428f937d56fc3c2b598b0a
+campaign_briefs/cadbury.md                         1076  b7681b236b0a682037d25ba2c83d27feb1e648e4a7f793b9596b7e8bbed5272a
+campaign_briefs/chagee.md                           696  cff147af40148323da0c06a1954bfefcf1ac98a27e3cfa8b986abeab763ae475
+campaign_briefs/cursor.md                           718  c911cf2dd4001220fe43ffecbd600f7a5dca293eeece80bb622ee646b01890bf
+campaign_briefs/dailyobjects.md                     702  7c424f81060ed91a7ca5e4ac1d0bef0aab1842cca729ebb587ebc532df664de6
+campaign_briefs/draftkings.md                       688  40323af72b8fd918343e18ba89cbe1fafbf59f20b064fbee0a47ecbf7bb6d455
+campaign_briefs/fanout.md                           722  bbb886dc1ce0b21c5a6062c362e6e7ba1b02db9ea2d759c93c7f4026d11eccaa
+campaign_briefs/flipkart.md                         674  7750970e019af676e4735e8989629e09dfc4967a3a5d38f0c405cfee8b32f9c6
+campaign_briefs/github.md                           773  0fd1e3716e4b1989337e1fbffca585ba31b608dc6775e6e600b0285c1c778dd3
+campaign_briefs/hersheys.md                         713  a68f5a0bda12cd1dfc7ba835b1c20ab6d93f409de2e837952ed48adaf42b037d
+campaign_briefs/ikea.md                             665  e2c5bd7ba5a33c7a538599179248cf0805e7cce4ef5d6abad801d9b4560ed2e3
+campaign_briefs/jbl.md                              641  cd588c3d4a38ebd998022ce65d18bb93ea9baf9849c6d62721d975ca63d7f32d
+campaign_briefs/linkedin.md                         699  1eea082e911ecb13eba8a74d1355909589a4ea2d6ca3a25b19f44b47cc2abc5e
+campaign_briefs/lovable.md                          679  bf6afd6dfbf23ca31140784b490afffb0e83e85cbe12ada9f36dcba70bbcd29b
+campaign_briefs/nike.md                             672  44519453fdb6937cffaf9da4df907302c94db712bd446785a5ce50fd2b660793
+campaign_briefs/nvidia.md                           707  664681f529e681b11c47ac71a03f8f229adf3bb1f90efefa843727319f8c3dda
+campaign_briefs/postman.md                         1028  d9bc59f77fa6e5d60023fd1eb09c134e4eee8c547baf4610366ae65eaa40a881
+campaign_briefs/puma.md                             701  b957ed2ae610bca250fae305fc1f454746d95960d5ce22836369b5dd979ea00f
+campaign_briefs/ramp.md                             752  c4316051c36947a2a2cb77248c119d7abc247d22685fc4ce7cc5bd084a414226
+campaign_briefs/red-bull.md                         657  cd44fb77d5c300debc9d13176ce7c57cc10dabd318fcd4e8dfaef169b1aa9e55
+campaign_briefs/renault.md                          680  c0192bb7b23c7d35cec81d9aae1b6e37f293c35894edce875edf1231a89cf689
+campaign_briefs/samsung.md                          768  7ccd10922c1f3bad7d4a50a8793603166fc379b2658eabd98be1f3a55f1e83f6
+campaign_briefs/starbucks.md                       1101  3108d047b3f5196776d5e8185b3007d41d591e72b18d90da8377fc6d5a7cca71
+campaign_briefs/stripe.md                           711  68367224fafeb26e19244b5144d7b38180779cd732b7b152284c2d63b9a646ff
+campaign_briefs/target.md                           925  955131903398eb757b752dba613eeda372c37b9082ae1f652e347c9b2ebc5a60
+case_scopes.sqlite                               217088  ccfd591d053aedc31ed8deac245f63cdc1ffe395ec6df1a5864c911c165167c2
+delivery_report.sqlite                           204800  74f535b472627766b3ba6e24c1a17a5cf326e30935682937cc2584d9a31c78c1
+marketing_requests - Copy.csv                    264084  bd60db76ca825e5ef6a67da01a16fa73d169baba00bd3cff5865db974f10e5a4
+marketing_requests.csv                           264084  bd60db76ca825e5ef6a67da01a16fa73d169baba00bd3cff5865db974f10e5a4
+outcome_reports.sqlite                           921600  2fed5ee3fcdd6aaaf552dd4575508a0b2e94de55edee7746669274e71341bda0
+output.csv                                          147  cfe8af54c123f8acc3902d08bf20f2186167f2a21cc9b96ee3de0c6a50ab0268
+output_json.md                                     4568  990b48c3f7c01d63d6c38e95b4ababa92d60cfd464f32b4cfcff0c25e30a4a8d
+sample_marketing_requests.csv                     20306  a094dd534a3aac58dacd851c9ab3e5f04766c89a572e1c3ddc6f98d1ce3fa4d5
+sample_output - Copy.csv                         204678  5b960ed99295102ab2a8cfcbfe37ecf639c28edd82d2d781ffebb94ec52aa93c
+sample_output.csv                                204678  5b960ed99295102ab2a8cfcbfe37ecf639c28edd82d2d781ffebb94ec52aa93c
+secondary_reports.sqlite                         417792  da862c65115f33fcae075259ef8ed88999cb7489e0d83e9be8035fd1f4389465
+video_segment_metrics.sqlite                     106496  3c71be2355289c034c7e5116a1d53a9e8c329f794718ecb0b58343cf759806b1
+media/: 88 files, 23412768 bytes (hashes in duplicate check below)
+Duplicate-hash groups: 6
+  bd60db76ca825e5e…  ['marketing_requests - Copy.csv', 'marketing_requests.csv']
+  951577ec4a09c808…  ['media/chagee/tiramisu-teas-1-1714832280077078-01.jpg', 'media/chagee/tiramisu-teas-2-1891550318706123-01.jpg']
+  bc48b62056e162a1…  ['media/chagee/tiramisu-teas-1-1714832280077078-02.jpg', 'media/chagee/tiramisu-teas-2-1891550318706123-02.jpg']
+  d62dd3a0d7a83e5c…  ['media/chagee/tiramisu-teas-1-1714832280077078-03.jpg', 'media/chagee/tiramisu-teas-2-1891550318706123-03.jpg']
+  a925d723be15e7ba…  ['media/ikea/wall-anchoring-dresser-1642332730796213.jpg', 'media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg']
+  5b960ed99295102a…  ['sample_output - Copy.csv', 'sample_output.csv']
+
+==============================================================================
+A2. SQLite schemas, row counts, constraints
+==============================================================================
+SQLite files found: 8
+
+--- ab_tests.sqlite :: ab_tests  rows=210
+CREATE TABLE "ab_tests" ( comparison_id TEXT NOT NULL, arm_id TEXT NOT NULL, delivery_id TEXT NOT NULL, assignment_method TEXT NOT NULL, changed_element TEXT NOT NULL, held_fixed TEXT NOT NULL, reported_on TEXT NOT NULL, PRIMARY KEY (comparison_id,arm_id,delivery_id) )
+  CHECK constraints: 0 | UNIQUE: [] | PK: ['PRIMARY KEY (comparison_id,arm_id,delivery_id)']
+
+--- ad_limits.sqlite :: ad_limits  rows=792
+CREATE TABLE ad_limits ( limit_id TEXT PRIMARY KEY NOT NULL, scope_id TEXT NOT NULL, ad_id TEXT NOT NULL, max_spend_usd REAL CHECK (max_spend_usd >= 0), remaining_capacity INTEGER CHECK (remaining_capacity >= 0), effective_on TEXT NOT NULL, reported_on TEXT NOT NULL, reason TEXT NOT NULL, CHECK (max_spend_usd IS NOT NULL OR remaining_capacity IS NOT NULL) )
+  CHECK constraints: 3 | UNIQUE: [] | PK: inline
+
+--- ads.sqlite :: ads  rows=221
+CREATE TABLE "ads" ( ad_id TEXT PRIMARY KEY NOT NULL, campaign_id TEXT NOT NULL, ad_copy TEXT, cta TEXT, media_path TEXT NOT NULL DEFAULT '', ad_source TEXT NOT NULL CHECK (ad_source IN ('campaign','peer')), brand TEXT NOT NULL, UNIQUE (campaign_id, ad_id) )
+  CHECK constraints: 1 | UNIQUE: ['UNIQUE (campaign_id, ad_id)'] | PK: inline
+
+--- case_scopes.sqlite :: case_scopes  rows=1239
+CREATE TABLE case_scopes ( scope_id TEXT PRIMARY KEY NOT NULL, case_id TEXT, country TEXT NOT NULL, region TEXT, audience TEXT NOT NULL, platform TEXT NOT NULL, channel TEXT NOT NULL, device TEXT, os TEXT, language TEXT, age_band TEXT, eligible INTEGER CHECK (eligible IN (0,1)), max_spend_usd REAL CHECK (max_spend_usd >= 0), CHECK (case_id IS NOT NULL AND eligible IS NOT NULL OR case_id IS NULL AND eligible IS NULL AND max_spend_usd IS NULL) )
+  CHECK constraints: 3 | UNIQUE: [] | PK: inline
+
+--- delivery_report.sqlite :: delivery_report  rows=2155
+CREATE TABLE delivery_report ( delivery_id TEXT PRIMARY KEY NOT NULL, scope_id TEXT NOT NULL, delivery_date TEXT NOT NULL, impressions INTEGER NOT NULL CHECK (impressions >= 0), clicks INTEGER NOT NULL CHECK (clicks >= 0), interactions INTEGER CHECK (interactions >= 0), video_starts INTEGER CHECK (video_starts >= 0), spend_usd REAL NOT NULL CHECK (spend_usd >= 0), ad_id TEXT NOT NULL )
+  CHECK constraints: 5 | UNIQUE: [] | PK: inline
+
+--- outcome_reports.sqlite :: outcome_reports  rows=4571
+CREATE TABLE outcome_reports ( report_id TEXT PRIMARY KEY NOT NULL, delivery_id TEXT NOT NULL, event TEXT NOT NULL, stage TEXT NOT NULL CHECK (stage IN ('funnel','outcome')), count INTEGER CHECK (count >= 0), reported_on TEXT NOT NULL, settles_on TEXT, measurement_definition TEXT, CHECK (settles_on IS NULL OR (count IS NULL AND settles_on >= reported_on)), UNIQUE (delivery_id,event,reported_on) )
+  CHECK constraints: 3 | UNIQUE: ['UNIQUE (delivery_id,event,reported_on)'] | PK: inline
+
+--- secondary_reports.sqlite :: secondary_reports  rows=2193
+CREATE TABLE secondary_reports ( report_id TEXT PRIMARY KEY NOT NULL, delivery_id TEXT NOT NULL, metric TEXT NOT NULL, numerator INTEGER CHECK (numerator BETWEEN 0 AND denominator), denominator INTEGER CHECK (denominator >= 0), window_days INTEGER NOT NULL CHECK (window_days >= 0), reported_on TEXT NOT NULL, settles_on TEXT, CHECK (numerator IS NULL OR denominator IS NOT NULL), CHECK (settles_on IS NULL OR (numerator IS NULL AND settles_on >= reported_on)), UNIQUE (delivery_id,metric,reported_on) )
+  CHECK constraints: 5 | UNIQUE: ['UNIQUE (delivery_id,metric,reported_on)'] | PK: inline
+
+--- video_segment_metrics.sqlite :: video_segment_metrics  rows=594
+CREATE TABLE video_segment_metrics ( segment_report_id TEXT PRIMARY KEY NOT NULL, delivery_id TEXT NOT NULL, segment_start_ms INTEGER NOT NULL CHECK (segment_start_ms >= 0), segment_end_ms INTEGER NOT NULL CHECK (segment_end_ms > segment_start_ms), playbacks_at_start INTEGER NOT NULL CHECK (playbacks_at_start >= 0), playbacks_at_end INTEGER NOT NULL CHECK (playbacks_at_end BETWEEN 0 AND playbacks_at_start), cta_clicks INTEGER CHECK (cta_clicks >= 0), reported_on TEXT NOT NULL )
+  CHECK constraints: 5 | UNIQUE: [] | PK: inline
+
+SQLite files named in problem_statement 'Files Provided': 8 ['ab_tests', 'ad_limits', 'ads', 'case_scopes', 'delivery_report', 'outcome_reports', 'secondary_reports', 'video_segment_metrics']
+Missing vs named: [] | extra: []
+
+==============================================================================
+A3. Campaign briefs
+==============================================================================
+brief files: 30; unique campaign_ids: 30
+campaign_ids in requests: 30 | without brief: [] | briefs unused: []
+
+==============================================================================
+A4. Media paths
+==============================================================================
+ads with media_path: 213 / 221; empty media_path: ['ad_59', 'ad_12', 'ad_62', 'ad_58', 'ad_61', 'ad_60', 'ad_163', 'ad_162']
+missing files: 0 []
+orphan media files (not referenced by any ad): 0 []
+media by extension: {'.jpg': 60, '.mp4': 28}
+ads whose media_path is a newline-separated list (carousel/multi-image): [('ad_36', 8), ('ad_104', 3), ('ad_106', 3), ('ad_33', 8), ('ad_103', 3), ('ad_153', 8)]
+ads by (source, media kind): {('campaign', 'image'): 107, ('campaign', 'video'): 92, ('campaign', 'none'): 8, ('peer', 'image'): 14}
+media files referenced by >1 ad: [('media/att/bring-your-phone-still-1448495016928983.jpg', 4), ('media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4', 3), ('media/jbl/soundgear-sisters-getaway-1148597707925628.mp4', 3), ('media/lovable/tools-that-fit-15s-2671352843267916.mp4', 7), ('media/postman/api-platform-finserv-guide-4126846444292440.jpg', 3), ('media/ramp/ai-spend-visibility-29895819873336825.jpg', 2), ('media/github/one-patch-every-repo-1029248403561261.mp4', 2), ('media/draftkings/battle-royale-app-1697032385453118.jpg', 4), ('media/puma/app-exclusive-drops-1080446293931056.jpg', 2), ('media/nike/air-monarch-on-and-off-field-1362780035846833.jpg', 4), ('media/puma/app-early-access-1829335934289583.jpg', 3), ('media/jbl/soundgear-sisters-training-1022795287549995.mp4', 4)]
+
+==============================================================================
+A5. Referential integrity (orphan counts)
+==============================================================================
+delivery.scope_id not in case_scopes: 0
+delivery.ad_id not in ads: 0
+outcome_reports.delivery_id not in delivery_report: 0
+secondary_reports.delivery_id not in delivery_report: 0
+video_segment_metrics.delivery_id not in delivery_report: 0
+ab_tests.delivery_id not in delivery_report: 0
+ad_limits.scope_id not in case_scopes: 0
+ad_limits.ad_id not in ads: 0
+ad_limits (scope, ad) pairs with no delivery of that ad in that scope: 0
+campaign-ad deliveries in peer scopes: 0 | peer-ad deliveries in client scopes: 0
+
+==============================================================================
+A6. Request coverage
+==============================================================================
+scored: rows=500 unique case_ids=500 without any case_scopes row=[]
+   without an eligible scope=0
+sample: rows=37 unique case_ids=37 without any case_scopes row=[]
+   without an eligible scope=0
+sample∩scored case_ids: [] | scored id range: 36 - 643 | sample ids outside 01-35: ['case_636', 'case_637']
+sample case_ids present in sample_output: 37 / 37
+case_ids in case_scopes not in either request file: 0
+
+==============================================================================
+A7. Vocabulary
+==============================================================================
+scored: success_event not in outcome_reports.event: []
+scored: secondary_metric not in secondary_reports.metric: []
+scored: objectives: {'net_value': 52, 'cost_per_outcome': 418, 'max_confirmed_outcomes': 30} | operators: {'<=': 490, '>=': 10}
+sample: success_event not in outcome_reports.event: []
+sample: secondary_metric not in secondary_reports.metric: []
+sample: objectives: {'cost_per_outcome': 34, 'max_confirmed_outcomes': 1, 'net_value': 2} | operators: {'<=': 33, '>=': 4}
+scored: requests whose success_event never appears in their own scopes: 0 []
+scored: requests whose secondary_metric never appears in their own scopes: 0 []
+sample: requests whose success_event never appears in their own scopes: 0 []
+sample: requests whose secondary_metric never appears in their own scopes: 0 []
+outcome_reports with measurement_definition set: 522 of 4571
+   of which on peer-scope deliveries: 90
+
+==============================================================================
+B1/B2. outcome_reports snapshots and pending
+==============================================================================
+(delivery, event) pairs: 4402 | with >1 snapshot: 167
+rows with count NULL: 62 | of which settles_on set: 62
+rows with settles_on set and non-null count (should be 0): 0
+scored: request-visible multi-snapshot series=167; latest<=as_of differs from earliest=114; latest visible is NULL although settles_on<=as_of=0
+sample: request-visible multi-snapshot series=0; latest<=as_of differs from earliest=0; latest visible is NULL although settles_on<=as_of=0
+all multi-snapshot outcome series, earliest vs latest count differ: 167
+
+==============================================================================
+B3. secondary_reports snapshots
+==============================================================================
+(delivery, metric) pairs: 2116 | with >1 snapshot: 76
+rows numerator NULL: 77 | NULL with settles_on: 77 | NULL numerator AND NULL settles_on: 0
+rows denominator NULL: 0 | denominator 0: 0
+window_days: {2: 3, 3: 1660, 4: 6, 5: 6, 6: 10, 7: 502, 8: 6}
+scored: request-visible multi-snapshot series=15; latest<=as_of differs from earliest=5; stale-null=0
+sample: request-visible multi-snapshot series=61; latest<=as_of differs from earliest=0; stale-null=0
+
+==============================================================================
+B4. ad_limits
+==============================================================================
+rows: 792 | effective_on > reported_on: 68 | effective_on < reported_on: 0
+max_spend only: 774 | capacity only: 0 | both: 18 | max_spend = 0: 21
+(scope, ad) keys: 424 | keys with >1 limit row: 194
+reason text on rows with remaining_capacity (top 8):
+     1  Boston operations cleared up to $55 of additional spend for this placement and variant.
+     1  Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local
+     1  Updated operations approval for verified response capacity for the assigned guide. Availability is local and c
+     1  Updated operations approval for Soundgear Clips stock in the eligible delivery zone. Availability is local and
+     1  Updated operations approval for participating retailer stock for featured flavors. Availability is local and c
+     1  Updated operations approval for compatible case models in serviceable pin codes. Availability is local and can
+     1  Updated operations approval for participating store pickup slots. Availability is local and cannot be transfer
+     1  Updated operations approval for inventory for eligible Fold8 switchers. Availability is local and cannot be tr
+capacity-row reason keyword counts: {'$': 1, 'spend': 1, 'slot': 2, 'capacity': 1, 'guide': 1, 'stock': 5, 'order': 1, 'unit': 1, 'appointment': 1}
+scored: limits on the request's scopes=782; effective_on > as_of=184; reported_on > as_of=116
+sample: limits on the request's scopes=10; effective_on > as_of=0; reported_on > as_of=0
+
+==============================================================================
+B5. case_scopes
+==============================================================================
+total: 1239 | eligible=0: 468 | eligible=1: 726 | peer (case_id NULL): 45
+max_spend_usd = 0: 29 | eligible with NULL max_spend: 80 | ineligible with non-NULL max_spend: 0
+scope_id is PRIMARY KEY -> one case_id per scope_id by construction. Duplicate attribute-tuples across cases:
+   attribute tuples reused by >1 client scope: 490
+   within-case (region, os, platform) groups mixing eligible and ineligible scopes: 78
+
+==============================================================================
+C1a. Baseline v1 (one best ad per scope, cap=min(scope, ad)) vs v2 (shared scope cap, ad sub-caps)
+==============================================================================
+v1: 35/37 exact allocation+unallocated; misses: ['case_16', 'case_26']
+v2: 37/37 exact allocation+unallocated; misses: []
+
+==============================================================================
+C1. Reproduce worked answers with the rule baseline v2 (37 samples)
+==============================================================================
+case_01   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=4/4
+case_02   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=10/10
+case_03   max_confirmed_outcomes MATCH    alloc=ok unalloc=ok dm=10/10
+case_04   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=10/10
+case_05   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=10/10
+case_06   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_07   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_08   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=10/10
+case_09   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_10   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_11   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_12   net_value              MATCH    alloc=ok unalloc=ok dm=8/8
+case_13   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_14   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=10/10
+case_15   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_16   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_17   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_18   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_19   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_20   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=10/10
+case_21   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_22   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_23   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=10/10
+case_24   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_25   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_26   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_27   net_value              MATCH    alloc=ok unalloc=ok dm=8/8
+case_28   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_29   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_30   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_31   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=8/8
+case_32   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=2/2
+case_33   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=1/1
+case_34   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=1/1
+case_35   cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=2/2
+case_636  cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=2/2
+case_637  cost_per_outcome       MATCH    alloc=ok unalloc=ok dm=2/2
+
+SUMMARY allocations match 37/37, unallocated match 37/37, decision-metric rows recomputed 270/270
+mismatched cases: []
+
+==============================================================================
+C1b. Hand-checked targets from the design brief (derived, not asserted)
+==============================================================================
+case_01: budget=180.0 baseline=[('ad_12', 'scope_110', 55.0), ('ad_13', 'scope_29', 110.0)] unalloc=15.0
+   ad_12   scope_110  elig=1 spend=72.0   out=8   conf cpo=9.0 net=None rate=4.0 conf meets=True scope_cap=70.0 ad_cap=55.0(ad-limit_01)
+   ad_13   scope_110  elig=1 spend=72.0   out=12  conf cpo=6.0 net=None rate=12.0 conf meets=False scope_cap=70.0 ad_cap=None(None)
+   ad_12   scope_29   elig=1 spend=90.0   out=9   conf cpo=10.0 net=None rate=None pend meets=None scope_cap=110.0 ad_cap=None(None)
+   ad_13   scope_29   elig=1 spend=90.0   out=15  conf cpo=6.0 net=None rate=3.33 conf meets=True scope_cap=110.0 ad_cap=None(None)
+case_02: budget=171.0 baseline=[('ad_04', 'scope_40', 77.0), ('ad_05', 'scope_54', 77.0)] unalloc=17.0
+   ad_01   scope_35   elig=0 spend=68.0   out=21  conf cpo=3.24 net=None rate=4.55 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_02   scope_35   elig=0 spend=75.0   out=27  conf cpo=2.78 net=None rate=3.57 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_03   scope_35   elig=0 spend=63.0   out=30  conf cpo=2.1 net=None rate=18.92 conf meets=False scope_cap=None ad_cap=None(None)
+   ad_04   scope_35   elig=0 spend=59.0   out=19  conf cpo=3.11 net=None rate=5.0 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_05   scope_35   elig=0 spend=68.0   out=24  conf cpo=2.83 net=None rate=4.0 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_01   scope_40   elig=1 spend=62.0   out=13  conf cpo=4.77 net=None rate=7.14 conf meets=True scope_cap=77.0 ad_cap=None(None)
+   ad_02   scope_40   elig=1 spend=82.0   out=16  conf cpo=5.12 net=None rate=None pend meets=None scope_cap=77.0 ad_cap=None(None)
+   ad_03   scope_40   elig=1 spend=58.0   out=10  conf cpo=5.8 net=None rate=9.09 conf meets=False scope_cap=77.0 ad_cap=None(None)
+   ad_04   scope_40   elig=1 spend=75.0   out=19  conf cpo=3.95 net=None rate=5.0 conf meets=True scope_cap=77.0 ad_cap=None(None)
+   ad_05   scope_40   elig=1 spend=72.0   out=20  conf cpo=3.6 net=None rate=20.0 conf meets=False scope_cap=77.0 ad_cap=None(None)
+   ad_01   scope_54   elig=1 spend=79.0   out=8   conf cpo=9.88 net=None rate=11.11 conf meets=False scope_cap=77.0 ad_cap=None(None)
+   ad_02   scope_54   elig=1 spend=68.0   out=21  conf cpo=3.24 net=None rate=19.23 conf meets=False scope_cap=77.0 ad_cap=None(None)
+   ad_03   scope_54   elig=1 spend=65.0   out=13  conf cpo=5.0 net=None rate=7.14 conf meets=True scope_cap=77.0 ad_cap=None(None)
+   ad_04   scope_54   elig=1 spend=82.0   out=16  conf cpo=5.12 net=None rate=None pend meets=None scope_cap=77.0 ad_cap=None(None)
+   ad_05   scope_54   elig=1 spend=52.0   out=19  conf cpo=2.74 net=None rate=5.0 conf meets=True scope_cap=77.0 ad_cap=None(None)
+   ad_01   scope_64   elig=0 spend=70.0   out=30  conf cpo=2.33 net=None rate=18.92 conf meets=False scope_cap=None ad_cap=None(None)
+   ad_02   scope_64   elig=0 spend=53.0   out=26  conf cpo=2.04 net=None rate=3.7 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_03   scope_64   elig=0 spend=50.0   out=19  conf cpo=2.63 net=None rate=5.0 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_04   scope_64   elig=0 spend=60.0   out=23  conf cpo=2.61 net=None rate=4.17 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_05   scope_64   elig=0 spend=57.0   out=27  conf cpo=2.11 net=None rate=3.57 conf meets=True scope_cap=None ad_cap=None(None)
+case_03: budget=185.0 baseline=[('ad_06', 'scope_76', 73.0)] unalloc=112.0
+   ad_06   scope_111  elig=0 spend=64.0   out=15  conf cpo=4.27 net=None rate=6.25 conf meets=False scope_cap=None ad_cap=None(None)
+   ad_07   scope_111  elig=0 spend=64.0   out=19  conf cpo=3.37 net=None rate=5.0 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_08   scope_111  elig=0 spend=64.0   out=22  conf cpo=2.91 net=None rate=4.35 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_09   scope_111  elig=0 spend=64.0   out=26  conf cpo=2.46 net=None rate=3.7 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_11   scope_111  elig=0 spend=64.0   out=27  conf cpo=2.37 net=None rate=18.18 conf meets=False scope_cap=None ad_cap=None(None)
+   ad_06   scope_115  elig=1 spend=64.0   out=14  conf cpo=4.57 net=None rate=6.67 conf meets=False scope_cap=0.0 ad_cap=None(None)
+   ad_07   scope_115  elig=1 spend=64.0   out=6   conf cpo=10.67 net=None rate=14.29 conf meets=False scope_cap=0.0 ad_cap=None(None)
+   ad_08   scope_115  elig=1 spend=64.0   out=17  conf cpo=3.76 net=None rate=19.05 conf meets=False scope_cap=0.0 ad_cap=None(None)
+   ad_09   scope_115  elig=1 spend=64.0   out=8   conf cpo=8.0 net=None rate=11.11 conf meets=False scope_cap=0.0 ad_cap=None(None)
+   ad_11   scope_115  elig=1 spend=64.0   out=11  conf cpo=5.82 net=None rate=None pend meets=None scope_cap=0.0 ad_cap=None(None)
+   ad_06   scope_50   elig=0 spend=64.0   out=20  conf cpo=3.2 net=None rate=4.76 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_07   scope_50   elig=0 spend=64.0   out=17  conf cpo=3.76 net=None rate=5.56 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_08   scope_50   elig=0 spend=64.0   out=26  conf cpo=2.46 net=None rate=3.7 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_09   scope_50   elig=0 spend=64.0   out=22  conf cpo=2.91 net=None rate=4.35 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_11   scope_50   elig=0 spend=64.0   out=29  conf cpo=2.21 net=None rate=19.44 conf meets=False scope_cap=None ad_cap=None(None)
+   ad_06   scope_76   elig=1 spend=64.0   out=15  conf cpo=4.27 net=None rate=4.17 conf meets=True scope_cap=73.0 ad_cap=None(None)
+   ad_07   scope_76   elig=1 spend=64.0   out=5   conf cpo=12.8 net=None rate=16.67 conf meets=False scope_cap=73.0 ad_cap=None(None)
+   ad_08   scope_76   elig=1 spend=64.0   out=19  conf cpo=3.37 net=None rate=17.39 conf meets=False scope_cap=73.0 ad_cap=None(None)
+   ad_09   scope_76   elig=1 spend=64.0   out=9   conf cpo=7.11 net=None rate=10.0 conf meets=False scope_cap=73.0 ad_cap=None(None)
+   ad_11   scope_76   elig=1 spend=64.0   out=13  conf cpo=4.92 net=None rate=None pend meets=None scope_cap=73.0 ad_cap=None(None)
+case_12: budget=125.0 baseline=[('ad_53', 'scope_101', 75.0), ('ad_53', 'scope_46', 50.0)] unalloc=0.0
+   ad_50   scope_101  elig=1 spend=76.0   out=8   conf cpo=9.5 net=132.0 rate=11.11 conf meets=True scope_cap=75.0 ad_cap=None(None)
+   ad_51   scope_101  elig=1 spend=76.0   out=18  conf cpo=4.22 net=392.0 rate=18.18 conf meets=False scope_cap=75.0 ad_cap=None(None)
+   ad_52   scope_101  elig=1 spend=72.0   out=13  conf cpo=5.54 net=266.0 rate=None pend meets=None scope_cap=75.0 ad_cap=None(None)
+   ad_53   scope_101  elig=1 spend=61.0   out=15  conf cpo=4.07 net=329.0 rate=6.25 conf meets=True scope_cap=75.0 ad_cap=None(None)
+   ad_50   scope_102  elig=0 spend=69.0   out=26  conf cpo=2.65 net=607.0 rate=3.7 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_51   scope_102  elig=0 spend=79.0   out=27  conf cpo=2.93 net=623.0 rate=18.18 conf meets=False scope_cap=None ad_cap=None(None)
+   ad_52   scope_102  elig=0 spend=69.0   out=20  conf cpo=3.45 net=451.0 rate=4.76 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_53   scope_102  elig=0 spend=64.0   out=21  conf cpo=3.05 net=482.0 rate=4.55 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_50   scope_41   elig=0 spend=78.0   out=19  conf cpo=4.11 net=416.0 rate=5.0 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_51   scope_41   elig=0 spend=71.0   out=25  conf cpo=2.84 net=579.0 rate=3.85 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_52   scope_41   elig=0 spend=71.0   out=27  conf cpo=2.63 net=631.0 rate=18.18 conf meets=False scope_cap=None ad_cap=None(None)
+   ad_53   scope_41   elig=0 spend=53.0   out=23  conf cpo=2.3 net=545.0 rate=4.17 conf meets=True scope_cap=None ad_cap=None(None)
+   ad_50   scope_46   elig=1 spend=58.0   out=8   conf cpo=7.25 net=150.0 rate=11.11 conf meets=True scope_cap=89.0 ad_cap=None(None)
+   ad_51   scope_46   elig=1 spend=58.0   out=19  conf cpo=3.05 net=436.0 rate=17.39 conf meets=False scope_cap=89.0 ad_cap=None(None)
+   ad_52   scope_46   elig=1 spend=80.0   out=12  conf cpo=6.67 net=232.0 rate=None pend meets=None scope_cap=89.0 ad_cap=None(None)
+   ad_53   scope_46   elig=1 spend=73.0   out=16  conf cpo=4.56 net=343.0 rate=5.88 conf meets=True scope_cap=89.0 ad_cap=None(None)
+
+==============================================================================
+C2. Rule checks against sample decision_metrics_json
+==============================================================================
+checked: {'R1 cpo': 244, 'R3 rate': 206, 'R5 funded': 59, 'other primary name: max_confirmed_outcomes': 10, 'R2 net': 16, 'R4 equality': 3}
+
+==============================================================================
+C3. Structural claims on sample_output.csv
+==============================================================================
+alloc+unalloc != budget: 0 []
+>1 ad per scope: 2 [('case_16', [('ad_69', 'scope_93', 30.0), ('ad_70', 'scope_121', 89.0), ('ad_70', 'scope_93', 45.0)]), ('case_26', [('ad_117', 'scope_70', 50.0), ('ad_120', 'scope_113', 87.0), ('ad_120', 'scope_70', 25.0)])]
+funded scope not eligible for this case: 0 []
+peer ad funded: 0 []
+allocation > min(scope cap, ad cap): 0 []
+non-integer allocation: 0 []
+(info) empty allocation: 2 ['case_13', 'case_34']
+
+Observed key-sets per JSON column in sample_output (count):
+     5 comparisons_json: ['arms', 'comparison_id', 'decision_rule', 'held_fixed', 'status', 'varied']
+     2 comparisons_json: ['arms', 'comparison_id', 'finding', 'held_fixed', 'status', 'varied']
+     2 comparisons_json: ['arms', 'available_for_test_usd', 'comparison_id', 'decision_rule', 'estimated_cost_usd', 'fits_budget', 'held_fixed', 'status', 'varied']
+     4 creative_recommendations_json: ['ad_variant_id', 'element', 'proposed_change', 'reason', 'reference', 'source_id']
+     2 creative_recommendations_json: ['ad_variant_id', 'element', 'proposed_change']
+     1 creative_recommendations_json: ['ad_variant_id', 'element', 'proposed_change', 'reference']
+   266 decision_metrics_json: ['ad_variant_id', 'primary', 'qualifying_outcomes', 'scope', 'secondary', 'spend_usd']
+     4 decision_metrics_json: ['ad_variant_id', 'primary', 'scope', 'secondary']
+   752 evidence_refs_json: ['detail', 'source_id']
+status values used in samples: {('primary', 'confirmed'): 270, ('secondary', 'confirmed'): 206, ('secondary', 'pending'): 64, ('comparison', 'analyzed'): 2, ('comparison', 'proposed'): 7}
+evidence source_id prefixes in samples: {'case': 37, 'ab-test': 2, 'outcome-report': 269, 'secondary-report': 270, 'ad-limit': 10, 'scope': 67, 'video-segment': 4, 'delivery': 78, 'ad': 15}
+
+==============================================================================
+C5. Rule checks on the 500 scored requests (no answers available)
+==============================================================================
+{'candidates': 1574, 'eligible_candidates': 1107, 'pending_secondary': 12, 'unavailable_secondary': 0, 'pending_primary': 31, 'unavailable_primary': 0, 'has_capacity_limit': 17, 'net_value_without_outcome_value_usd': 16}
+requests with no eligible campaign candidate (delivery in an eligible scope): 0 []
+requests where the rule baseline funds nothing: 17 ['case_36', 'case_44', 'case_59', 'case_145', 'case_158', 'case_245', 'case_282', 'case_291', 'case_296', 'case_343', 'case_346', 'case_429', 'case_470', 'case_518', 'case_532']
+   objective cost_per_outcome: baseline funds nothing in 1 / 418
+   objective net_value: baseline funds nothing in 16 / 52
+   objective max_confirmed_outcomes: baseline funds nothing in 0 / 30
+
+==============================================================================
+Known-conflict probes
+==============================================================================
+case_636 as_of 2026-11-22 scopes: [('scope_327', 'Northeast', 1, 150.0)]
+     ad-limit_69 scope_327 ad_139 90.0 2026-11-22 2026-11-22 Signed Northeast rollout clearance for the workflow-led ad.
+    sample allocations: [{"ad_variant_id":"ad_139","scope":{"scope_id":"scope_327"},"allocation_usd":90}] unalloc 60
+case_637 as_of 2026-11-22 scopes: [('scope_328', 'Northeast', 1, 150.0)]
+     ad-limit_70 scope_328 ad_139 120.0 2026-11-22 2026-11-22 Signed Northeast rollout clearance for the workflow-led ad.
+    sample allocations: [{"ad_variant_id":"ad_139","scope":{"scope_id":"scope_328"},"allocation_usd":120}] unalloc 30
+Scopes 'Chicago' for case_02: [('scope_35', 0, None), ('scope_40', 1, 77.0)]
+   30 requests: outcome-report_40 delivery=delivery_20 ad=ad_03 scope=scope_35 region=Chicago eligible=0
+   30 requests: outcome-report_20 delivery=delivery_10 ad=ad_01 scope=scope_64 region=Stockholm eligible=0
+
+==============================================================================
+D1. Video segment ranges vs media length (ffprobe)
+==============================================================================
+segment rows=594 deliveries=270 videos probed=28
+video durations (s): {'scheduled-pickup-1094349916323568.mp4': 10.01, 'payment-and-rewards-1154833236943632.mp4': 10.01, 'secret-santa-jeff-6s-1654608049659933.mp4': 6.06, 'secret-santa-shushing-santa-10s-4489686971290814.mp4': 10.01, 'secret-santa-jeff-15s-1869056634436699.mp4': 15.02, 'bring-your-phone-video-1001434886017838.mp4': 12.01, 'stack-leatherette-camera-control-1737526587462512.mp4': 49.63, 'fold8-quick-share-2640137879781161.mp4': 15.02, 'fold8-keep-group-chats-1127073049896464.mp4': 15.02, 'calico-critters-country-home-1589523562945412.mp4': 30.02, 'calico-critters-cozy-cottage-1540755104503237.mp4': 15.02, 'festive-plans-2-4732549503647523.mp4': 6.02, 'festive-plans-1-1141689365129194.mp4': 6.02, 'grocery-feeding-a-household-1075967455322605.mp4': 15.02, 'grocery-fiber-staples-1651592216504856.mp4': 15.02, 'get-paid-without-code-956203527035969.mp4': 25.92, 'share-a-payment-link-1683921193299585.mp4': 46.31, 'tools-that-fit-15s-2671352843267916.mp4': 15.02, 'tools-that-fit-35s-1553684446562893.mp4': 34.63, 'soundgear-sisters-getaway-1148597707925628.mp4': 43.07, 'soundgear-sisters-training-1022795287549995.mp4': 53.94, 'coastal-quietcomfort-headphones-4530401040552792.mp4': 13.14, 'creme-bars-6s-1071196952278470.mp4': 6.06, 'creme-bars-15s-1419606686685883.mp4': 15.02, 'review-agent-work-faster-1594766782215046.mp4': 27.86, 'demo-first-review-1533986461599660.mp4': 26.37, 'one-patch-every-repo-1029248403561261.mp4': 15.02, 'automate-release-notes-1123269653856922.mp4': 11.97}
+segment rows whose ad has no video media: 0 []
+segment rows ending after video length (+250ms tolerance): 0
+segment series with gaps/overlaps between consecutive windows: 0
+segment reports per delivery with >1 reported_on: 0
+
+==============================================================================
+D2. Briefs (one line each) and agreement with request CSVs
+==============================================================================
+campaign_01 | ikea.md | goal: Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or
+    primary: Cost per unique, eligible, confirmed kit request.
+    budget: USD 600. | test allowance: Up to USD 300 of the total. | deadline: Within 72 hours of the reporting cutoff.
+    request secondary rules: ['kit_eligibility_rejection_rate<=12.0', 'kit_request_rejection_rate<=8.0'] | request success_events: ['confirmed_eligible_kit_request']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_02 | target.md | goal: Sell more Apple products at Target during the December gifting window. The campaign covers
+    primary: Net fulfilled units of featured Apple products sold through Target, within the campaign budget.
+    budget: USD 650. | test allowance: Up to USD 320 of the total. | deadline: Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillme
+    request secondary rules: ['late_gift_fulfillment_rate<=6.0'] | request success_events: ['net_fulfilled_featured_apple_unit']
+    requests: 21; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_03 | starbucks.md | goal: Get adults with iPhones in Seattle and Boston to install the Starbucks app for the first t
+    primary: Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude
+    budget: USD 580. | test allowance: Up to USD 280 of the total. | deadline: Within 48 hours of the reporting cutoff.
+    request secondary rules: ['seven_day_uninstall_rate<=10.0', 'seven_day_uninstall_rate<=14.0'] | request success_events: ['first_fulfilled_attributed_app_order']
+    requests: 19; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_04 | cadbury.md | goal: Help eligible UK adults in Greater London and the West Midlands send a free Cadbury chocol
+    primary: Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned po
+    budget: USD 640. | test allowance: Up to USD 320 of the total. | deadline: Within 48 hours of the reporting cutoff and before the promotion closes on 20 De
+    request secondary rules: ['approved_poster_share_of_qr_entries>=85.0', 'approved_poster_share_of_qr_entries>=88.0', 'gift_claim_rejection_rate<=11.0', 'rejected_eligible_area_claim_rate<=8.0'] | request success_events: ['confirmed_eligible_gift_claim']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_05 | postman.md | goal: Get platform engineers, API architects and engineering leads in the US and Canada to downl
+    primary: Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohor
+    budget: USD 560. | test allowance: Up to USD 280 of the total. | deadline: Within 72 hours of the reporting cutoff.
+    request secondary rules: ['failed_guide_delivery_rate<=8.0', 'guide_delivery_failure_rate<=7.0', 'intended_audience_share_of_delivered_guides>=80.0', 'intended_audience_share_of_delivered_guides>=84.0'] | request success_events: ['unique_confirmed_intended_guide_download']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_06 | att.md | goal: Get households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines 
+    primary: Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the numb
+    budget: USD 700. | test allowance: Up to USD 350 of the total. | deadline: Within four days of the reporting cutoff.
+    request secondary rules: ['number_transfer_failure_rate<=10.0', 'port_completion_failure_rate<=14.0'] | request success_events: ['four_distinct_lines_active_and_ports_complete']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_07 | dailyobjects.md | goal: Sell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR p
+    primary: Cost per retained eligible case order.
+    budget: USD 460. | test allowance: Up to USD 230 of the total. | deadline: Within 48 hours of the reporting cutoff and before the next stock refresh.
+    request secondary rules: ['compatible_case_return_rate<=9.0', 'eligible_case_return_rate<=10.0'] | request success_events: ['retained_eligible_stack_case_order']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_08 | apple.md | goal: Encourage owners of eligible iPhones and Android phones in California and New York to comp
+    primary: Cost per completed eligible trade-in estimate.
+    budget: USD 780. | test allowance: Up to USD 390 of the total. | deadline: Within four days of the reporting cutoff and before the modeled trade-in values 
+    request secondary rules: ['invalid_estimate_rate<=8.0', 'trade_in_estimate_disqualification_rate<=12.0'] | request success_events: ['first_completed_eligible_trade_in_estimate']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_09 | samsung.md | goal: Increase Galaxy Z Fold8 orders from people switching from another phone brand in eligible 
+    primary: Cost per retained Fold8 switcher order.
+    budget: USD 620. | test allowance: Up to USD 310 of the total. | deadline: Within three days of the reporting cutoff and before the promotion changes.
+    request secondary rules: ['eligible_fold8_return_rate<=10.0', 'fold8_switcher_return_rate<=8.0'] | request success_events: ['retained_eligible_fold8_switcher_order']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_10 | nvidia.md | goal: Get infrastructure architects and engineering leaders in the Northeast and West Coast of t
+    primary: Cost per unique confirmed AI factory guide download.
+    budget: USD 800. | test allowance: Up to USD 400 of the total. | deadline: Within three days of the reporting cutoff.
+    request secondary rules: ['ai_factory_guide_delivery_success_rate>=92.0', 'failed_guide_delivery_rate<=8.0'] | request success_events: ['unique_confirmed_ai_factory_guide_download']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_11 | barnes-and-noble.md | goal: Sell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during 
+    primary: Net contribution from fulfilled playset orders after returns and ad spend.
+    budget: USD 440. | test allowance: Up to USD 220 of the total. | deadline: Within three days of the reporting cutoff and before the last eligible gift-deli
+    request secondary rules: ['late_gift_delivery_rate<=8.0', 'playset_return_rate<=13.0'] | request success_events: ['retained_eligible_playset_order']
+    requests: 21; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_12 | ramp.md | goal: Get finance and operations leads in the US Northeast and on the West Coast to attend a Ram
+    primary: Cost per attended qualified demo.
+    budget: USD 770. | test allowance: Up to USD 380 of the total. | deadline: Within four days of the reporting cutoff, once attendance records have settled.
+    request secondary rules: ['qualified_demo_no_show_rate<=15.0', 'qualified_demo_no_show_rate<=20.0', 'target_company_share_of_booked_demos>=75.0', 'target_company_share_of_booked_demos>=80.0'] | request success_events: ['attended_qualified_token_spend_demo']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_13 | fanout.md | goal: Help small marketing teams in the US Eastern and Pacific time zones schedule and publish t
+    primary: Cost per first confirmed cross-post.
+    budget: USD 560. | test allowance: Up to USD 280 of the total. | deadline: Within three days of the reporting cutoff and after the scheduled posts have had
+    request secondary rules: ['two_channel_publication_failure_rate<=12.0', 'two_channel_publish_success_rate>=89.0'] | request success_events: ['first_confirmed_two_channel_cross_post']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_14 | draftkings.md | goal: Get eligible adult football fans in the exercise’s designated US areas to install and open
+    primary: Cost per eligible first app open.
+    budget: USD 600. | test allowance: Up to USD 300 of the total. | deadline: Within two days of the reporting cutoff and before the designated game window.
+    request secondary rules: ['first_session_eligibility_rejection_rate<=5.0', 'install_eligibility_rejection_rate<=5.0'] | request success_events: ['eligible_attributed_first_app_open']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_15 | red-bull.md | goal: Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible
+    primary: Cost per verified multipack order.
+    budget: USD 720. | test allowance: Up to USD 360 of the total. | deadline: Within three days of the reporting cutoff and before the holiday fulfillment win
+    request secondary rules: ['multipack_stock_cancellation_rate<=10.0', 'stock_related_cancellation_rate<=8.0'] | request success_events: ['fulfilled_featured_multipack_order']
+    requests: 19; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_16 | amul.md | goal: Bring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra
+    primary: Cost per verified in-store purchase.
+    budget: USD 450. | test allowance: Up to USD 220 of the total. | deadline: Within two days of the reporting cutoff and before the next weekend promotion.
+    request secondary rules: ['invalid_campaign_code_rate<=10.0', 'parlour_code_rejection_rate<=12.0'] | request success_events: ['verified_eligible_in_store_purchase']
+    requests: 19; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_17 | renault.md | goal: Get owner-operators and small fleet buyers in Greater London and the West Midlands to atte
+    primary: Cost per attended eligible test drive.
+    budget: USD 810. | test allowance: Up to USD 420 of the total. | deadline: Within four days of the reporting cutoff and before the next dealer appointment 
+    request secondary rules: ['dealer_no_show_rate<=18.0'] | request success_events: ['attended_eligible_kangoo_e_tech_test_drive']
+    requests: 18; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_18 | amazon.md | goal: Get shoppers who are new to Amazon Grocery to place and receive their first grocery order 
+    primary: Cost per fulfilled first grocery order.
+    budget: USD 640. | test allowance: Up to USD 320 of the total. | deadline: Within four days of the reporting cutoff and after orders from the comparison wi
+    request secondary rules: ['substitution_rate<=10.0', 'substitution_rate<=7.0'] | request success_events: ['fulfilled_eligible_first_grocery_order']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_19 | flipkart.md | goal: Get eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order
+    primary: Cost per completed first app order.
+    budget: USD 670. | test allowance: Up to USD 330 of the total. | deadline: Within three days of the reporting cutoff and before the app offer changes.
+    request secondary rules: ['first_delivery_failure_rate<=11.0', 'first_order_delivery_failure_rate<=10.0'] | request success_events: ['first_paid_delivered_eligible_app_order']
+    requests: 20; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_20 | nike.md | goal: Sell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible C
+    primary: Cost per retained Air Monarch IV order.
+    budget: USD 540. | test allowance: Up to USD 270 of the total. | deadline: Within three days of the reporting cutoff, using settled returns from the compar
+    request secondary rules: ['air_monarch_return_rate<=10.0', 'eligible_air_monarch_iv_return_rate<=10.0'] | request success_events: ['retained_eligible_air_monarch_iv_order']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_21 | puma.md | goal: Turn interest in early access and app exclusives into first PUMA app orders. The campaign 
+    primary: Cost per fulfilled first app order.
+    budget: USD 740. | test allowance: Up to USD 370 of the total. | deadline: Within four days of the reporting cutoff and before the featured drop expires.
+    request secondary rules: ['seven_day_uninstall_rate<=10.0', 'seven_day_uninstall_rate<=8.0'] | request success_events: ['fulfilled_first_app_order_from_new_install']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_22 | chagee.md | goal: Sell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup ra
+    primary: Cost per fulfilled featured-drink order.
+    budget: USD 480. | test allowance: Up to USD 240 of the total. | deadline: Within two days of the reporting cutoff and before the next pickup promotion beg
+    request secondary rules: ['paid_pickup_cancellation_rate<=8.0', 'paid_pickup_cancellation_rate<=9.0'] | request success_events: ['fulfilled_paid_featured_tiramisu_drink_order']
+    requests: 18; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_23 | stripe.md | goal: Get small merchants in the US Eastern and Pacific time zones to complete their first Strip
+    primary: Cost per completed test checkout.
+    budget: USD 620. | test allowance: Up to USD 310 of the total. | deadline: Within three days of the reporting cutoff, using settled test-mode events.
+    request secondary rules: ['first_attempt_assigned_test_link_share>=94.0', 'first_attempt_assigned_test_link_share>=95.0', 'live_mode_misrouting_rate<=2.0', 'test_checkout_misrouting_rate<=4.0'] | request success_events: ['first_completed_assigned_test_mode_checkout']
+    requests: 19; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_24 | lovable.md | goal: Help first-time builders in the US Northeast and on the West Coast publish a working Lovab
+    primary: Cost per verified first published project.
+    budget: USD 600. | test allowance: Up to USD 300 of the total. | deadline: Within three days of the reporting cutoff and after project checks settle.
+    request secondary rules: ['post_publish_verification_failure_rate<=10.0', 'published_workflow_verification_rate>=94.0'] | request success_events: ['verified_first_published_working_project']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_25 | jbl.md | goal: Sell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery area
+    primary: Cost per retained Soundgear Clips order.
+    budget: USD 570. | test allowance: Up to USD 280 of the total. | deadline: Within three days of the reporting cutoff and before the featured stock refresh.
+    request secondary rules: ['eligible_soundgear_clips_return_rate<=10.0', 'soundgear_clips_return_rate<=12.0'] | request success_events: ['retained_eligible_soundgear_clips_order']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_26 | bose.md | goal: Sell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massac
+    primary: Net contribution from eligible orders after returns and ad spend.
+    budget: USD 690. | test allowance: Up to USD 340 of the total. | deadline: Within three days of the reporting cutoff and before the next stock allocation.
+    request secondary rules: ['coastal_collection_return_rate<=7.0', 'coastal_collection_return_rate<=8.0'] | request success_events: ['retained_eligible_coastal_collection_order']
+    requests: 21; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_27 | hersheys.md | goal: Sell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating r
+    primary: Cost per retained order containing a Creme Bar.
+    budget: USD 620. | test allowance: Up to USD 310 of the total. | deadline: Within four days of the reporting cutoff and before the next retailer promotion.
+    request secondary rules: ['featured_bar_substitution_rate<=10.0', 'featured_bar_substitution_rate<=9.0'] | request success_events: ['retained_order_with_featured_creme_bar']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_28 | linkedin.md | goal: Get B2B marketers at eligible organizations in Texas and New York to publish their first L
+    primary: Cost per verified first campaign published.
+    budget: USD 510. | test allowance: Up to USD 250 of the total. | deadline: Within three days of the reporting cutoff and after publishing outcomes settle.
+    request secondary rules: ['first_sandbox_publish_failure_rate<=10.0', 'sandbox_publish_verification_rate>=90.0'] | request success_events: ['verified_first_sandbox_campaign_published']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_29 | cursor.md | goal: Get developers in the US Northeast and on the West Coast to review their first tested Curs
+    primary: Cost per first verified agent-change review.
+    budget: USD 660. | test allowance: Up to USD 330 of the total. | deadline: Within three days of the reporting cutoff and after the verification window.
+    request secondary rules: ['first_exercise_test_failure_rate<=12.0', 'starter_review_test_failure_rate<=16.0'] | request success_events: ['first_submitted_review_of_passing_agent_change']
+    requests: 17; request budget > brief total: []; brief mentions secondary limit %: False
+campaign_30 | github.md | goal: Get developers and maintainers in the US Northeast and on the West Coast to download the G
+    primary: Cost per first verified completed workflow.
+    budget: USD 530. | test allowance: Up to USD 260 of the total. | deadline: Within three days of the reporting cutoff and after workflow verification closes
+    request secondary rules: ['correct_practice_org_share_of_workflow_starts>=82.0', 'workflow_verification_failure_rate<=12.0', 'workflow_verification_failure_rate<=6.0'] | request success_events: ['first_verified_assigned_workflow_after_install']
+    requests: 19; request budget > brief total: []; brief mentions secondary limit %: False
+
+Done.
+
+==============================================================================
+C5b. Why the rule baseline funds nothing (scored)
+==============================================================================
+  e.g. case_36 [net_value but outcome_value_usd blank (value only in question text)] Q: We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per 
+  e.g. case_44 [net_value but outcome_value_usd blank (value only in question text)] Q: We can run one more $125 block for Barnes & Noble. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribut
+  e.g. case_429 [no eligible candidate has a confirmed secondary meeting the limit] Q: Before releasing the US Eastern Stripe budget, confirm whether either ad clears the first-attempt routing requirement. Spend only if both safety checks pass. Among approved ads, prefer lower cost per merchant’s first completed che
+ 16  net_value but outcome_value_usd blank (value only in question text)
+  1  no eligible candidate has a confirmed secondary meeting the limit
+
+==============================================================================
+C5c. NULL scope cap usage
+==============================================================================
+scored: requests with an eligible NULL-cap scope=73; baseline allocations into NULL-cap scopes=75
+sample: requests with an eligible NULL-cap scope=0; baseline allocations into NULL-cap scopes=0
+
+==============================================================================
+D3. A/B tests and test-pricing language
+==============================================================================
+comparisons: 98 | arms per comparison: {2: 98} | arms with >1 delivery: 14
+assignment_method contains 'random': 174 of 210
+scored: (request, comparison) pairs touching the request's scopes=96; comparison reported after as_of=0
+sample: (request, comparison) pairs touching the request's scopes=2; comparison reported after as_of=0
+scored: questions with test-price language=20; mentioning 'test' or 'experiment'=200; mentioning timestamp/opening/frame/video=86; incentive_cost_usd set=10; outcome_value_usd set=36
+sample: questions with test-price language=2; mentioning 'test' or 'experiment'=10; mentioning timestamp/opening/frame/video=3; incentive_cost_usd set=0; outcome_value_usd set=2
+
+==============================================================================
+D2b. Objectives used per campaign (scored + sample)
+==============================================================================
+campaign_01 {'cost_per_outcome': 17}
+campaign_02 {'net_value': 2, 'max_confirmed_outcomes': 19}
+campaign_03 {'cost_per_outcome': 15, 'max_confirmed_outcomes': 4}
+campaign_04 {'cost_per_outcome': 17}
+campaign_05 {'cost_per_outcome': 17}
+campaign_06 {'cost_per_outcome': 15, 'max_confirmed_outcomes': 2}
+campaign_07 {'cost_per_outcome': 15, 'net_value': 2}
+campaign_08 {'cost_per_outcome': 17}
+campaign_09 {'cost_per_outcome': 15, 'max_confirmed_outcomes': 2}
+campaign_10 {'cost_per_outcome': 17}
+campaign_11 {'net_value': 21}
+campaign_12 {'cost_per_outcome': 17}
+campaign_13 {'cost_per_outcome': 17}
+campaign_14 {'cost_per_outcome': 17}
+campaign_15 {'cost_per_outcome': 19}
+campaign_16 {'cost_per_outcome': 19}
+campaign_17 {'cost_per_outcome': 16, 'max_confirmed_outcomes': 2}
+campaign_18 {'cost_per_outcome': 15, 'net_value': 2}
+campaign_19 {'cost_per_outcome': 20}
+campaign_20 {'cost_per_outcome': 15, 'net_value': 2}
+campaign_21 {'cost_per_outcome': 17}
+campaign_22 {'net_value': 2, 'cost_per_outcome': 16}
+campaign_23 {'cost_per_outcome': 19}
+campaign_24 {'cost_per_outcome': 17}
+campaign_25 {'cost_per_outcome': 17}
+campaign_26 {'net_value': 21}
+campaign_27 {'cost_per_outcome': 15, 'net_value': 2}
+campaign_28 {'cost_per_outcome': 15, 'max_confirmed_outcomes': 2}
+campaign_29 {'cost_per_outcome': 17}
+campaign_30 {'cost_per_outcome': 19}

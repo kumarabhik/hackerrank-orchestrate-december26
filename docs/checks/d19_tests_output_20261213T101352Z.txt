@@ -1,0 +1,41 @@
+test_case_01_false_claim_fails_i12 (test_d19.ClaimCheck.test_case_01_false_claim_fails_i12) ... ERROR
+test_143_listed_with_formula_and_87_absent_with_reason (test_d19.Derived.test_143_listed_with_formula_and_87_absent_with_reason) ... ok
+test_dropped_id_counted_warned_and_rationale_rejected (test_d19.DroppedIds.test_dropped_id_counted_warned_and_rationale_rejected) ... ok
+test_case_01_missing_opening_test_fails (test_d19.RequiredTest.test_case_01_missing_opening_test_fails) ... ok
+test_rule_agrees_with_the_worked_samples (test_d19.RequiredTest.test_rule_agrees_with_the_worked_samples) ... FAIL
+
+======================================================================
+ERROR: test_case_01_false_claim_fails_i12 (test_d19.ClaimCheck.test_case_01_false_claim_fails_i12)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\planner\test_d19.py", line 82, in test_case_01_false_claim_fails_i12
+    print(f"  planner's actual case_01 finding -> ok={r2.ok}: {r2.detail[:150]}")
+  File "C:\Users\kumar\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2264' in position 93: character maps to <undefined>
+
+======================================================================
+FAIL: test_rule_agrees_with_the_worked_samples (test_d19.RequiredTest.test_rule_agrees_with_the_worked_samples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\planner\test_d19.py", line 103, in test_rule_agrees_with_the_worked_samples
+    self.assertEqual(has - asked, set(), "a worked proposed test the rule does not detect")
+AssertionError: Items in the first set but not the second:
+'case_30' : a worked proposed test the rule does not detect
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.064s
+
+FAILED (failures=1, errors=1)
+
+  stated 12% arm meets 10% -> ok=False: I12 comparisons[0].finding: 'The video arm (arm_01) at 12% uninstalls meets the 10% limit' says meets the 10% limit, but computed: arm_01 12% meets=Fa
+
+  case_07 143 -> [('derived_2', 'funded total', '78 + 65', 143)]
+  case_20 87 -> derived entries []; 'ad_87' in the evidence True; reason: written as 'Ad<U+202F>87', the id ad_87, not a value -> text after id reading: 'ad shows delivery shares'
+
+  evaluator with a dropped id -> WARN: E10 1 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_08_scope_76']
+  rationale citing the dropped id -> ["rationale refers to 'ad_08_scope_76', an evidence id that is not in the context"]
+
+  case_01 without a proposed test -> ok=False: I13 the question asks for a test, but comparisons has no proposed test
+  questions asking for a test ['case_01', 'case_32', 'case_33', 'case_34', 'case_636', 'case_637']; worked answers with a proposed test ['case_01', 'case_30', 'case_32', 'case_33', 'case_34', 'case_636', 'case_637']

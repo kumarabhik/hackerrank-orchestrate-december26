@@ -1,0 +1,105 @@
+clock (UTC): 2026-12-13T06:17:56Z
+What I am doing now: Block 4g: E61 (code locates the sentence for each value) and E63 (case_28 regression test)
+
+== Roadmap status table (57 items)
+   item       status       owner        title
+   A1         done         claude-code  Inventory files changed under docs/ and code/ in the last 3 days, and mark them DRAFT.
+   A2         done         claude-code  List every markdown file with its size and a one-line purpose.
+   A3         done         claude-code  Read the required files in order and give a one-line summary of each.
+   A4         done         claude-code  Create this roadmap.
+   A5         done         claude-code  Create docs/system.md (errors and fixes, decisions, assumptions).
+   A6         done         claude-code  Append "Working rules v3" to AGENTS.md and keep the original text.
+   A7         done         claude-code  Enable graphify (code-only, local AST, no LLM).
+   A8         done         claude-code  Run the session A stop checks: protected-file hashes, key-pattern grep, log entry.
+   P0.9       done         user         Set `GROQ_API_KEY` and install the `openai` package.
+   P1.1       done         claude-code  Verify the dataset (inventory, cutoff traps, 37/37 baseline).
+   P1.2       done         claude-code  Challenge DESIGN.md (P1–P12, N1–N8).
+   P1.3       done         claude-code  (done in block 3: code/evidence/; evidence_port_check_20261212T200255Z.txt "0 differences", "sample allocation
+   P1.4       done         kiro         (done in block 3: code/evidence/test_evidence.py covers snapshot <= as_of, delivery date and the limit date ru
+   P1.5       partial      claude-code  (built as S4 in code/extract/; live check failing, E61) Directive extractor (LLM) for per-ad values, extra gat
+   P1.6       not started  claude-code  Derive the SQLite file list from problem_statement.md instead of the hardcoded list in verify_dataset.py:109 (
+   P2.1       done         claude-code  Exact MILP solver (D5) in the check scripts.
+   P2.2       done         claude-code  (done in block 2a; evidence fix_ab_output.txt) Move the solver to `code/solver/milp.py`.
+   C1         done         claude-code  (done in block 2a; evidence fix_ab_output.txt) All-or-nothing bookings: one binary per indivisible row; alloca
+   C2         partial      claude-code  (code and offline tests done; live run pending) Creative gate v2: LLM text judgment, verbatim quote, keyword o
+   C3         done         claude-code  (done in block 2a; D1 final in DECISIONS_v2.md) NULL-cap funding above observed history: flag only, no cap.
+   P2.3       partial      claude-code  (Fix A and D1 written in block 2a; the rest is open) Write DECISIONS_v2.md (D1–D5 plus C1–C3 items) with the f
+   P2.4       partial      claude-code  (validator built: I1-I11 in code/validator/, 0 failures on 500 plans, validator_500_20261213T060021Z.txt; repa
+   P2.5       partial      kiro         (code/solver/test_milp.py: shared caps, all-or-nothing with a cap; budget, scope caps and ties are covered onl
+   P3.1       partial      claude-code  Provider adapters for Groq and OpenAI, with cache, usage log, retries and call cap.
+   C4         partial      claude-code  (code and offline tests done; live run pending; use docs/checks/provider_smoke_v2.py) Groq smoke test (at most
+   P3.2       done         user         (superseded by D9: model ids come from GROQ_TEXT_MODEL and GROQ_VISION_MODEL in .env, confirmed live) Replace 
+   P3.3       not started  claude-code  Media pre-pass (vision captions and frames per media sha256).
+   P3.4       not started  kiro         Prompt templates for creative checks.
+   P3.5       not started  claude-code  Planner (LLM using tools) that writes the metrics, creative recommendations, comparisons and rationale.
+   C5         not started  claude-code  DESIGN_v2.md: same 17 sections, corrected figures, every [verified] tag pointing at a printed line, under 3,50
+   C6         not started  claude-code  Session C summary, then update roadmap and system.
+   B1         not started  claude-code  Split the work between claude-code and kiro; write `docs/kiro/TASK_01.md`… (at most 12), each with goal, input
+   P4.1       not started  claude-code  Accept the Kiro results: claude-code runs each acceptance command and prints the result.
+   B2         not started  claude-code  Write docs/REVIEW_UX.md: one command, dry run, progress and cost, errors, README, resumability, glossary.
+   B3         not started  claude-code  Implicit requirements, each marked [assumption].
+   B4         not started  claude-code  Update the roadmap after session B.
+   P6.1       not started  kiro         Solution README for judges, with Windows and Linux commands.
+   P6.2       partial      kiro         (deterministic evaluator built with E1-E8, 12 evaluator tests and 2 entry-point tests, code/evaluation/; the L
+   P6.3       not started  kiro         Usage-report template filled from `code/traces/usage.jsonl`.
+   P6.4       not started  claude-code  Full 500-request run producing `output.csv`.
+   P6.5       not started  claude-code  code.zip, chat_transcript.zip and agent-trace.zip per SUBMISSION.md, with no docs/graph and no secrets.
+   K1.1–K1.10 done         -            API usage check.
+   K2a Fix A and Fix B done         -            Block 2a.
+   K2a.5 Challenges to Fix A and B done         -            closed except two open items: the Fix B flag is not in an output file yet (no pipeline), and the scored-agent-
+   K2b part 1 Fix C (creative gate) and Fix D (provider smoke test) partial      -            : code and offline tests done; live run pending.
+   K2b part 2 not started  -            Key-gated live run of Fix D then Fix C.
+   K3.1–K3.8  not started  -            DESIGN_v2.md, REVIEW_UX.md, docs/kiro/ task files, roadmap.
+   K4.1–K4.6  not started  -            Final checks.
+   K2c        done         -            .env setup and openai package: .env.example, .gitignore exception, packaging refusal of env files, environment
+   K3         done         -            Block 3: evidence pack ported (S1, 0 differences over 537 requests, samples 37/37), writer (S3, 0 mismatches o
+   K4         partial      -            Block 4: evaluator labels fixed (37 samples: PASS 23, PENDING 14, WARN 0, FAIL 0); call budget estimated (677 
+   K4b        partial      -            Block 4b: models confirmed live (D9 final; text reply 'OK', vision reply 'Red' after a 32x32 image); self-chec
+   K4c        partial      -            Block 4c: test inventory (27 of 28 modules have tests; code/evaluation/main.py has none); failed calls now log
+   K4d        done         -            Block 4d: shared caps in the question text are hard solver constraints (D11 final, E62 closed): 9 plans change
+   K4f        done         -            Block 4f: evaluator fails on planted errors (D12 final; E8 shared cap, E7 budget; 12 evaluator tests OK); cap 
+   K4g        not started  kiro         Block 4g (planned as 4e): E61 (code locates the sentence for each value) and E63 (case_28 regression test), th
+   K5         not started  -            Block 5: planner text (S5), owner kiro.
+
+== Open E-items in docs/system.md (11)
+   E21  [open] The previous turn (five fixes) was interrupted. DESIGN_v2.md, DECISIONS_v2.md and its log entry were never written; its 
+   E25  [open (low)] `python -I` ignores PYTHONDONTWRITEBYTECODE, so check runs wrote __pycache__ under code/providers, code/solver and docs/
+   E34  [open: the flag is in the rationale of all 5 flagged rows of the scored] Challenge: the Fix B flag is not in the deliverable
+   E50  [open] code/main.py is not yet wired end to end (evidence pack -> gate -> solver -> writer -> validator); it still stops with e
+   E54  [open. Block 4c: the extended detector fires on 281 requests, so call_b] Live-call budget for the 500-row run exceeds one day at the default cap
+   E56  [open under the block 4c rule (close only if step 7 passes; it did not)] Extractor prompt defect: for case_636 the model copied the schema placeholder 'ad_N' as an ad_id and filed the $25-per-a
+   E61  [open] Under prompt v3 the model's quotes are not always verbatim: case_44 lower-cased 'The' in both quotes; case_158 wrote 'ar
+   E63  [open] Under prompt v3 the extractor returned no gate for case_28 (prompt v1 extracted "Count a paid and fulfilled order only i
+   E65  [open] The 37/37 sample check cannot test the shared-cap rule: no sample request states a shared cap
+   E70  [open] Evaluator PASS overstates readiness: 108 of the 209 PASS verdicts on the 500-row draft still depend on an unfinished sta
+   E71  [open] For 10 eligible rows with confirmed status and 0 outcomes under the cost_per_outcome objective, the writer writes primar
+
+== Pipeline stages (docs/PIPELINE_PLAN.md)
+   S1   **built** (block 3)                                                              Evidence pack: load and index, candidate table at `as_of` (§
+   S2   **built**                                                                        Solver, with all-or-nothing rows and NULL-cap flags (§6)
+   S2a  **partial**: code and offline tests built, live run not done                     Creative gate, input to the solver (§8, D3)
+   S3   **built** (block 3); not yet wired into code/main.py (E50)                       Writer and validator (§10, §13, invariants §3)
+   S4   **built, live check failed: self-check 4 of 6 (case_44, case_158: model quotes n Directive extractor, LLM (§4.4): per-ad values, extra gates,
+   S5   **not built**                                                                    Planner text, LLM (§4.6, §7): decision metrics, creative rec
+   S6   **not built; blocked**                                                           Media pre-pass, vision (§4.2, §8): captions, OCR, video fram
+   S7   **deterministic part built** (block 3); LLM judge and usage report not built     Evaluator (§11): one verdict per scored case, plus the usage
+
+== Items that block the final 500-row run
+    1. stage S2a: **partial**: code and offline tests built, live run not done
+    2. stage S4: **built, live check failed: self-check 4 of 6 (case_44, case_158: model quotes not verbatim under pr
+    3. stage S5: **not built**
+    4. stage S6: **not built; blocked**
+    5. stage S7: **deterministic part built** (block 3); LLM judge and usage report not built
+    6. E61: S4 directive extractor fails its live check (self-check 4 of 6)
+    7. E63: S4 regression on case_28 gate not yet tested
+    8. E50: code/main.py is not wired end to end; no run command writes the 500 rows
+    9. E34: Fix B flag reaches output.csv only through the final run
+   10. E54: call budget 803 to 4803 live calls (5 to 25 days at 200/day) must be planned
+   11. E36: traces packaging decision D7 is provisional until a real run
+   12. E70: evaluator PASS overstates readiness: 108 PASS cases depend on S4 or S6
+   13. P6.1: Solution README for judges, with Windows and Linux commands.
+   14. P6.2: (deterministic evaluator built with E1-E8, 12 evaluator tests and 2 entry-point tests, code/evaluation/; the L
+   15. P6.3: Usage-report template filled from `code/traces/usage.jsonl`.
+   16. P6.4: Full 500-request run producing `output.csv`. Needs the user's go-ahead (R6).
+   17. P6.5: code.zip, chat_transcript.zip and agent-trace.zip per SUBMISSION.md, with no docs/graph and no secrets.
+   (not blocking, listed for completeness: E65 sample gap for shared caps, E71 status of undefined cost per outcome, E25 __pycache__ folders)

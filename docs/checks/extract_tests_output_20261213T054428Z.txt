@@ -1,0 +1,36 @@
+test_cache_hit_makes_no_second_call (test_extract.Extractor.test_cache_hit_makes_no_second_call) ... ok
+test_cap_refusal_fails_the_case (test_extract.Extractor.test_cap_refusal_fails_the_case) ... ok
+test_invalid_json_fails_without_retry (test_extract.Extractor.test_invalid_json_fails_without_retry) ... ok
+test_no_signal_means_no_call (test_extract.Extractor.test_no_signal_means_no_call) ... ok
+test_non_verbatim_value_rejected_and_counted (test_extract.Extractor.test_non_verbatim_value_rejected_and_counted) ... ok
+test_retries_stop_after_three_and_case_fails (test_extract.Extractor.test_retries_stop_after_three_and_case_fails) ... ok
+test_retry_then_success (test_extract.Extractor.test_retry_then_success) ... ok
+test_signals_fire_only_on_directive_text (test_extract.Extractor.test_signals_fire_only_on_directive_text) ... ok
+test_verbatim_values_accepted (test_extract.Extractor.test_verbatim_values_accepted) ... ok
+test_other_price_needs_the_budget_and_skips_it (test_extract.PromptV2.test_other_price_needs_the_budget_and_skips_it) ... ok
+test_placeholder_ad_n_is_rejected (test_extract.PromptV2.test_placeholder_ad_n_is_rejected) ... ok
+test_prompt_has_no_placeholder_id_and_names_the_test_price_field (test_extract.PromptV2.test_prompt_has_no_placeholder_id_and_names_the_test_price_field) ... ok
+test_test_price_25_per_arm_accepted (test_extract.PromptV2.test_test_price_25_per_arm_accepted) ... ok
+test_text_cap_and_scenario_spend_fields (test_extract.PromptV2.test_text_cap_and_scenario_spend_fields) ... ok
+test_verbatim_ad_id_accepted_and_foreign_ad_id_rejected (test_extract.PromptV2.test_verbatim_ad_id_accepted_and_foreign_ad_id_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.223s
+
+OK
+
+  cache -> client calls=1, second cache_hit=True, live=0
+
+  non-verbatim -> kept 1 per_ad_values, rejected=[('per_ad_values', "value of 'value_usd' is not verbatim in its quote"), ('gates', 'quote is not verbatim in the question')]
+
+  retry limit -> status=failed attempts=4 client calls=4 error='ProviderCallError: groq: FakeStatusError after 1 attempt(s):'
+
+  retry -> status=ok attempts=3 client calls=3 sleeps=[1, 2]
+
+  verbatim -> status=ok per_ad_values=[{'ad_id': 'ad_09', 'value_usd': '22', 'basis': 'per qualifying unit', 'quote': '$22 per qualifying unit for ad_09'}] rejected=[]
+
+  placeholder -> per_ad_values=[] rejected=[('per_ad_values', "ad_id 'ad_N' is not an ad id (placeholder or malformed)")]
+  test price -> test_prices=[{'amount_usd_per_arm': '25', 'quote': 'reserve an experiment at $25 of media for each arm'}] rejected=[]
+
+  caps -> kept [{'amount_usd': '110', 'effective_date': '2026-10-05', 'quote': 'The shared cap published and effective on 2026-10-05 is $110'}] rejected=[('caps', "value of 'amount_usd' is not verbatim in its quote")]
+  ad ids -> kept ['ad_09'] rejected=[('per_ad_values', "ad_id 'ad_000' does not appear in the question text")]

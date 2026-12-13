@@ -1,0 +1,6 @@
+clock (UTC): 2026-12-13T05:40:49Z
+usage.jsonl lines before: 13; cache-hit lines: 0; by stage: {'directive_extract': 8, 'list_models': 3, 'model_check_text': 1, 'model_check_vision': 1}
+live calls in the block reports: {'block 3': 1, 'block 4': 1, 'block 4b': 12} -> total 14
+appended 1 line: provider groq, model from GROQ_VISION_MODEL (not printed), stage model_check_vision, status 'failed (backfilled)', error_code 400, source groq_live_check_20261213T053027Z.txt
+earlier bytes unchanged: True
+usage.jsonl lines after: 14; live-call lines (not cache hits): 14; reported live calls: 14; match: True

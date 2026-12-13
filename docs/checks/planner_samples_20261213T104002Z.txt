@@ -1,0 +1,27 @@
+clock (UTC): 2026-12-13T10:40:02Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+daily cap 200 (default); live calls today so far 146; left today 54; pacing 30/min (default)
+gate verdicts: gate_verdicts_20261213T064935Z.json (0 sample pairs)
+token pacing: 8000 tokens per minute (GROQ_TPM default); planner max_tokens 1500
+live-call cap for this run: 3 (S4 0, planner 3); planner attempts per case: 3 (a 429 is waited out and does not count)
+   case_32   s4=ok(cache) planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+
+live calls: S4 0, planner 1, total 1 (cap 3); S4: {'requests': 1, 'with_signal': 1, 'ok': 1, 'failed': [], 'live_calls': 0, 'cache_hits': 1, 'rejected_values': 0}
+429 waits: 0 (seconds requested []); token-window waits: 0 (total 0 s)
+planner cache hits: 0
+attempts: 1; finish reason length: 0 (cases []); parse failures: 0; rationale-length retries: 0; evidence refs dropped for unknown ids: 1
+planner status: {'ok': 1}; failed cases (three-failure rule): []; fallbacks: []
+decision cells unchanged vs the writer row: 1/1
+validator I1-I11 failures: 0 {}
+evaluator verdicts: {'PENDING': 1}
+sample allocations: 1/1
+   comparisons | analyzed: 1
+   comparisons | proposed: 1
+   comparisons_json | worked empty, we have: 0
+   comparisons_json | worked has, we do not: 0
+   comparisons_json | worked has, we have: 1
+   creative_recommendations_json | worked empty, we have: 0
+   creative_recommendations_json | worked has, we do not: 1
+   creative_recommendations_json | worked has, we have: 0
+rows written: planner_samples_20261213T104002Z.csv; traces: code/traces/runs/20261213T104002Z (1 files)

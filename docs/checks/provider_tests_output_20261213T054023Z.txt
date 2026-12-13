@@ -1,0 +1,30 @@
+test_live_call_cap_refuses_extra_calls (test_providers.Behaviour.test_live_call_cap_refuses_extra_calls) ... ok
+test_no_retry_on_auth_or_bad_request_and_key_redacted (test_providers.Behaviour.test_no_retry_on_auth_or_bad_request_and_key_redacted) ... ok
+test_retry_on_429_then_success (test_providers.Behaviour.test_retry_on_429_then_success) ... ok
+test_retry_stops_after_4_attempts (test_providers.Behaviour.test_retry_stops_after_4_attempts) ... ok
+test_usage_and_cache_hit (test_providers.Behaviour.test_usage_and_cache_hit) ... ok
+test_usage_log_has_no_prompt_or_response_text (test_providers.Behaviour.test_usage_log_has_no_prompt_or_response_text) ... ok
+test_vision_sends_base64_data_url (test_providers.Behaviour.test_vision_sends_base64_data_url) ... ok
+test_cap_refusal_writes_no_line (test_providers.FailedCallLogging.test_cap_refusal_writes_no_line) ... ok
+test_failed_call_writes_one_failed_line_without_key_or_body (test_providers.FailedCallLogging.test_failed_call_writes_one_failed_line_without_key_or_body) ... ok
+test_retry_writes_one_line_per_attempt (test_providers.FailedCallLogging.test_retry_writes_one_line_per_attempt) ... ok
+test_model_changes_key (test_providers.T1CacheKey.test_model_changes_key) ... ok
+test_one_image_byte_changes_key (test_providers.T1CacheKey.test_one_image_byte_changes_key) ... ok
+test_provider_max_tokens_system_user_change_key (test_providers.T1CacheKey.test_provider_max_tokens_system_user_change_key) ... ok
+test_same_inputs_same_key (test_providers.T1CacheKey.test_same_inputs_same_key) ... ok
+test_temperature_changes_key (test_providers.T1CacheKey.test_temperature_changes_key) ... ok
+test_groq_base_url_and_key_from_env (test_providers.T2Guards.test_groq_base_url_and_key_from_env) ... ok
+test_missing_groq_key_names_variable (test_providers.T2Guards.test_missing_groq_key_names_variable) ... ok
+test_missing_openai_key_names_variable (test_providers.T2Guards.test_missing_openai_key_names_variable) ... ok
+test_non_vision_model_refused_before_any_call (test_providers.T2Guards.test_non_vision_model_refused_before_any_call) ... ok
+test_openai_uses_library_default_base_url (test_providers.T2Guards.test_openai_uses_library_default_base_url) ... ok
+test_unlisted_and_placeholder_models_refused (test_providers.T2Guards.test_unlisted_and_placeholder_models_refused) ... ok
+test_vision_guard_runs_even_without_key (test_providers.T2Guards.test_vision_guard_runs_even_without_key) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.277s
+
+OK
+
+  failed call -> usage lines: 1; line: {'timestamp': '2026-12-13T05:40:24.326+00:00', 'provider': 'groq', 'model': 'fake-text', 'stage': 't', 'case_id': 'case_x', 'input_tokens': 0, 'output_tokens': 0, 'latency_s': 0.0, 'cache_hit': False, 'prompt_hash': 'fad351ff62590fd0097318b04768995eceb38228a958ba670168f781c76b54ed', 'status': 'failed', 'error_code': 400}
+  429 then success -> lines: [('failed', 429), ('ok', None)]

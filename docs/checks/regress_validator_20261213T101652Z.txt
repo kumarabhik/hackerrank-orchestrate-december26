@@ -1,0 +1,14 @@
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.053s
+
+OK
+
+  case_16 ad_69/scope_93 set to ad limit 30 + 1 -> failing: ['I5_within_ad_limit_and_scope_cap']
+
+  case_16 unallocated +0.01 -> failing: ['I1_budget_balance']
+
+  case_16 +$1 to ad_67/scope_30 (eligible=0) -> failing: ['I2_scope_in_case_and_eligible', 'I4_metrics_confirmed_and_meet_limit']
+
+  case_82 solved plan: [{'ad_variant_id': 'ad_135', 'scope': {'scope_id': 'scope_1381'}, 'allocation_usd': 72}, {'ad_variant_id': 'ad_136', 'scope': {'scope_id': 'scope_1382'}, 'allocation_usd': 38}] unallocated 15
+  case_82 +$15 over the shared cap -> failing: ['I11_within_shared_cap', 'I13_requested_test_present', 'I5_within_ad_limit_and_scope_cap']

@@ -1,0 +1,31 @@
+clock (UTC): 2026-12-13T05:18:04Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+GROQ_VISION_MODEL: set / .env
+
+== STEP 4. Live Groq model list (one models.list call, no generation)
+models listed: 11; saved with fields to docs/checks/groq_models_20261213T051804Z.txt
+   allam-2-7b
+   canopylabs/orpheus-arabic-saudi
+   canopylabs/orpheus-v1-english
+   meta-llama/llama-prompt-guard-2-22m
+   meta-llama/llama-prompt-guard-2-86m
+   openai/gpt-oss-120b
+   openai/gpt-oss-20b
+   openai/gpt-oss-safeguard-20b
+   qwen/qwen3.8-27b
+   whisper-large-v3
+   whisper-large-v3-turbo
+fields present in the list: ['active', 'context_length', 'context_window', 'created', 'hugging_face_id', 'id', 'input_modalities', 'max_completion_tokens', 'max_output_length', 'model_card', 'name', 'object', 'output_modalities', 'owned_by', 'pricing', 'public_apps', 'shutdown_date', 'supported_features', 'supported_sampling_parameters']
+fields that could mark a capability (vision/image/modal/input/capability/feature): ['input_modalities', 'output_modalities', 'supported_features']
+live calls so far: 1
+
+== STEP 5. Text model
+GROQ_TEXT_MODEL = llama-3.3-70b-versatile: no match; closest live ids: ['allam-2-7b']
+live calls so far: 1
+
+== STEP 6. Vision model
+GROQ_VISION_MODEL = llama/llama-4-scout-17b-16e-instruct: no match; closest live ids: ['meta-llama/llama-prompt-guard-2-86m', 'meta-llama/llama-prompt-guard-2-22m', 'allam-2-7b']
+step 6 stopped: no correction guessed, no vision call made
+
+TOTAL live calls in this run: 1 (cap 5; models.list counts as a call)

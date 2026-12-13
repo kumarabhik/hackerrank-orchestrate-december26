@@ -1,0 +1,13 @@
+test_dataset_is_opened_read_only (test_evidence.EvidencePack.test_dataset_is_opened_read_only) ... ok
+test_delivery_after_as_of_is_dropped (test_evidence.EvidencePack.test_delivery_after_as_of_is_dropped) ... ok
+test_deterministic (test_evidence.EvidencePack.test_deterministic) ... ok
+test_limit_effective_after_as_of_is_ignored (test_evidence.EvidencePack.test_limit_effective_after_as_of_is_ignored) ... ok
+test_missing_file_names_the_file (test_evidence.EvidencePack.test_missing_file_names_the_file) ... ok
+test_pick_latest_on_or_before_as_of (test_evidence.EvidencePack.test_pick_latest_on_or_before_as_of) ... ok
+test_secondary_rate_and_pending_outcome (test_evidence.EvidencePack.test_secondary_rate_and_pending_outcome) ... ok
+test_snapshot_after_as_of_is_ignored (test_evidence.EvidencePack.test_snapshot_after_as_of_is_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.128s
+
+OK

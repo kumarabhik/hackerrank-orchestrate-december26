@@ -1,0 +1,63 @@
+-- self-test 1: temporary tree with decoys (the real repo is not touched)
+code dir: C:/Users/kumar/AppData/Local/Temp/tmp6midlyo6/code
+WOULD PACK (7 files):
+   + evaluation/evaluation.md
+   + main.py
+   + providers/models.json
+   + requirements.txt
+   + solver/milp.py
+   + traces/agent/case_1.json
+   + traces/usage.jsonl
+EXCLUDED (12 files):
+   - .venv/lib/x.py   [directory .venv/]
+   - __pycache__/a.cpython-311.pyc   [directory __pycache__/]
+   - cache/llm/abc.json   [top-level directory code/cache/]
+   - keys.key   [file pattern *.key]
+   - log.txt   [file pattern log.txt]
+   - my_secret.txt   [file pattern *secret*]
+   - node_modules/p/i.js   [directory node_modules/]
+   - old/code.zip   [file pattern *.zip]
+   - output.csv   [file pattern output.csv]
+   - private.pem   [file pattern *.pem]
+   - run.log   [file pattern *.log]
+   - solver/__pycache__/m.cpython-311.pyc   [directory __pycache__/]
+REFUSED env files (2; names only, contents not read):
+   ! .env
+   ! .env.local
+env files at the repository root, outside the packed tree (not packed, not read): []
+key-pattern hits in packed files: 0 []
+decoys that were packed: []
+files that should be packed but were not: []
+env decoys refused: ['.env', '.env.local']
+SELF-TEST 1 (exclusions; traces packed; env files refused): PASS
+-- self-test 2: a packed trace containing a key-shaped string
+code dir: C:/Users/kumar/AppData/Local/Temp/tmp6midlyo6/code
+WOULD PACK (8 files):
+   + evaluation/evaluation.md
+   + main.py
+   + providers/models.json
+   + requirements.txt
+   + solver/milp.py
+   + traces/agent/case_1.json
+   + traces/agent/leak.json
+   + traces/usage.jsonl
+EXCLUDED (12 files):
+   - .venv/lib/x.py   [directory .venv/]
+   - __pycache__/a.cpython-311.pyc   [directory __pycache__/]
+   - cache/llm/abc.json   [top-level directory code/cache/]
+   - keys.key   [file pattern *.key]
+   - log.txt   [file pattern log.txt]
+   - my_secret.txt   [file pattern *secret*]
+   - node_modules/p/i.js   [directory node_modules/]
+   - old/code.zip   [file pattern *.zip]
+   - output.csv   [file pattern output.csv]
+   - private.pem   [file pattern *.pem]
+   - run.log   [file pattern *.log]
+   - solver/__pycache__/m.cpython-311.pyc   [directory __pycache__/]
+REFUSED env files (2; names only, contents not read):
+   ! .env
+   ! .env.local
+env files at the repository root, outside the packed tree (not packed, not read): []
+key-pattern hits in packed files: 1 ['traces/agent/leak.json']
+SELF-TEST 2 (key scan catches a leak in traces/): PASS
+SELF-TEST: PASS

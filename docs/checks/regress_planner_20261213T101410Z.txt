@@ -1,0 +1,59 @@
+............E...F...
+======================================================================
+ERROR: test_long_rationale_retried_once_with_length_instruction (test_planner.OtherFailures.test_long_rationale_retried_once_with_length_instruction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\planner\test_planner.py", line 233, in test_long_rationale_retried_once_with_length_instruction
+    f"{'rewrite the rationale in at most 300 characters' in prov.prompts[1]}")
+                                                            ~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+======================================================================
+FAIL: test_per_100_unit_accepted_when_listed (test_planner.Per100.test_per_100_unit_accepted_when_listed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\planner\test_planner.py", line 168, in test_per_100_unit_accepted_when_listed
+    self.assertEqual(errs, [])
+AssertionError: Lists differ: ['I13 the question asks for a test, but comparisons has no proposed test'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'I13 the question asks for a test, but comparisons has no proposed test'
+
+- ['I13 the question asks for a test, but comparisons has no proposed test']
++ []
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.123s
+
+FAILED (failures=1, errors=1)
+
+  stated 12% arm meets 10% -> ok=False: I12 comparisons[0].finding: 'The video arm (arm_01) at 12% uninstalls meets the 10% limit' says meets the 10% limit, but computed: arm_01 12% meets=Fa
+  planner's actual case_01 finding -> ok=False: I12 comparisons[0].finding: 'secondary meets ≤10% rule' says meets the 10% limit, but computed: arm_01, arm_02 12% meets=False, 4% meets=True
+  worked-sample wording -> ok=True
+
+  case_07 143 -> [('derived_2', 'funded total', '78 + 65', 143)]
+  case_20 87 -> derived entries []; 'ad_87' in the evidence True; reason: written as 'Ad<U+202F>87', the id ad_87, not a value -> text after id reading: 'ad shows delivery shares'
+
+  evaluator with a dropped id -> WARN: E10 1 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_08_scope_76']
+  rationale citing the dropped id -> ["rationale refers to 'ad_08_scope_76', an evidence id that is not in the context"]
+
+  case_01 without a proposed test -> ok=False: I13 the question asks for a test, but comparisons has no proposed test
+  questions asking for a test ['case_01', 'case_30', 'case_32', 'case_33', 'case_34', 'case_636', 'case_637']; worked answers with a proposed test ['case_01', 'case_30', 'case_32', 'case_33', 'case_34', 'case_636', 'case_637']
+
+  fallback -> status fallback, calls 3, rationale tail: elds left empty. Last reason: creative_recommendations must be a list of objects; comparisons must be a list of objects.
+
+  case_01 ab-test_01 arms (cost per outcome, uninstall %): [(6, 12), (9, 4)]
+  case_636 feasibility {'per_arm_usd': 25, 'arms': 2, 'estimated_cost_usd': 50, 'available_for_test_usd': 60, 'fits_budget': True, 'shortfall_usd': 0, 'room_above_test_usd': 10, 'per_arm_affordable_usd': 30}
+  case_637 feasibility {'per_arm_usd': 25, 'arms': 2, 'estimated_cost_usd': 50, 'available_for_test_usd': 30, 'fits_budget': False, 'shortfall_usd': 20, 'room_above_test_usd': 0, 'per_arm_affordable_usd': 15}
+  case_34 video-segment_473: 00:04–00:07.8 clicks 29 starts 549 per 100 5.28
+
+  planted comparison id -> ["comparisons[0] analyzed comparison_id 'comp_chi' is not a completed comparison in the context"]
+  unlisted numbers -> ['numbers not in the context, the request or the derived list: [100, 133]', 'I13 the question asks for a test, but comparisons has no proposed test']
+
+  'per 100' with a listed per-100 measure -> ['I13 the question asks for a test, but comparisons has no proposed test']
+
+  merged proposed test: cost 50 available 60 fits True
+  rejected for: ["creative_recommendations[0].source_id 'video-segment_99999' is not in the context", 'creative_recommendations[0].reference timestamp 00:05 is not a segment bound in the context', 'creative_recommendations[0].reference timestamp 00:09 is not a segment bound in the context', 'comparisons[0] proposed comparison_id must be null', 'numbers not in the context, the request or the derived list: [47.3]']
+
+  finish_reason length x3 -> status fallback, attempts 3, reason reply was cut off at the output limit of 1500 tokens (finish

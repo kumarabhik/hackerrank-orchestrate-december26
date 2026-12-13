@@ -1,0 +1,62 @@
+cases with a final row: 37 of 37; missing []
+   case_01   ok       from 20261213T102101Z       validator failures [] evaluator PENDING
+   case_02   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_03   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_04   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_05   ok       from cache re-validation    validator failures [] evaluator PENDING
+   case_06   fallback from 20261213T102101Z       validator failures [] evaluator PASS
+   case_07   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_08   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_09   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_10   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_11   ok       from cache re-validation    validator failures [] evaluator PENDING
+   case_12   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_13   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_14   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_15   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_16   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_17   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_18   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_19   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_20   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_21   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_22   ok       from cache re-validation    validator failures [] evaluator WARN
+   case_23   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_24   ok       from cache re-validation    validator failures [] evaluator PENDING
+   case_25   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_26   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_27   ok       from cache re-validation    validator failures [] evaluator PASS
+   case_28   ok       from cache re-validation    validator failures [] evaluator PENDING
+   case_29   ok       from 20261213T102522Z       validator failures [] evaluator PASS
+   case_30   ok       from 20261213T102522Z       validator failures [] evaluator PENDING
+   case_31   ok       from 20261213T102522Z       validator failures [] evaluator PENDING
+   case_32   ok       from 20261213T104002Z       validator failures [] evaluator WARN
+   case_33   ok       from 20261213T102522Z       validator failures [] evaluator PENDING
+   case_34   ok       from 20261213T102522Z       validator failures [] evaluator PENDING
+   case_35   ok       from 20261213T102522Z       validator failures [] evaluator PASS
+   case_636  ok       from 20261213T102522Z       validator failures [] evaluator WARN
+   case_637  ok       from 20261213T102522Z       validator failures [] evaluator PENDING
+
+live calls since 2026-12-13T10:07: 31 ({'planner': 25, 'directive_extract': 6}); finish reason length in usage: 0
+run-trace attempts 20: cut-offs (finish reason length) 0; parse failures 0
+fallbacks in the final rows: 1 [('case_06', 'numbers not in the context, the request or the derived list: [37, 105]')]
+I12 failures: 0; missing-test (I13) failures: 0; other validator failures: 0
+dropped-id WARNs: 13 ['case_03', 'case_04', 'case_08', 'case_09', 'case_10', 'case_14', 'case_15', 'case_17', 'case_20', 'case_21', 'case_22', 'case_32', 'case_636']
+evaluator on 37: PASS 14, PENDING 10, WARN 13, FAIL 0
+   WARN case_03: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['secondary-report', 'ro
+   WARN case_04: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_16_scope_69', 'ad_1
+   WARN case_08: E10 3 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_36_scope_119', 'fix
+   WARN case_09: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_38_scope_118', 'ad_
+   WARN case_10: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_41/scope_36', 'ad_4
+   WARN case_14: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_59_scope_57', 'ad_6
+   WARN case_15: E10 1 evidence id(s) written by the planner are not in the evidence and were dropped: ['archive_exclusion']; d
+   WARN case_17: E10 3 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_73_scope_114', 'ad_
+   WARN case_20: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_87_scope_09', 'ad_8
+   WARN case_21: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_92_scope_68', 'ad_9
+   WARN case_22: E10 4 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_100_scope_23', 'ad_
+   WARN case_32: E10 1 evidence id(s) written by the planner are not in the evidence and were dropped: ['derived_16']; depends 
+   WARN case_636: E10 1 evidence id(s) written by the planner are not in the evidence and were dropped: ['test_cost']; depends o
+case_01 comparisons (status, id, cost fields): planner [{'status': 'analyzed', 'comparison_id': 'ab-test_01', 'estimated_cost_usd': None, 'available_for_test_usd': None, 'fits_budget': None}, {'status': 'proposed', 'comparison_id': None, 'estimated_cost_usd': None, 'available_for_test_usd': None, 'fits_budget': None}]; worked [{'status': 'analyzed', 'comparison_id': 'ab-test_01', 'estimated_cost_usd': None, 'available_for_test_usd': None, 'fits_budget': None}, {'status': 'proposed', 'comparison_id': None, 'estimated_cost_usd': None, 'available_for_test_usd': None, 'fits_budget': None}]
+case_34 comparisons (status, id, cost fields): planner [{'status': 'proposed', 'comparison_id': None, 'estimated_cost_usd': None, 'available_for_test_usd': None, 'fits_budget': None}]; worked [{'status': 'proposed', 'comparison_id': None, 'estimated_cost_usd': None, 'available_for_test_usd': None, 'fits_budget': None}]
+case_636 comparisons (status, id, cost fields): planner [{'status': 'proposed', 'comparison_id': None, 'estimated_cost_usd': 50, 'available_for_test_usd': 60, 'fits_budget': True}]; worked [{'status': 'proposed', 'comparison_id': None, 'estimated_cost_usd': 50, 'available_for_test_usd': 60, 'fits_budget': True}]
+case_637 comparisons (status, id, cost fields): planner [{'status': 'proposed', 'comparison_id': None, 'estimated_cost_usd': None, 'available_for_test_usd': None, 'fits_budget': None}]; worked [{'status': 'proposed', 'comparison_id': None, 'estimated_cost_usd': 50, 'available_for_test_usd': 30, 'fits_budget': False}]

@@ -1,0 +1,36 @@
+clock (UTC): 2026-12-13T10:25:04Z; trace folder code/traces/runs/20261213T090817Z; completed cases 28
+   case_01   FAILED (no cached attempt passes; cache misses 0): ["I12 comparisons[0].finding: 'secondary meets ≤10% rule' says meets the 10% limit, but computed: arm_01, arm_02 12% meets=False, 4% meets=True", 'I13 the question asks for a test, but comparisons has no proposed test']
+   case_02   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_03   ok (cached attempt 1); dropped ids ['secondary-report', 'rows']; validator failures []; evaluator WARN: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['secondary-re
+   case_04   ok (cached attempt 1); dropped ids ['ad_16_scope_69', 'ad_15_scope_69_pending']; validator failures []; evaluator WARN: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_16_scope_
+   case_05   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PENDING
+   case_06   ok (cached attempt 2); dropped ids []; validator failures []; evaluator PASS
+   case_07   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_08   ok (cached attempt 1); dropped ids ['ad_36_scope_119', 'fixed_plan', 'secondary_report_131']; validator failures []; evaluator WARN: E10 3 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_36_scope_
+   case_09   ok (cached attempt 1); dropped ids ['ad_38_scope_118', 'ad_40_scope_90']; validator failures []; evaluator WARN: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_38_scope_
+   case_10   ok (cached attempt 1); dropped ids ['ad_41/scope_36', 'ad_41/scope_42']; validator failures []; evaluator WARN: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_41/scope_
+   case_11   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PENDING
+   case_12   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_13   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_14   ok (cached attempt 1); dropped ids ['ad_59_scope_57', 'ad_60_scope_57']; validator failures []; evaluator WARN: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_59_scope_
+   case_15   ok (cached attempt 1); dropped ids ['archive_exclusion']; validator failures []; evaluator WARN: E10 1 evidence id(s) written by the planner are not in the evidence and were dropped: ['archive_excl
+   case_16   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_17   ok (cached attempt 1); dropped ids ['ad_73_scope_114', 'ad_71_scope_63', 'ad_73_scope_84']; validator failures []; evaluator WARN: E10 3 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_73_scope_
+   case_18   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_19   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_20   ok (cached attempt 3); dropped ids ['ad_87_scope_09', 'ad_87_scope_34']; validator failures []; evaluator WARN: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_87_scope_
+   case_21   ok (cached attempt 1); dropped ids ['ad_92_scope_68', 'ad_94_scope_08']; validator failures []; evaluator WARN: E10 2 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_92_scope_
+   case_22   ok (cached attempt 1); dropped ids ['ad_100_scope_23', 'ad_99_scope_23', 'ad_98_scope_109', 'ad_99_scope_109']; validator failures []; evaluator WARN: E10 4 evidence id(s) written by the planner are not in the evidence and were dropped: ['ad_100_scope
+   case_23   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_24   ok (cached attempt 2); dropped ids []; validator failures []; evaluator PENDING
+   case_25   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PASS
+   case_26   ok (cached attempt 2); dropped ids []; validator failures []; evaluator PASS
+   case_27   ok (cached attempt 2); dropped ids []; validator failures []; evaluator PASS
+   case_28   ok (cached attempt 1); dropped ids []; validator failures []; evaluator PENDING
+
+cases: 28; accepted from the cache 27; failed 1 ['case_01']
+I12 failures: validator 0, among the failed cases' last reasons 1
+missing-test (I13) failures: validator 0, among the failed cases' last reasons 1
+dropped-id WARNs: 11
+evaluator on the accepted rows: PASS 12, PENDING 4, WARN 11, FAIL 0
+live calls: 0 (cache only)

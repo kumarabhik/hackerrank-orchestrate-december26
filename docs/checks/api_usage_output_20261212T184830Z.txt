@@ -1,0 +1,24 @@
+
+== 1.1 Claude/Anthropic strings in code/ and docs/ (case-insensitive; docs/graph and this script excluded)
+docs/checks/api_usage_output_20261212T183909Z.txt:2: [docs: describes Claude Code / build history] == 1.1 Claude/Anthropic strings in code/ and docs/ (case-insensitive; docs/graph and this script excluded)
+docs/checks/api_usage_output_20261212T183909Z.txt:3: [docs: describes Claude Code / build history] docs/checks/kiro_accept.py:1: [docs: describes Claude Code / build history] """Acceptance checks for Kiro tasks (AGENTS.md R8). Owned by the claude-code side; K
+docs/checks/api_usage_output_20261212T183909Z.txt:4: [docs: describes Claude Code / build history] docs/checks/kiro_accept.py:86: [docs: describes Claude Code / build history] return "BLOCKED", "tests delivered; code/evidence/cutoff.py (roadmap P1.3, claude-c
+docs/checks/api_usage_output_20261212T183909Z.txt:5: [docs: describes Claude Code / build history] docs/roadmap.md:4: [docs: describes Claude Code / build history] Owners: `claude-code` or `kiro`; `user` marks a decision or setup only the user can do.
+docs/checks/api_usage_output_20261212T183909Z.txt:6: [docs: describes Claude Code / build history] docs/roadmap.md:10: [docs: describes Claude Code / build history] - **Owner from now on:** kiro for everything. Items above that say `claude-code` are now kiro'
+docs/checks/api_usage_output_20261212T183909Z.txt:7: [docs: describes Claude Code / build history] docs/roadmap.md:12: [docs: describes Claude Code / build history] - **Block 1 result:** D6 is recorded as final in docs/system.md. Evidence is in docs/checks/ap
+docs/checks/api_usage_output_20261212T183909Z.txt:8: [docs: describes Claude Code / build history] docs/roadmap.md:23: [docs: describes Claude Code / build history] - [x] **A1** Inventory files changed under docs/ and code/ in the last 3 days, and mark them D
+docs/checks/api_usage_output_20261212T183909Z.txt:9: [docs: describes Claude Code / build history] docs/roadmap.md:24: [docs: describes Claude Code / build history] - [x] **A2** List every markdown file with its size and a one-line purpose. Owner: claude-code
+docs/checks/api_usage_output_20261212T183909Z.txt:10: [docs: describes Claude Code / build history] docs/roadmap.md:25: [docs: describes Claude Code / build history] - [x] **A3** Read the required files in order and give a one-line summary of each. Owner: clau
+docs/checks/api_usage_output_20261212T183909Z.txt:11: [docs: describes Claude Code / build history] docs/roadmap.md:26: [docs: describes Claude Code / build history] - [x] **A4** Create this roadmap. Owner: claude-code. Check: `docs/roadmap.md` exists with pha
+docs/checks/api_usage_output_20261212T183909Z.txt:12: [docs: describes Claude Code / build history] docs/roadmap.md:27: [docs: describes Claude Code / build history] - [x] **A5** Create docs/system.md (errors and fixes, decisions, assumptions). Owner: claude-c
+docs/checks/api_usage_output_20261212T183909Z.txt:13: [docs: describes Claude Code / build history] docs/roadmap.md:28: [docs: describes Claude Code / build history] - [x] **A6** Append "Working rules v3" to AGENTS.md and keep the original text. Owner: claude-
+docs/checks/api_usage_output_20261212T183909Z.txt:14: [docs: describes Claude Code / build history] docs/roadmap.md:29: [docs: describes Claude Code / build history] - [x] **A7** Enable graphify (code-only, local AST, no LLM). Owner: claude-code. Check: `graph
+docs/checks/api_usage_output_20261212T183909Z.txt:15: [docs: describes Claude Code / build history] docs/roadmap.md:30: [docs: describes Claude Code / build history] - [x] **A8** Run the session A stop checks: protected-file hashes, key-pattern grep, log entry
+docs/checks/api_usage_output_20261212T183909Z.txt:16: [docs: describes Claude Code / build history] docs/roadmap.md:35: [docs: describes Claude Code / build history] - [x] **P1.1** Verify the dataset (inventory, cutoff traps, 37/37 baseline). Owner: claude-cod
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\docs\checks\api_usage_check.py", line 62, in <module>
+    print(f"{rel(p)}:{i}: [{kind}] {ln.strip()[:160]}")
+  File "C:\Users\kumar\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\ufffd' in position 204: character maps to <undefined>

@@ -1,0 +1,32 @@
+==============================================================================
+STEP 9. Deliveries behind the historical spend of the flagged rows
+==============================================================================
+
+case_70 ad_92 scope_351: as_of=2026-09-23; funded=$125
+   used     delivery_846   delivery_date=2026-09-12 spend=$79.45  <= as_of: True
+   deliveries used: 1; excluded after as_of: 0; pooled spend recomputed $79.45; spend in candidate table $79.45; ratio 1.57 (saved ratio 1.57); all used dates on or before as_of: True; table matches: True
+
+case_74 ad_127 scope_352: as_of=2026-05-05; funded=$160
+   used     delivery_848   delivery_date=2026-04-24 spend=$77.56  <= as_of: True
+   deliveries used: 1; excluded after as_of: 0; pooled spend recomputed $77.56; spend in candidate table $77.56; ratio 2.06 (saved ratio 2.06); all used dates on or before as_of: True; table matches: True
+
+case_348 ad_33 scope_506: as_of=2026-05-13; funded=$150
+   used     delivery_1084  delivery_date=2026-05-02 spend=$135.61  <= as_of: True
+   deliveries used: 1; excluded after as_of: 0; pooled spend recomputed $135.61; spend in candidate table $135.61; ratio 1.11 (saved ratio 1.11); all used dates on or before as_of: True; table matches: True
+
+case_422 ad_01 scope_547: as_of=2026-01-27; funded=$120
+   used     delivery_1146  delivery_date=2026-01-16 spend=$83.53  <= as_of: True
+   deliveries used: 1; excluded after as_of: 0; pooled spend recomputed $83.53; spend in candidate table $83.53; ratio 1.44 (saved ratio 1.44); all used dates on or before as_of: True; table matches: True
+
+case_634 ad_37 scope_653: as_of=2026-11-04; funded=$155
+   used     delivery_1310  delivery_date=2026-10-24 spend=$94.36  <= as_of: True
+   deliveries used: 1; excluded after as_of: 0; pooled spend recomputed $94.36; spend in candidate table $94.36; ratio 1.64 (saved ratio 1.64); all used dates on or before as_of: True; table matches: True
+
+STEP 9 RESULT: every delivery date used is on or before as_of, ratios unchanged
+
+==============================================================================
+STEP 10. Rationale text on real rows (code/solver/rationale.py)
+==============================================================================
+flagged row   : Funded $160 to ad_127 in scope_352; funded above observed historical spend.
+unflagged row : (case_38, funded $145, history $1007.36, ratio 0.14) Funded $145 to ad_67 in scope_329.
+output.csv is NOT written in this block: the flag exists in code (flags.py, rationale.py) and in docs/checks/fix_b_flags.json, but it is not in the deliverable yet.

@@ -1,0 +1,33 @@
+clock (UTC): 2026-12-12T20:08:20Z
+== STEP 12. Validator checks (docs/DESIGN.md section 3, invariants 1-10)
+   I1_budget_balance                        sum(allocation_usd) + unallocated_budget_usd = budget_usd, to the cent
+   I2_scope_in_case_and_eligible            each funded scope has case_id = the request's case_id and eligible = 1
+   I3_ad_is_campaign_ad                     each funded ad has ad_source 'campaign' and the request's campaign_id
+   I4_metrics_confirmed_and_meet_limit      each funded (ad, scope): primary confirmed; secondary confirmed and meets the limit
+   I5_within_ad_limit_and_scope_cap         allocation <= effective ad limit; scope total <= scope max_spend; an all-or-nothing limit is booked in full or not at all
+   I6_cited_records_on_or_before_as_of      every evidence_refs source_id exists and none is dated after as_of
+   I7_pending_written_as_null               a metric whose status is not confirmed has value null, never 0
+   I8_json_cells_compact_arrays             each _json cell is a compact single-line array of objects (file: LF only)
+   I9_test_cost_not_in_unallocated          proposed test costs do not reduce unallocated_budget_usd
+   I10_whole_dollar_allocations             allocations are whole dollars when the caps are whole numbers
+
+== STEP 13. Planted errors (code/validator/test_validator.py)
+   test_allocation_above_ad_limit (test_validator.PlantedErrors.test_allocation_above_ad_limit) ... ok
+   test_budget_off_by_one_cent (test_validator.PlantedErrors.test_budget_off_by_one_cent) ... ok
+   test_cited_record_after_as_of_and_unknown_id (test_validator.PlantedErrors.test_cited_record_after_as_of_and_unknown_id) ... ok
+   test_clean_plan_passes_all_ten (test_validator.PlantedErrors.test_clean_plan_passes_all_ten) ... ok
+   test_funded_scope_not_eligible (test_validator.PlantedErrors.test_funded_scope_not_eligible) ... ok
+   test_non_compact_json_and_fractional_dollars (test_validator.PlantedErrors.test_non_compact_json_and_fractional_dollars) ... ok
+   test_pending_written_as_zero (test_validator.PlantedErrors.test_pending_written_as_zero) ... ok
+   test_test_cost_subtracted_from_unallocated (test_validator.PlantedErrors.test_test_cost_subtracted_from_unallocated) ... ok
+   
+   ----------------------------------------------------------------------
+   Ran 8 tests in 0.004s
+   
+   OK
+planted-error tests: 8 run, 0 failures, 0 errors
+
+== STEP 14. Validator on the 37 sample plans
+checks run: 370 (37 plans x 10); failures: 0 {}
+file check on sample_writer_20261212T200621Z.csv: I8_file_lf_line_endings pass
+VALIDATOR CHECK: PASS

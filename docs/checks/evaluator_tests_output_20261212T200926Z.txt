@@ -1,0 +1,12 @@
+test_clean_row_is_not_fail (test_evaluator.Evaluator.test_clean_row_is_not_fail) ... ok
+test_late_and_unknown_citations_fail (test_evaluator.Evaluator.test_late_and_unknown_citations_fail) ... ok
+test_scope_from_another_case_fails (test_evaluator.Evaluator.test_scope_from_another_case_fails) ... ok
+test_wrong_metric_value_fails (test_evaluator.Evaluator.test_wrong_metric_value_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.044s
+
+OK
+  late + unknown citation -> FAIL unknown ids ['ad-limit_999999'] | records after as_of ['outcome-report_01@2026-05-29']
+
+  wrong spend -> FAIL ad_03/scope_54 spend_usd 66.0 vs 65.0

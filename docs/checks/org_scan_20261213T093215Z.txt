@@ -1,0 +1,6 @@
+files scanned: 713 (.git/ and .env skipped)
+matches outside docs/checks/quarantine/: 0 in 0 files
+matches inside docs/checks/quarantine/: 6 in 3 files
+   docs/checks/quarantine/planner_samples_20261213T065841Z.txt: 1
+   docs/checks/quarantine/runs_20261213T065841Z/case_01.json: 2
+   docs/checks/quarantine/runs_20261213T065841Z/case_02.json: 3

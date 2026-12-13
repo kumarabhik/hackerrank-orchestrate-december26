@@ -1,0 +1,19 @@
+clock (UTC): 2026-12-13T06:00:21Z
+checks: I1_budget_balance, I2_scope_in_case_and_eligible, I3_ad_is_campaign_ad, I4_metrics_confirmed_and_meet_limit, I5_within_ad_limit_and_scope_cap, I6_cited_records_on_or_before_as_of, I7_pending_written_as_null, I8_json_cells_compact_arrays, I9_test_cost_not_in_unallocated, I10_whole_dollar_allocations, I11_within_shared_cap
+   test_allocation_above_ad_limit (test_validator.PlantedErrors.test_allocation_above_ad_limit) ... ok
+   test_budget_off_by_one_cent (test_validator.PlantedErrors.test_budget_off_by_one_cent) ... ok
+   test_cited_record_after_as_of_and_unknown_id (test_validator.PlantedErrors.test_cited_record_after_as_of_and_unknown_id) ... ok
+   test_clean_plan_passes_all_eleven (test_validator.PlantedErrors.test_clean_plan_passes_all_eleven) ... ok
+   test_funded_scope_not_eligible (test_validator.PlantedErrors.test_funded_scope_not_eligible) ... ok
+   test_non_compact_json_and_fractional_dollars (test_validator.PlantedErrors.test_non_compact_json_and_fractional_dollars) ... ok
+   test_over_shared_cap_fails_i11 (test_validator.PlantedErrors.test_over_shared_cap_fails_i11) ... ok
+   test_pending_written_as_zero (test_validator.PlantedErrors.test_pending_written_as_zero) ... ok
+   test_test_cost_subtracted_from_unallocated (test_validator.PlantedErrors.test_test_cost_subtracted_from_unallocated) ... ok
+   
+   ----------------------------------------------------------------------
+   Ran 9 tests in 0.011s
+   
+   OK
+validator tests: 9 run, 0 failures, 0 errors
+validator on the 500 new scored plans: 5500 checks (500 x 11); failures: 0 {}
+VALIDATOR 500: PASS

@@ -1,0 +1,165 @@
+scipy 1.17.1; python 3.11.9; scored=500 sample=37 all=537
+
+==============================================================================
+STEP 3. Rows whose selected limit reason contains 'no partial placement' or 'indivisible'
+==============================================================================
+(context) ad_limits rows containing either phrase, any date, any ad: 20
+  case_54   ad_41   scope_336   ad-limit_713   amount=$150 matched=['indivisible', 'no partial placement'] reported=2026-03-25 effective=2026-03-25
+  case_54   ad_42   scope_336   ad-limit_715   amount=$71 matched=['indivisible', 'no partial placement'] reported=2026-03-25 effective=2026-03-25
+  case_63   ad_28   scope_345   ad-limit_707   amount=$131 matched=['indivisible', 'no partial placement'] reported=2026-03-12 effective=2026-03-12
+  case_63   ad_29   scope_345   ad-limit_709   amount=$62 matched=['indivisible', 'no partial placement'] reported=2026-03-12 effective=2026-03-12
+  case_197  ad_75   scope_417   ad-limit_725   amount=$69 matched=['indivisible', 'no partial placement'] reported=2026-04-23 effective=2026-04-23
+  case_197  ad_76   scope_417   ad-limit_727   amount=$142 matched=['indivisible', 'no partial placement'] reported=2026-04-23 effective=2026-04-23
+  case_247  ad_131  scope_451   ad-limit_731   amount=$53 matched=['indivisible', 'no partial placement'] reported=2026-08-26 effective=2026-08-26
+  case_247  ad_132  scope_451   ad-limit_733   amount=$107 matched=['indivisible', 'no partial placement'] reported=2026-08-26 effective=2026-08-26
+  case_307  ad_41   scope_480   ad-limit_716   amount=$75 matched=['indivisible', 'no partial placement'] reported=2026-03-25 effective=2026-03-25
+  case_307  ad_42   scope_480   ad-limit_718   amount=$151 matched=['indivisible', 'no partial placement'] reported=2026-03-25 effective=2026-03-25
+  case_308  ad_131  scope_482   ad-limit_734   amount=$112 matched=['indivisible', 'no partial placement'] reported=2026-08-26 effective=2026-08-26
+  case_308  ad_132  scope_482   ad-limit_736   amount=$55 matched=['indivisible', 'no partial placement'] reported=2026-08-26 effective=2026-08-26
+  case_440  ad_28   scope_556   ad-limit_710   amount=$65 matched=['indivisible', 'no partial placement'] reported=2026-03-12 effective=2026-03-12
+  case_440  ad_29   scope_556   ad-limit_712   amount=$138 matched=['indivisible', 'no partial placement'] reported=2026-03-12 effective=2026-03-12
+  case_477  ad_12   scope_568   ad-limit_719   amount=$116 matched=['indivisible', 'no partial placement'] reported=2026-06-03 effective=2026-06-03
+  case_477  ad_13   scope_568   ad-limit_721   amount=$57 matched=['indivisible', 'no partial placement'] reported=2026-06-03 effective=2026-06-03
+  case_520  ad_12   scope_596   ad-limit_722   amount=$60 matched=['indivisible', 'no partial placement'] reported=2026-06-03 effective=2026-06-03
+  case_520  ad_13   scope_596   ad-limit_724   amount=$123 matched=['indivisible', 'no partial placement'] reported=2026-06-03 effective=2026-06-03
+  case_586  ad_75   scope_638   ad-limit_728   amount=$139 matched=['indivisible', 'no partial placement'] reported=2026-04-23 effective=2026-04-23
+  case_586  ad_76   scope_638   ad-limit_730   amount=$73 matched=['indivisible', 'no partial placement'] reported=2026-04-23 effective=2026-04-23
+rows: 20 in 10 requests (scored 10, sample 0)
+matched phrase counts: {'indivisible': 20, 'no partial placement': 20}
+rows whose booking amount differs from the ad cap the solver uses: 0
+CHECK 3: 20 rows in 10 scored requests: OK
+
+==============================================================================
+STEP 4. Solver change: one binary per all-or-nothing row
+==============================================================================
+code/solver/milp.py already contains the constraint (written in the interrupted run, marked DRAFT). It is reviewed here, not rewritten.
+  code/solver/milp.py:9:     indiv       full booking amount when the selected limit is indivisible ("no partial placement"), else None
+  code/solver/milp.py:14:     x_i  = indiv_i * y_i              (indivisible row: all or nothing)
+  code/solver/milp.py:61:         if r.get("indiv") is not None:
+  code/solver/milp.py:62:             ub.append(float(r["indiv"]))
+  code/solver/milp.py:70:         if r.get("indiv") is not None:
+  code/solver/milp.py:71:             lo.append(0.0); hi.append(0.0)          # x_i == indiv_i * y_i
+
+Diff: decisions.py solve_milp (before) -> code/solver/milp.py solve_rows (after):
+  --- decisions.py:solve_milp
+  +++ code/solver/milp.py:solve_rows
+  @@ -1,6 +1,3 @@
+  -def solve_milp(req, rows):
+  -    """max sum w_i x_i ; x_i integer dollars; x_i <= ub_i * y_i (y binary funding flag);
+  -    sum over scope x <= stated scope cap; sum x <= budget. Ties: second solve maximises D3 preference
+  -    subject to staying at the optimum."""
+  -    budget = fnum(req["budget_usd"])
+  +def solve_rows(rows: list, budget: float, *, label: str = "", status_log: Optional[Callable] = None):
+  +    """Return (sorted [(ad, scope, amount)], unallocated)."""
+       n = len(rows)
+  @@ -8,7 +5,17 @@
+           return [], round(budget, 2)
+  -    ub = [min(r["acap"], r["scap"], budget) for r in rows]
+  +    ub = []
+  +    for r in rows:
+  +        if r.get("indiv") is not None:
+  +            ub.append(float(r["indiv"]))
+  +        else:
+  +            ub.append(min(r["acap"], r["scap"], budget))
+       nv = 2 * n
+       A, lo, hi = [], [], []
+  -    for i in range(n):                      # x_i - ub_i y_i <= 0
+  -        a = np.zeros(nv); a[i] = 1; a[n + i] = -ub[i]; A.append(a); lo.append(-np.inf); hi.append(0)
+  +    for i, r in enumerate(rows):
+  +        a = np.zeros(nv); a[i] = 1; a[n + i] = -ub[i]
+  +        A.append(a)
+  +        if r.get("indiv") is not None:
+  +            lo.append(0.0); hi.append(0.0)          # x_i == indiv_i * y_i
+  +        else:
+  +            lo.append(-np.inf); hi.append(0.0)      # x_i <= ub_i * y_i
+       a = np.zeros(nv); a[:n] = 1; A.append(a); lo.append(-np.inf); hi.append(budget)
+  @@ -17,3 +24,3 @@
+           by_scope[r["scope"]].append(i)
+  -    for s, idx in by_scope.items():
+  +    for idx in by_scope.values():
+           cap = rows[idx[0]]["scap"]
+  @@ -24,6 +31,4 @@
+       bnds = Bounds(np.zeros(nv), np.array(ub + [1] * n, dtype=float))
+  -    c1 = np.concatenate([-w, np.zeros(n)])
+  -    res = milp(c1, constraints=LinearConstraint(np.array(A), lo, hi), integrality=integ, bounds=bnds)
+  -    if not res.success:
+  -        raise RuntimeError(f"MILP failed {req['case_id']}: {res.message}")
+  +    res = _check(milp(np.concatenate([-w, np.zeros(n)]), constraints=LinearConstraint(np.array(A), lo, hi),
+  +                      integrality=integ, bounds=bnds), label + " (objective)", status_log)
+       z = -res.fun
+  @@ -33,7 +38,8 @@
+           pref[i] = n - rank
+  -    a = np.concatenate([w, np.zeros(n)])
+  -    A2 = A + [a]; lo2 = lo + [z - 1e-7 * max(1.0, abs(z))]; hi2 = hi + [np.inf]
+  -    res2 = milp(np.concatenate([-pref, np.zeros(n)]), constraints=LinearConstraint(np.array(A2), lo2, hi2),
+  -                integrality=integ, bounds=bnds)
+  -    x = (res2 if res2.success else res).x[:n]
+  +    A2 = A + [np.concatenate([w, np.zeros(n)])]
+  +    lo2 = lo + [z - 1e-7 * max(1.0, abs(z))]
+  +    hi2 = hi + [np.inf]
+  +    res2 = _check(milp(np.concatenate([-pref, np.zeros(n)]), constraints=LinearConstraint(np.array(A2), lo2, hi2),
+  +                       integrality=integ, bounds=bnds), label + " (tie order)", status_log)
+  +    x = res2.x[:n]
+       alloc = sorted((rows[i]["ad"], rows[i]["scope"], float(round(x[i]))) for i in range(n) if round(x[i]) > 0)
+
+Synthetic checks of the constraint (ad_1 is indivisible at $150, ad_2 is ordinary, cap $100):
+  budget 200: [('ad_1', 'scope_1', 150.0), ('ad_2', 'scope_2', 50.0)] unallocated 0.0 expected [('ad_1', 'scope_1', 150.0), ('ad_2', 'scope_2', 50.0)] OK
+  budget 149: [('ad_2', 'scope_2', 100.0)] unallocated 49.0 expected [('ad_2', 'scope_2', 100.0)] OK
+  budget 150: [('ad_1', 'scope_1', 150.0)] unallocated 0.0 expected [('ad_1', 'scope_1', 150.0)] OK
+  without the constraint, budget 100: [('ad_1', 'scope_1', 100.0)] (a partial booking of ad_1, the old behaviour)
+
+==============================================================================
+STEP 5. Re-solve all 500 requests
+==============================================================================
+sanity: solver with the indivisible rows switched off differs from decisions.py BASE in 0 scored requests []
+partial bookings (rows): before (decisions.py BASE) 10; after 0
+  before, plans affected: ['case_54', 'case_63', 'case_197', 'case_247', 'case_307', 'case_308', 'case_440', 'case_477', 'case_520', 'case_586']
+    before: case_54 ad_41 scope_336 limit amount 150.0 booked 89.0
+    before: case_63 ad_28 scope_345 limit amount 131.0 booked 83.0
+    before: case_197 ad_76 scope_417 limit amount 142.0 booked 86.0
+    before: case_247 ad_132 scope_451 limit amount 107.0 booked 67.0
+    before: case_307 ad_42 scope_480 limit amount 151.0 booked 85.0
+    before: case_308 ad_131 scope_482 limit amount 112.0 booked 65.0
+    before: case_440 ad_29 scope_556 limit amount 138.0 booked 80.0
+    before: case_477 ad_12 scope_568 limit amount 116.0 booked 73.0
+    before: case_520 ad_13 scope_596 limit amount 123.0 booked 70.0
+    before: case_586 ad_75 scope_638 limit amount 139.0 booked 82.0
+  after: []
+case_ids whose plan changed vs the previous decisions output: 10 ['case_54', 'case_63', 'case_197', 'case_247', 'case_307', 'case_308', 'case_440', 'case_477', 'case_520', 'case_586']
+   case_54: before [('ad_41', 'scope_336', 89.0), ('ad_42', 'scope_336', 71.0)] un=0.0 -> after [('ad_41', 'scope_336', 150.0)] un=10.0
+   case_63: before [('ad_28', 'scope_345', 83.0), ('ad_29', 'scope_345', 62.0)] un=0.0 -> after [('ad_28', 'scope_345', 131.0)] un=14.0
+   case_197: before [('ad_75', 'scope_417', 69.0), ('ad_76', 'scope_417', 86.0)] un=0.0 -> after [('ad_76', 'scope_417', 142.0)] un=13.0
+   case_247: before [('ad_131', 'scope_451', 53.0), ('ad_132', 'scope_451', 67.0)] un=0.0 -> after [('ad_132', 'scope_451', 107.0)] un=13.0
+   case_307: before [('ad_41', 'scope_480', 75.0), ('ad_42', 'scope_480', 85.0)] un=0.0 -> after [('ad_42', 'scope_480', 151.0)] un=9.0
+   case_308: before [('ad_131', 'scope_482', 65.0), ('ad_132', 'scope_482', 55.0)] un=0.0 -> after [('ad_131', 'scope_482', 112.0)] un=8.0
+   case_440: before [('ad_28', 'scope_556', 65.0), ('ad_29', 'scope_556', 80.0)] un=0.0 -> after [('ad_29', 'scope_556', 138.0)] un=7.0
+   case_477: before [('ad_12', 'scope_568', 73.0), ('ad_13', 'scope_568', 57.0)] un=0.0 -> after [('ad_12', 'scope_568', 116.0)] un=14.0
+   case_520: before [('ad_12', 'scope_596', 60.0), ('ad_13', 'scope_596', 70.0)] un=0.0 -> after [('ad_13', 'scope_596', 123.0)] un=7.0
+   case_586: before [('ad_75', 'scope_638', 82.0), ('ad_76', 'scope_638', 73.0)] un=0.0 -> after [('ad_75', 'scope_638', 139.0)] un=16.0
+changed plans outside the 10 requests with all-or-nothing rows: 0 []
+sample matches: 37 of 37
+CHECK 5: partial bookings 0; samples 37 of 37: OK
+
+==============================================================================
+STEP 6. Determinism
+==============================================================================
+requests that differ between run 1 and run 2 (same process): 0 []
+plan signature sha256 (compare across separate processes): 8ef5571eddba05f72d62523371e0788b56949138bdf46f256965e87facff1afd
+
+==============================================================================
+STEP 8. Fix B: allocations into NULL max_spend scopes, funded / pooled spend on deliveries on or before as_of
+==============================================================================
+allocations into NULL-cap scopes: 69 in 67 requests (scored 69, sample 0)
+rows with no positive history: 0
+rows with ratio above 1.0: 5 in 5 requests
+case_ids: ['case_70', 'case_74', 'case_348', 'case_422', 'case_634']
+maximum ratio (all NULL-cap rows): 2.06
+   case_74   ad_127  scope_352   funded=160 history=77.56 ratio=2.06 flag='funded above observed historical spend'
+   case_634  ad_37   scope_653   funded=155 history=94.36 ratio=1.64 flag='funded above observed historical spend'
+   case_70   ad_92   scope_351   funded=125 history=79.45 ratio=1.57 flag='funded above observed historical spend'
+   case_422  ad_01   scope_547   funded=120 history=83.53 ratio=1.44 flag='funded above observed historical spend'
+   case_348  ad_33   scope_506   funded=150 history=135.61 ratio=1.11 flag='funded above observed historical spend'
+flag applied through code/solver/flags.py:rationale_flags; no cap added. Same-plan check: plans unchanged by flagging
+flagged rows saved to docs/checks/fix_b_flags.json (the pipeline that writes output.csv does not exist yet; it must copy these flags into the rationale)
+
+Done.

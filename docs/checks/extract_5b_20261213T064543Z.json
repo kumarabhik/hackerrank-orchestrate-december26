@@ -1,0 +1,353 @@
+{
+ "created": "20261213T064543Z",
+ "summary": {
+  "requests": 8,
+  "with_signal": 8,
+  "ok": 8,
+  "failed": [],
+  "live_calls": 0,
+  "cache_hits": 8,
+  "rejected_values": 0
+ },
+ "results": [
+  {
+   "case_id": "case_36",
+   "signals": [
+    "per_ad_value",
+    "other_price"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_09",
+      "value_usd": "22",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11.",
+      "model_quote": "$22 per qualifying unit for ad_09",
+      "model_quote_verbatim": true
+     },
+     {
+      "ad_id": "ad_11",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11.",
+      "model_quote": "$25 for ad_11",
+      "model_quote_verbatim": true
+     }
+    ],
+    "effective_date": {
+     "date": "2026-12-15",
+     "quote": "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11.",
+     "model_quote": "effective on 2026-12-15",
+     "model_quote_verbatim": true
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [],
+    "named_records": [],
+    "caps": [],
+    "scenario_spends": [],
+    "test_deadlines": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 0,
+   "cache_hit": true
+  },
+  {
+   "case_id": "case_44",
+   "signals": [
+    "per_ad_value",
+    "other_price"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_50",
+      "value_usd": "22",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51.",
+      "model_quote": "the signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50",
+      "model_quote_verbatim": false
+     },
+     {
+      "ad_id": "ad_51",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51.",
+      "model_quote": "the signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51",
+      "model_quote_verbatim": false
+     }
+    ],
+    "effective_date": {
+     "date": "2026-12-15",
+     "quote": "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51.",
+     "model_quote": "effective on 2026-12-15",
+     "model_quote_verbatim": true
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [],
+    "named_records": [],
+    "caps": [],
+    "scenario_spends": [],
+    "test_deadlines": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 0,
+   "cache_hit": true
+  },
+  {
+   "case_id": "case_158",
+   "signals": [
+    "per_ad_value",
+    "other_price"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_123",
+      "value_usd": "22",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124.",
+      "model_quote": "are $22 per qualifying unit for ad_123",
+      "model_quote_verbatim": true
+     },
+     {
+      "ad_id": "ad_124",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124.",
+      "model_quote": "are $25 for ad_124",
+      "model_quote_verbatim": false
+     }
+    ],
+    "effective_date": {
+     "date": "2026-06-16",
+     "quote": "The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124.",
+     "model_quote": "effective on 2026-06-16",
+     "model_quote_verbatim": true
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [],
+    "named_records": [],
+    "caps": [],
+    "scenario_spends": [],
+    "test_deadlines": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 0,
+   "cache_hit": true
+  },
+  {
+   "case_id": "case_296",
+   "signals": [
+    "per_ad_value",
+    "other_price"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_123",
+      "value_usd": "18",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-06-16 are $18 per qualifying unit for ad_123 and $25 for ad_124.",
+      "model_quote": "$18 per qualifying unit for ad_123",
+      "model_quote_verbatim": true
+     },
+     {
+      "ad_id": "ad_124",
+      "value_usd": "25",
+      "basis": null,
+      "quote": "The signed contribution terms published and effective on 2026-06-16 are $18 per qualifying unit for ad_123 and $25 for ad_124.",
+      "model_quote": "$25 for ad_124",
+      "model_quote_verbatim": true
+     }
+    ],
+    "effective_date": {
+     "date": "2026-06-16",
+     "quote": "The signed contribution terms published and effective on 2026-06-16 are $18 per qualifying unit for ad_123 and $25 for ad_124.",
+     "model_quote": "effective on 2026-06-16",
+     "model_quote_verbatim": true
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [],
+    "named_records": [],
+    "caps": [],
+    "scenario_spends": [],
+    "test_deadlines": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 0,
+   "cache_hit": true
+  },
+  {
+   "case_id": "case_532",
+   "signals": [
+    "per_ad_value",
+    "other_price"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_09",
+      "value_usd": "18",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11.",
+      "model_quote": "$18 per qualifying unit for ad_09",
+      "model_quote_verbatim": true
+     },
+     {
+      "ad_id": "ad_11",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11.",
+      "model_quote": "$25 for ad_11",
+      "model_quote_verbatim": true
+     }
+    ],
+    "effective_date": {
+     "date": "2026-12-15",
+     "quote": "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11.",
+     "model_quote": "effective on 2026-12-15",
+     "model_quote_verbatim": true
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [],
+    "named_records": [],
+    "caps": [],
+    "scenario_spends": [],
+    "test_deadlines": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 0,
+   "cache_hit": true
+  },
+  {
+   "case_id": "case_569",
+   "signals": [
+    "per_ad_value",
+    "other_price"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_50",
+      "value_usd": "18",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_50 and $25 for ad_51.",
+      "model_quote": "are $18 per qualifying unit for ad_50",
+      "model_quote_verbatim": true
+     },
+     {
+      "ad_id": "ad_51",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_50 and $25 for ad_51.",
+      "model_quote": "$25 for ad_51",
+      "model_quote_verbatim": true
+     }
+    ],
+    "effective_date": {
+     "date": "2026-12-15",
+     "quote": "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_50 and $25 for ad_51.",
+     "model_quote": "effective on 2026-12-15",
+     "model_quote_verbatim": true
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [],
+    "named_records": [],
+    "caps": [],
+    "scenario_spends": [],
+    "test_deadlines": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 0,
+   "cache_hit": true
+  },
+  {
+   "case_id": "case_28",
+   "signals": [
+    "extra_gate",
+    "test_design"
+   ],
+   "directives": {
+    "per_ad_values": [],
+    "effective_date": null,
+    "gates": [],
+    "test_prices": [],
+    "ordering": [],
+    "named_records": [],
+    "caps": [],
+    "scenario_spends": [],
+    "test_deadlines": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 0,
+   "cache_hit": true
+  },
+  {
+   "case_id": "case_636",
+   "signals": [
+    "test_price",
+    "test_design",
+    "other_price"
+   ],
+   "directives": {
+    "per_ad_values": [],
+    "effective_date": null,
+    "gates": [],
+    "test_prices": [
+     {
+      "amount_usd_per_arm": "25",
+      "quote": "The release-notes team can reserve an experiment at $25 of media for each arm.",
+      "model_quote": "reserve an experiment at $25 of media for each arm",
+      "model_quote_verbatim": true
+     }
+    ],
+    "ordering": [
+     {
+      "instruction": "First book the current Copilot ad with mature results up to the Northeast rollout cap",
+      "quote": "First book the current Copilot ad with mature results up to the Northeast rollout cap",
+      "model_quote": "First book the current Copilot ad with mature results up to the Northeast rollout cap",
+      "model_quote_verbatim": true
+     }
+    ],
+    "named_records": [],
+    "caps": [],
+    "scenario_spends": [],
+    "test_deadlines": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 0,
+   "cache_hit": true
+  }
+ ]
+}

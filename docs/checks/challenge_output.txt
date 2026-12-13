@@ -1,0 +1,384 @@
+
+==============================================================================
+P1. v1 vs v2: rule, generalisation, scored differences, sample coverage
+==============================================================================
+Rule v2 (as implemented here and in verify_dataset.py): fundable = eligible client scope of this case AND campaign ad of this
+  campaign AND primary confirmed with >0 outcomes AND secondary confirmed and meets_limit. Sort by efficiency desc
+  (outcomes/spend; net/spend for net_value). Ties: stable sort -> case_scopes rowid order, then first-delivery order.
+  Each row gets min(ad cap, remaining scope room, remaining budget). NULL scope cap = +inf (assumption).
+samples exact match v1: 34/37 misses=['case_16', 'case_26', 'case_35']
+samples exact match v1b: 35/37 misses=['case_16', 'case_26']
+samples exact match v2: 37/37 misses=[]
+requests with exact efficiency ties among fundable rows: 32 ['case_61', 'case_64', 'case_75', 'case_101', 'case_103', 'case_132', 'case_157', 'case_162', 'case_171', 'case_188', 'case_236', 'case_237', 'case_242', 'case_257', 'case_267', 'case_276', 'case_303', 'case_304', 'case_326', 'case_407']
+   of which the allocation changes if tie order is reversed: 31 ['case_61', 'case_64', 'case_75', 'case_101', 'case_103', 'case_132', 'case_157', 'case_162', 'case_171', 'case_188', 'case_236', 'case_237', 'case_242', 'case_257', 'case_267', 'case_276', 'case_303', 'case_304', 'case_326', 'case_407', 'case_451', 'case_452', 'case_516', 'case_570', 'case_572', 'case_581', 'case_595', 'case_599', 'case_610', 'case_614', 'case_625']
+   sample cases with ties: ['case_05'] | sample cases whose allocation changes on reversal: []
+     case_61 tie: ad_63 scope_1087 spend=635.16 outs=78 eff=0.1228 scope_cap=140.0 ad_cap=None
+     case_61 tie: ad_64 scope_1087 spend=635.16 outs=78 eff=0.1228 scope_cap=140.0 ad_cap=None
+     case_61 forward=[('ad_63', 'scope_1087', 140.0)] reversed=[('ad_64', 'scope_1087', 140.0)] budget=140
+     case_64 tie: ad_131 scope_1089 spend=294.12 outs=36 eff=0.1224 scope_cap=120.0 ad_cap=None
+     case_64 tie: ad_132 scope_1089 spend=294.12 outs=36 eff=0.1224 scope_cap=120.0 ad_cap=None
+     case_64 forward=[('ad_131', 'scope_1089', 120.0)] reversed=[('ad_132', 'scope_1089', 120.0)] budget=120
+     case_75 tie: ad_54 scope_1102 spend=503.2 outs=40 eff=0.0795 scope_cap=130.0 ad_cap=130.0
+     case_75 tie: ad_55 scope_1102 spend=503.2 outs=40 eff=0.0795 scope_cap=130.0 ad_cap=130.0
+     case_75 forward=[('ad_54', 'scope_1102', 130.0)] reversed=[('ad_55', 'scope_1102', 130.0)] budget=130
+(b) scored requests whose allocation differs v1 vs v2: 12
+   case_54: v1=[('ad_42', 'scope_336', 71.0)] un=89.0 | v2=[('ad_41', 'scope_336', 89.0), ('ad_42', 'scope_336', 71.0)] un=0.0
+   case_63: v1=[('ad_29', 'scope_345', 62.0)] un=83.0 | v2=[('ad_28', 'scope_345', 83.0), ('ad_29', 'scope_345', 62.0)] un=0.0
+   case_197: v1=[('ad_75', 'scope_417', 69.0)] un=86.0 | v2=[('ad_75', 'scope_417', 69.0), ('ad_76', 'scope_417', 86.0)] un=0.0
+   case_236: v1=[('ad_13', 'scope_1179', 105.0)] un=25.0 | v2=[('ad_12', 'scope_1179', 25.0), ('ad_13', 'scope_1179', 105.0)] un=0.0
+   case_247: v1=[('ad_131', 'scope_451', 53.0)] un=67.0 | v2=[('ad_131', 'scope_451', 53.0), ('ad_132', 'scope_451', 67.0)] un=0.0
+   case_307: v1=[('ad_41', 'scope_480', 75.0)] un=85.0 | v2=[('ad_41', 'scope_480', 75.0), ('ad_42', 'scope_480', 85.0)] un=0.0
+   case_308: v1=[('ad_132', 'scope_482', 55.0)] un=65.0 | v2=[('ad_131', 'scope_482', 65.0), ('ad_132', 'scope_482', 55.0)] un=0.0
+   case_440: v1=[('ad_28', 'scope_556', 65.0)] un=80.0 | v2=[('ad_28', 'scope_556', 65.0), ('ad_29', 'scope_556', 80.0)] un=0.0
+   case_477: v1=[('ad_13', 'scope_568', 57.0)] un=73.0 | v2=[('ad_12', 'scope_568', 73.0), ('ad_13', 'scope_568', 57.0)] un=0.0
+   case_520: v1=[('ad_12', 'scope_596', 60.0)] un=70.0 | v2=[('ad_12', 'scope_596', 60.0), ('ad_13', 'scope_596', 70.0)] un=0.0
+   case_586: v1=[('ad_76', 'scope_638', 73.0)] un=82.0 | v2=[('ad_75', 'scope_638', 82.0), ('ad_76', 'scope_638', 73.0)] un=0.0
+   case_614: v1=[('ad_21', 'scope_1373', 116.0)] un=19.0 | v2=[('ad_21', 'scope_1373', 116.0), ('ad_23', 'scope_1373', 19.0)] un=0.0
+scored requests with at least one fundable (ad,scope) whose ad cap < scope cap (where v1/v2 can diverge): 163
+
+==============================================================================
+P1c / P11. Trap exposure per request (computed, distinct case_ids)
+==============================================================================
+eligible_null_cap_scopes                           scored: cases= 73 units=  80 | sample: cases=0 units=0
+incentive_set                                      scored: cases= 10 units=  10 | sample: cases=0 units=0
+limit_rows_effective_after_asof                    scored: cases=142 units= 184 | sample: cases=0 units=0
+limit_rows_reported_after_asof                     scored: cases= 74 units= 116 | sample: cases=0 units=0
+out_series_latestvis_ne_earliest                   scored: cases= 84 units= 114 | sample: cases=0 units=0
+out_series_latestvis_ne_latest_overall             scored: cases= 53 units=  54 | sample: cases=0 units=0
+out_series_with_snapshot_after_asof                scored: cases= 53 units=  54 | sample: cases=0 units=0
+sec_series_latestvis_ne_earliest                   scored: cases=  5 units=   5 | sample: cases=0 units=0
+sec_series_latestvis_ne_latest_overall             scored: cases= 11 units=  11 | sample: cases=31 units=60
+sec_series_with_snapshot_after_asof                scored: cases= 11 units=  11 | sample: cases=31 units=60
+
+==============================================================================
+P2/N. Decision impact: scored requests whose v2 allocation changes under an alternative reading
+==============================================================================
+ignore cutoff for snapshots (naive)                    :  44 ['case_58', 'case_65', 'case_85', 'case_87', 'case_89', 'case_118', 'case_128', 'case_129', 'case_139', 'case_155', 'case_164', 'case_189']
+   samples changed by the same alternative: 6
+include deliveries after as_of                         :   0 []
+limits: ignore effective_on/reported_on (latest row)   :  73 ['case_50', 'case_62', 'case_82', 'case_88', 'case_91', 'case_100', 'case_113', 'case_121', 'case_122', 'case_138', 'case_143', 'case_148']
+limits: effective_on <= decision_deadline              :   0 []
+limits: reported_on <= as_of only                      :  51 ['case_62', 'case_82', 'case_100', 'case_143', 'case_148', 'case_165', 'case_191', 'case_195', 'case_205', 'case_207', 'case_221', 'case_224']
+NULL scope cap read as $0                              :  67
+
+==============================================================================
+P3. case_429
+==============================================================================
+question: Before releasing the US Eastern Stripe budget, confirm whether either ad clears the first-attempt routing requirement. Spend only if both safety checks pass. Among approved ads, prefer lower cost per merchant’s first completed checkout on the assigned test-mode link. The audited rate must be at least 94%. Divide audited merchants whose first checkout attempt used their assigned test-mode link by all audited merchants who attempted a checkout. A corrected retry can count as an eventual qualifying checkout but cannot pass this first-attempt check. Require zero live-mode misroutes in the separate live-mode routing review. The first-attempt floor and the zero-misroute requirement apply separately.
+request secondary: first_attempt_assigned_test_link_share >= 94
+verify_dataset.py mentions 'live_mode' or a second metric: False | reads question text in baseline_plan: False
+  ad_107 scope_548 elig=1 cap=140.0 cpo=4.17 first_attempt=93.0 confirmed meets=False | live_mode_misrouting=0.0 confirmed
+  ad_108 scope_548 elig=1 cap=140.0 cpo=5.65 first_attempt=92.0 confirmed meets=False | live_mode_misrouting=0.0 confirmed
+  ad_107 scope_549 elig=0 cap=None cpo=3.43 first_attempt=None unavailable meets=None | live_mode_misrouting=0.0 confirmed
+baseline v2 plan: ([], 140.0)
+
+==============================================================================
+P4. A/B assignment_method
+==============================================================================
+distinct raw assignment_method strings: 195
+distinct templates after masking names/quotes/dates (top 12):
+    25  _ _ drew its control group at random from _. _ ran this ad in _ on _.
+    24  _ _ received a randomized share of _. _ ran this ad in _ on _.
+    17  _ _ drew its control group at random from _. _ ran this ad in _ _ on _.
+    17  _ _ received a randomized share of _. _ ran this ad in _ _ on _.
+    12  _ treatment delivery. _ independent post-flight roster reconciliation found one eligible assignment per subject across both arms. _ second treatment b
+     6  _ control delivery. _ independent post-flight roster reconciliation found one eligible assignment per subject across both arms. _ second treatment bat
+     2  _ _ drew its control group at random from _. _ ran this ad in _–_ _ on _.
+     2  _ _ received a randomized share of _. _ ran this ad in _–_ _ on _.
+     2  _ _ drew its control group at random from _. _ & _ ran this ad in _ on _.
+     2  _ _ received a randomized share of _. _ & _ ran this ad in _ on _.
+     2  _ _ drew its control group at random from _. _ ran this ad in designated area _ on _.
+     2  _ _ received a randomized share of _. _ ran this ad in designated area _ on _.
+rows by class: {'random': 174, 'other': 36} | naive 'random' in text: 174
+comparisons by class set: {('random',): 86, ('other',): 12}
+   example other: ab-test_412 arm_01: Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with
+   example other: ab-test_412 arm_02: First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, w
+   example other: ab-test_412 arm_02: Second treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, 
+
+==============================================================================
+P5a. NULL scope cap read as $0
+==============================================================================
+no-allocation requests: NULL=inf -> 17; NULL=0 -> 68; NULL=0 unless an ad limit exists -> 36
+allocations into NULL-cap scopes under NULL=inf: 75 (all lost under NULL=0: 75)
+requests with >=1 NULL-cap allocation: 67
+
+==============================================================================
+P5b. Status agreement sample vs derived
+==============================================================================
+{'primary_rows': 270, 'primary_agree': 270, 'secondary_rows': 270, 'secondary_agree': 270, 'meets_rows': 270, 'meets_agree': 270}
+
+==============================================================================
+P5c/d. Rows behind quoted numbers
+==============================================================================
+  {'limit_id': 'ad-limit_01', 'scope_id': 'scope_110', 'ad_id': 'ad_12', 'max_spend_usd': 55.0, 'remaining_capacity': 12, 'effective_on': '2026-06-05', 'reported_on': '2026-06-05', 'reason': 'Boston operations cleared up to $55 of additional spend for this placement and variant.'}
+  {'limit_id': 'ad-limit_05', 'scope_id': 'scope_93', 'ad_id': 'ad_69', 'max_spend_usd': 30.0, 'remaining_capacity': None, 'effective_on': '2026-12-17', 'reported_on': '2026-12-17', 'reason': 'The available stock supports only $30 of additional spend for this version in the scope.'}
+  {'limit_id': 'ad-limit_06', 'scope_id': 'scope_70', 'ad_id': 'ad_120', 'max_spend_usd': 25.0, 'remaining_capacity': None, 'effective_on': '2026-07-23', 'reported_on': '2026-07-23', 'reason': 'The available stock supports only $25 of additional spend for this version in the scope.'}
+  {'limit_id': 'ad-limit_69', 'scope_id': 'scope_327', 'ad_id': 'ad_139', 'max_spend_usd': 90.0, 'remaining_capacity': None, 'effective_on': '2026-11-22', 'reported_on': '2026-11-22', 'reason': 'Signed Northeast rollout clearance for the workflow-led ad.'}
+  {'limit_id': 'ad-limit_70', 'scope_id': 'scope_328', 'ad_id': 'ad_139', 'max_spend_usd': 120.0, 'remaining_capacity': None, 'effective_on': '2026-11-22', 'reported_on': '2026-11-22', 'reason': 'Signed Northeast rollout clearance for the workflow-led ad.'}
+  {'scope_id': 'scope_93', 'case_id': 'case_16', 'country': 'GB', 'region': 'Greater London', 'audience': 'adults in eligible retailer delivery areas', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en-GB', 'age_band': '18+', 'eligible': 1, 'max_spend_usd': 75.0}
+  {'scope_id': 'scope_70', 'case_id': 'case_26', 'country': 'US', 'region': 'Florida', 'audience': 'eligible Soundgear Clips shoppers', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'Android', 'language': 'en-US', 'age_band': '18+', 'eligible': 1, 'max_spend_usd': 105.0}
+  {'scope_id': 'scope_327', 'case_id': 'case_636', 'country': 'US', 'region': 'Northeast', 'audience': 'eligible new Copilot app users', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en-US', 'age_band': '18+', 'eligible': 1, 'max_spend_usd': 150.0}
+  {'scope_id': 'scope_328', 'case_id': 'case_637', 'country': 'US', 'region': 'Northeast', 'audience': 'eligible new Copilot app users', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en-US', 'age_band': '18+', 'eligible': 1, 'max_spend_usd': 150.0}
+  {'scope_id': 'scope_35', 'case_id': 'case_02', 'country': 'US', 'region': 'Chicago', 'audience': 'eligible dresser owners', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'Android', 'language': 'en-US', 'age_band': '18–24', 'eligible': 0, 'max_spend_usd': None}
+  {'scope_id': 'scope_40', 'case_id': 'case_02', 'country': 'US', 'region': 'Chicago', 'audience': 'eligible dresser owners', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'Android', 'language': 'en-US', 'age_band': '18+', 'eligible': 1, 'max_spend_usd': 77.0}
+  {'report_id': 'secondary-report_04', 'delivery_id': 'delivery_04', 'metric': 'seven_day_uninstall_rate', 'numerator': None, 'denominator': 28, 'window_days': 7, 'reported_on': '2026-06-05', 'settles_on': '2026-06-08'}
+  {'report_id': 'secondary-report_05', 'delivery_id': 'delivery_04', 'metric': 'seven_day_uninstall_rate', 'numerator': 0, 'denominator': 28, 'window_days': 7, 'reported_on': '2026-06-08', 'settles_on': None}
+  case_01 as_of/deadline: 2026-06-05 2026-06-07
+
+==============================================================================
+P5e. net_value requests with blank outcome_value_usd: values in question text
+==============================================================================
+  case_36 budget=125 $amounts=['125', '22', '25'] ads_named=['ad_09', 'ad_11'] incentive=-
+  case_44 budget=125 $amounts=['125', '22', '25'] ads_named=['ad_50', 'ad_51'] incentive=-
+  case_59 budget=135 $amounts=[] ads_named=[] incentive=0.55
+  case_145 budget=125 $amounts=[] ads_named=[] incentive=2.00
+  case_158 budget=155 $amounts=['155', '22', '25'] ads_named=['ad_123', 'ad_124'] incentive=-
+  case_245 budget=150 $amounts=[] ads_named=[] incentive=0.75
+  case_282 budget=150 $amounts=[] ads_named=[] incentive=0.65
+  case_291 budget=160 $amounts=[] ads_named=[] incentive=0.65
+  case_296 budget=155 $amounts=['155', '18', '25'] ads_named=['ad_123', 'ad_124'] incentive=-
+  case_343 budget=160 $amounts=[] ads_named=[] incentive=0.80
+  case_346 budget=125 $amounts=[] ads_named=[] incentive=3.00
+  case_470 budget=135 $amounts=[] ads_named=[] incentive=0.60
+  case_518 budget=160 $amounts=[] ads_named=[] incentive=0.70
+  case_532 budget=125 $amounts=['125', '18', '25'] ads_named=['ad_09', 'ad_11'] incentive=-
+  case_569 budget=125 $amounts=['125', '18', '25'] ads_named=['ad_50', 'ad_51'] incentive=-
+  case_626 budget=160 $amounts=[] ads_named=[] incentive=1.25
+  (blank outcome_value with NO $ amount besides the budget): ['case_59', 'case_145', 'case_245', 'case_282', 'case_291', 'case_343', 'case_346', 'case_470', 'case_518', 'case_626']
+  net_value requests total: 52 | with outcome_value_usd: 36 | outcome_value_usd set on non-net_value requests: 0
+  Q case_59 (campaign_22): CHAGEE has one Los Angeles pickup placement and finance now cares about contribution from the whole pickup basket. Use the signed contribution terms for each ad and choose the better economic booking inside the cancellation ceiling. Count each paid featured tiramisu drink order once, after fulfillment. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_145 (campaign_20): The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the incentive before recommending which ad should fill it. Count an eligible paid and fulfilled Air Monarch IV order after the return window if it was kept. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_245 (campaign_07): DailyObjects is using its Mumbai budget to improve contribution on kept Stack Leatherette orders. Use the signed contribution for each form of the ad and the request’s offer credit. Which full placement can pay for itself and contribute more? Count eligible Stack Leatherette orders paid, fulfilled, and kept after the return window. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_282 (campaign_07): Mumbai asks which DailyObjects ad supports the stronger net contribution after offer credits and media. Compare the two signed reservations with the return ceiling and leave the money open if neither has positive value. Credit only paid and fulfilled eligible Stack Leatherette orders still kept after the return window. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_291 (campaign_27): A Hershey’s Northeast retail partner has approved one Creme Bar placement. Use the signed basket contribution, offer credit and media cost to choose which version to reserve, while protecting the featured bar substitution rate. Count one paid and fulfilled order if it retains a featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_343 (campaign_18): Amazon Grocery wants the bigger contribution from its next Atlanta first-order placement. Check the signed per-basket contribution and the per-order offer credit as well as the approved substitution rate. Count one paid and fulfilled first grocery order per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_346 (campaign_20): Nike wants to maximize contribution from one California Air Monarch IV booking. Reconcile the finalized order count, product mix contribution and offer credit under the current return ceiling before moving the budget. Count one retained qualifying paid and fulfilled Air Monarch IV order once its returns window has settled. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_470 (campaign_22): The Los Angeles CHAGEE pickup campaign has been asked to pay back its own media cost. Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving. Credit one paid and fulfilled featured tiramisu drink order per order ID. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_518 (campaign_27): Which Northeast Creme Bar placement offers the larger positive contribution on retained baskets? Finance signed the economics for both options. Use the published offer credit and media cost, and apply the substitution ceiling before ranking. Count one paid and fulfilled order when it still contains an eligible featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  Q case_626 (campaign_18): The Atlanta grocery team now needs a booking that justifies its spend after the first-order credit. Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits? Credit the first paid and fulfilled grocery order once per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.
+  incentive_cost_usd requests by campaign: {'campaign_22': 2, 'campaign_20': 2, 'campaign_07': 2, 'campaign_27': 2, 'campaign_18': 2} | objectives: {'net_value': 10}
+  net_value requests in cost-per campaigns (07,18,20,22,27): [('case_59', 'campaign_22', False, '0.55'), ('case_145', 'campaign_20', False, '2.00'), ('case_245', 'campaign_07', False, '0.75'), ('case_282', 'campaign_07', False, '0.65'), ('case_291', 'campaign_27', False, '0.65'), ('case_343', 'campaign_18', False, '0.80'), ('case_346', 'campaign_20', False, '3.00'), ('case_470', 'campaign_22', False, '0.60'), ('case_518', 'campaign_27', False, '0.70'), ('case_626', 'campaign_18', False, '1.25')]
+
+==============================================================================
+P5e-b. With a constant per-outcome value, net/spend ranks identically to outcomes/spend (check on scored net_value w/ value)
+==============================================================================
+ranking identical: 36; differs: 0
+
+==============================================================================
+P6. Brief wording
+==============================================================================
+case_02 campaign_id=campaign_01 -> ikea.md
+   QUOTE: Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.
+   QUOTE: - **Primary metric** Cost per unique, eligible, confirmed kit request.
+   QUOTE: - **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request.
+ID references (scope_/ad_/case_/delivery_/ad-limit_) inside briefs: 0
+brief text containing 'scope_40': []
+
+==============================================================================
+P7. Brief primary vs request objectives
+==============================================================================
+campaign_01 ikea.md                brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per unique, eligible, confirmed kit request.
+campaign_02 target.md              brief_kind=net      objectives={'net_value': 2, 'max_confirmed_outcomes': 19} | Net fulfilled units of featured Apple products sold through Target, within the campaign budget.
+campaign_03 starbucks.md           brief_kind=cost_per objectives={'cost_per_outcome': 15, 'max_confirmed_outcomes': 4} | Cost per first fulfilled in-app order from an attributed new install. Count each new customer o
+campaign_04 cadbury.md             brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the s
+campaign_05 postman.md             brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same 
+campaign_06 att.md                 brief_kind=cost_per objectives={'cost_per_outcome': 15, 'max_confirmed_outcomes': 2} | Cost per household with all four lines active. Divide campaign spend for the tested delivery da
+campaign_07 dailyobjects.md        brief_kind=cost_per objectives={'cost_per_outcome': 15, 'net_value': 2} | Cost per retained eligible case order.
+campaign_08 apple.md               brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per completed eligible trade-in estimate.
+campaign_09 samsung.md             brief_kind=cost_per objectives={'cost_per_outcome': 15, 'max_confirmed_outcomes': 2} | Cost per retained Fold8 switcher order.
+campaign_10 nvidia.md              brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per unique confirmed AI factory guide download.
+campaign_11 barnes-and-noble.md    brief_kind=net      objectives={'net_value': 21} | Net contribution from fulfilled playset orders after returns and ad spend.
+campaign_12 ramp.md                brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per attended qualified demo.
+campaign_13 fanout.md              brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per first confirmed cross-post.
+campaign_14 draftkings.md          brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per eligible first app open.
+campaign_15 red-bull.md            brief_kind=cost_per objectives={'cost_per_outcome': 19} | Cost per verified multipack order.
+campaign_16 amul.md                brief_kind=cost_per objectives={'cost_per_outcome': 19} | Cost per verified in-store purchase.
+campaign_17 renault.md             brief_kind=cost_per objectives={'cost_per_outcome': 16, 'max_confirmed_outcomes': 2} | Cost per attended eligible test drive.
+campaign_18 amazon.md              brief_kind=cost_per objectives={'cost_per_outcome': 15, 'net_value': 2} | Cost per fulfilled first grocery order.
+campaign_19 flipkart.md            brief_kind=cost_per objectives={'cost_per_outcome': 20} | Cost per completed first app order.
+campaign_20 nike.md                brief_kind=cost_per objectives={'cost_per_outcome': 15, 'net_value': 2} | Cost per retained Air Monarch IV order.
+campaign_21 puma.md                brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per fulfilled first app order.
+campaign_22 chagee.md              brief_kind=cost_per objectives={'net_value': 2, 'cost_per_outcome': 16} | Cost per fulfilled featured-drink order.
+campaign_23 stripe.md              brief_kind=cost_per objectives={'cost_per_outcome': 19} | Cost per completed test checkout.
+campaign_24 lovable.md             brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per verified first published project.
+campaign_25 jbl.md                 brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per retained Soundgear Clips order.
+campaign_26 bose.md                brief_kind=net      objectives={'net_value': 21} | Net contribution from eligible orders after returns and ad spend.
+campaign_27 hersheys.md            brief_kind=cost_per objectives={'cost_per_outcome': 15, 'net_value': 2} | Cost per retained order containing a Creme Bar.
+campaign_28 linkedin.md            brief_kind=cost_per objectives={'cost_per_outcome': 15, 'max_confirmed_outcomes': 2} | Cost per verified first campaign published.
+campaign_29 cursor.md              brief_kind=cost_per objectives={'cost_per_outcome': 17} | Cost per first verified agent-change review.
+campaign_30 github.md              brief_kind=cost_per objectives={'cost_per_outcome': 19} | Cost per first verified completed workflow.
+
+==============================================================================
+P8. Allocations into NULL-cap scopes: binding constraint
+==============================================================================
+{'budget': 29, 'takes_all_remaining_budget': 37, 'ad_limit': 38, 'ad_limit=budget(tie)': 8}
+NULL-cap allocations taking >=50% of the budget: 49 in 49 requests
+   ('case_38', 'ad_67', 'scope_329', 145.0, 145.0, 'budget')
+   ('case_63', 'ad_28', 'scope_345', 83.0, 145.0, 'budget')
+   ('case_70', 'ad_92', 'scope_351', 125.0, 125.0, 'budget')
+   ('case_74', 'ad_127', 'scope_352', 160.0, 160.0, 'budget')
+   ('case_115', 'ad_09', 'scope_704', 125.0, 125.0, 'ad_limit=budget(tie)')
+   ('case_116', 'ad_72', 'scope_373', 150.0, 150.0, 'budget')
+   ('case_119', 'ad_55', 'scope_377', 65.0, 130.0, 'ad_limit')
+   ('case_179', 'ad_09', 'scope_409', 125.0, 125.0, 'budget')
+   ('case_191', 'ad_118', 'scope_757', 75.0, 150.0, 'ad_limit')
+   ('case_197', 'ad_76', 'scope_417', 86.0, 155.0, 'budget')
+   ('case_231', 'ad_25', 'scope_438', 140.0, 140.0, 'budget')
+   ('case_235', 'ad_55', 'scope_442', 65.0, 130.0, 'ad_limit')
+   ('case_254', 'ad_128', 'scope_454', 80.0, 160.0, 'ad_limit')
+   ('case_298', 'ad_34', 'scope_477', 75.0, 150.0, 'ad_limit')
+   ('case_312', 'ad_67', 'scope_838', 145.0, 145.0, 'ad_limit=budget(tie)')
+   ('case_328', 'ad_117', 'scope_1409', 90.0, 150.0, 'ad_limit')
+   ('case_333', 'ad_72', 'scope_1413', 85.0, 150.0, 'ad_limit')
+   ('case_348', 'ad_33', 'scope_506', 150.0, 150.0, 'budget')
+   ('case_360', 'ad_68', 'scope_511', 145.0, 145.0, 'budget')
+   ('case_370', 'ad_42', 'scope_884', 80.0, 160.0, 'ad_limit')
+   ('case_386', 'ad_107', 'scope_1419', 80.0, 140.0, 'ad_limit')
+   ('case_398', 'ad_135', 'scope_900', 125.0, 125.0, 'ad_limit=budget(tie)')
+   ('case_400', 'ad_46', 'scope_902', 120.0, 120.0, 'ad_limit=budget(tie)')
+   ('case_408', 'ad_114', 'scope_536', 145.0, 145.0, 'budget')
+   ('case_416', 'ad_107', 'scope_1429', 80.0, 140.0, 'ad_limit')
+   ('case_417', 'ad_24', 'scope_540', 140.0, 140.0, 'budget')
+   ('case_422', 'ad_01', 'scope_547', 120.0, 120.0, 'budget')
+   ('case_440', 'ad_29', 'scope_556', 80.0, 145.0, 'budget')
+   ('case_453', 'ad_98', 'scope_558', 130.0, 130.0, 'budget')
+   ('case_461', 'ad_97', 'scope_560', 130.0, 130.0, 'budget')
+   ('case_465', 'ad_38', 'scope_1432', 88.0, 155.0, 'ad_limit')
+   ('case_466', 'ad_11', 'scope_562', 125.0, 125.0, 'budget')
+   ('case_477', 'ad_12', 'scope_568', 73.0, 130.0, 'budget')
+   ('case_481', 'ad_107', 'scope_572', 140.0, 140.0, 'budget')
+   ('case_487', 'ad_05', 'scope_576', 60.0, 120.0, 'ad_limit')
+   ('case_497', 'ad_113', 'scope_581', 145.0, 145.0, 'budget')
+   ('case_515', 'ad_72', 'scope_1437', 85.0, 150.0, 'ad_limit')
+   ('case_520', 'ad_13', 'scope_596', 70.0, 130.0, 'budget')
+   ('case_542', 'ad_108', 'scope_606', 140.0, 140.0, 'budget')
+   ('case_544', 'ad_117', 'scope_1006', 150.0, 150.0, 'ad_limit=budget(tie)')
+   ('case_548', 'ad_113', 'scope_609', 145.0, 145.0, 'budget')
+   ('case_554', 'ad_114', 'scope_617', 145.0, 145.0, 'budget')
+   ('case_567', 'ad_37', 'scope_1025', 155.0, 155.0, 'ad_limit=budget(tie)')
+   ('case_586', 'ad_75', 'scope_638', 82.0, 155.0, 'budget')
+   ('case_600', 'ad_64', 'scope_1446', 80.0, 140.0, 'ad_limit')
+   ('case_604', 'ad_71', 'scope_644', 150.0, 150.0, 'budget')
+   ('case_618', 'ad_41', 'scope_1447', 95.0, 160.0, 'ad_limit')
+   ('case_631', 'ad_97', 'scope_1451', 80.0, 130.0, 'ad_limit')
+   ('case_634', 'ad_37', 'scope_653', 155.0, 155.0, 'budget')
+funded amount / historical spend for NULL-cap allocations: min=0.05 median=0.16 max=2.06
+
+==============================================================================
+P9. Tag inventory in docs/DESIGN.md
+==============================================================================
+tags (type, in_legend): {('verified', True): 1, ('assumption', True): 1, ('open', True): 1, ('verified', False): 82, ('assumption', False): 29, ('open', False): 8}
+substantive: {'verified': 82, 'assumption': 29, 'open': 8}
+[verified] tags citing only a document: 10
+   L13: [verified: dataset/output.csv header, README "Output"]
+   L15: [verified: challenge page "Avoid having just deterministic or regex based code"]
+   L16: [verified: problem_statement "evaluation.md", SUBMISSION.md]
+   L20: [verified: SUBMISSION.md "must not edit it by hand"]
+   L98: [verified: problem_statement "calculated from the rollout allocations alone"]
+   L194: [verified: problem_statement]
+   L200: [verified: output_json.md; samples ab-test_01]
+   L207: [verified: output_json.md]
+   L247: [verified: dataset/output.csv]
+   L248: [verified: README]
+[verified] tags citing a document AND a script section: 3
+   L96: [verified: output_json.md; C2 status 270/270]
+   L97: [verified: SUBMISSION.md; C3 key-sets]
+   L206: [verified: C3 key-sets on 2 sample rows; problem_statement]
+[verified] tags citing neither a section nor a document: 2
+   L148: [verified: invariant 9]
+   L194: [verified: sample case_01 "00:03–00:04", video-segment_02]
+
+==============================================================================
+P12. Other ways a scored request could go wrong
+==============================================================================
+success_event visible only on peer deliveries: 0 | secondary_metric only on peer: 0
+requests with no eligible-scope delivery on/before as_of: 0 []
+deliveries after as_of with visible snapshots (request-scoped units): 0
+deliveries in request scopes with delivery_date > as_of: 0
+limit rows effective<=as_of but reported>as_of (scored, units): 0
+video segment rows reported after as_of (scored units / cases): 0 / 0
+media paths used by >1 campaign_id: []
+media hashes shared across campaign_ids: []
+peer ads: campaign_id values: {'campaign_20': 1, 'campaign_19': 2, 'campaign_03': 1, 'campaign_22': 1, 'campaign_17': 2, 'campaign_25': 2, 'campaign_09': 1, 'campaign_04': 1, 'campaign_23': 2, 'campaign_02': 1}
+pooled (ad,scope) secondary rates mixing different window_days (scored): 0 []
+eligible scored (ad,scope) rows pooling >1 delivery: 10
+pooled rows whose meets_limit flips if rates are averaged unweighted: 0
+
+==============================================================================
+N. remaining_capacity: would capacity x cpo bind below max_spend?
+==============================================================================
+  case_62 ad_135 scope_674 ad-limit_138 max_spend=0.0 units=0 cpo=4.07 units*cpo=None binds=False meets=True
+  case_148 ad_46 scope_721 ad-limit_181 max_spend=0.0 units=0 cpo=5.52 units*cpo=None binds=False meets=True
+  case_191 ad_117 scope_756 ad-limit_201 max_spend=0.0 units=0 cpo=4.2 units*cpo=None binds=False meets=True
+  case_290 ad_127 scope_824 ad-limit_253 max_spend=0.0 units=0 cpo=5.41 units*cpo=None binds=False meets=True
+  case_335 ad_33 scope_852 ad-limit_283 max_spend=0.0 units=0 cpo=4.46 units*cpo=None binds=False meets=True
+  case_367 ad_13 scope_879 ad-limit_301 max_spend=0.0 units=0 cpo=5.59 units*cpo=None binds=False meets=True
+  case_370 ad_41 scope_883 ad-limit_309 max_spend=0.0 units=0 cpo=4.05 units*cpo=None binds=False meets=True
+  case_385 ad_97 scope_890 ad-limit_315 max_spend=0.0 units=0 cpo=5.7 units*cpo=None binds=False meets=True
+  case_423 ad_63 scope_908 ad-limit_335 max_spend=0.0 units=0 cpo=3.86 units*cpo=None binds=False meets=True
+  case_436 ad_67 scope_919 ad-limit_341 max_spend=0.0 units=0 cpo=5.75 units*cpo=None binds=False meets=True
+  case_462 ad_09 scope_938 ad-limit_355 max_spend=0.0 units=0 cpo=5.65 units*cpo=None binds=False meets=True
+  case_473 ad_37 scope_951 ad-limit_371 max_spend=0.0 units=0 cpo=8.06 units*cpo=None binds=False meets=True
+  case_492 ad_123 scope_966 ad-limit_387 max_spend=0.0 units=0 cpo=3.42 units*cpo=None binds=False meets=True
+  case_514 ad_92 scope_982 ad-limit_401 max_spend=0.0 units=0 cpo=4.1 units*cpo=None binds=False meets=True
+  case_557 ad_50 scope_1017 ad-limit_429 max_spend=0.0 units=0 cpo=4.11 units*cpo=None binds=False meets=True
+  case_576 ad_58 scope_1031 ad-limit_453 max_spend=0.0 units=0 cpo=4.9 units*cpo=None binds=False meets=True
+  case_629 ad_75 scope_1077 ad-limit_484 max_spend=0.0 units=0 cpo=3.31 units*cpo=None binds=False meets=True
+  case_01 ad_12 scope_110 ad-limit_01 max_spend=55.0 units=12 cpo=9.0 units*cpo=108.0 binds=False meets=True
+
+==============================================================================
+N. Whole-dollar assumption
+==============================================================================
+non-integer budgets (scored): 0 | non-integer scope caps: 0 | non-integer ad limits: 0 | non-integer v2 allocations (scored): 0
+
+==============================================================================
+N. Pending primary on otherwise fundable rows (scored)
+==============================================================================
+31 [('case_58', 'ad_184', 'scope_241'), ('case_83', 'ad_75', 'scope_356'), ('case_87', 'ad_13', 'scope_360'), ('case_118', 'ad_37', 'scope_376'), ('case_129', 'ad_24', 'scope_383'), ('case_139', 'ad_41', 'scope_386'), ('case_210', 'ad_135', 'scope_427'), ('case_225', 'ad_72', 'scope_431'), ('case_227', 'ad_123', 'scope_435'), ('case_232', 'ad_102', 'scope_440')]
+
+==============================================================================
+N. Sample decision_metrics rows: which (ad,scope) rows are reported (eligible only? all?)
+==============================================================================
+{('reported', 'eligible'): 270, ('omitted', 'ineligible'): 256}
+
+==============================================================================
+N. Business terms hidden in ad_limits.reason
+==============================================================================
+ad_limits rows whose reason matches contribution: 36
+ad_limits rows whose reason matches reservation/price: 70
+ad_limits rows whose reason matches creative condition (only if / requires / visible / legible / label): 160
+ad_limits rows whose reason matches future window: 70
+ad_limits rows whose reason matches provisional/earlier: 104
+  case_59 limit: ad-limit_737 ad_101 135.0 2026-07-23 2026-07-23 | Signed account finance terms for this full $135 booking. Contribution is $9.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.
+  case_59 limit: ad-limit_738 ad_101 135.0 2026-07-25 2026-07-25 | Next-cycle finance revision: contribution $11.45 before incentive. Not approved for the current booking.
+  case_59 limit: ad-limit_739 ad_102 135.0 2026-07-23 2026-07-23 | Signed account finance terms for this full $135 booking. Contribution is $6.30 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.
+requests whose scopes carry contribution terms in ad_limits.reason: 12 ['case_145', 'case_245', 'case_282', 'case_291', 'case_343', 'case_346', 'case_468', 'case_470', 'case_492', 'case_518', 'case_59', 'case_626']
+
+==============================================================================
+N. Creative gates vs tie-dependent allocations
+==============================================================================
+scored questions with creative-gate wording: 20; scored requests with creative-condition limit reasons: 44
+tie-dependent scored allocations (31) covered by gate wording in question or limit reason: 24
+{'scopes_with_two_ads_same_date_and_spend': 437}
+
+==============================================================================
+N. Limit rows chosen by the date rule whose own text says not to use them
+==============================================================================
+  case_93 as_of=2026-11-06 picks ad-limit_904 eff=2026-11-05 rep=2026-11-05 $155.0: Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silv
+  case_93 as_of=2026-11-06 picks ad-limit_903 eff=2026-11-05 rep=2026-11-05 $155.0: Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silv
+  case_627 as_of=2026-11-13 picks ad-limit_838 eff=2026-11-12 rep=2026-11-12 $130.0: Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights se
+  case_627 as_of=2026-11-13 picks ad-limit_837 eff=2026-11-12 rep=2026-11-12 $130.0: Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights se
+date-rule picks: 424; picks whose reason text is negating/provisional: 4 in 2 requests (scored 2)
+case_59 as_of: 2026-07-24
+
+==============================================================================
+P5a-b. Reproducing VERIFICATION's '31 if NULL read as $0'
+==============================================================================
+  variant=v1b  null_cap=inf                -> requests with no allocation: 17
+  variant=v1b  null_cap=zero               -> requests with no allocation: 68
+  variant=v1b  null_cap=zero_unless_adcap  -> requests with no allocation: 31
+  variant=v2   null_cap=inf                -> requests with no allocation: 17
+  variant=v2   null_cap=zero               -> requests with no allocation: 68
+  variant=v2   null_cap=zero_unless_adcap  -> requests with no allocation: 36
+
+Done.

@@ -1,0 +1,39 @@
+case_01   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_02   PASS  evidence, eligibility and numbers check out
+case_03   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_04   PASS  evidence, eligibility and numbers check out
+case_05   PASS  evidence, eligibility and numbers check out
+case_06   PASS  evidence, eligibility and numbers check out
+case_07   PASS  evidence, eligibility and numbers check out
+case_08   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_09   PASS  evidence, eligibility and numbers check out
+case_10   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_11   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_12   PASS  evidence, eligibility and numbers check out
+case_13   WARN  no allocation
+case_14   PASS  evidence, eligibility and numbers check out
+case_15   PASS  evidence, eligibility and numbers check out
+case_16   PASS  evidence, eligibility and numbers check out
+case_17   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_18   PASS  evidence, eligibility and numbers check out
+case_19   PASS  evidence, eligibility and numbers check out
+case_20   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_21   PASS  evidence, eligibility and numbers check out
+case_22   PASS  evidence, eligibility and numbers check out
+case_23   PASS  evidence, eligibility and numbers check out
+case_24   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_25   PASS  evidence, eligibility and numbers check out
+case_26   PASS  evidence, eligibility and numbers check out
+case_27   PASS  evidence, eligibility and numbers check out
+case_28   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_29   PASS  evidence, eligibility and numbers check out
+case_30   PASS  evidence, eligibility and numbers check out
+case_31   PASS  evidence, eligibility and numbers check out
+case_32   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_33   WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_34   WARN  no allocation; question asks for a test or creative change; text stages (S5) not built yet
+case_35   PASS  evidence, eligibility and numbers check out
+case_636  WARN  question asks for a test or creative change; text stages (S5) not built yet
+case_637  WARN  question asks for a test or creative change; text stages (S5) not built yet
+TOTAL cases 37: PASS 22, WARN 15, FAIL 0; requests with no row: 0
+written: docs\checks\evaluator_samples_20261212T200902Z.md

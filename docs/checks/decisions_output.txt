@@ -1,0 +1,347 @@
+
+==============================================================================
+Request typing (scored)
+==============================================================================
+{'text_values': 6, 'standard': 484, 'alternatives': 10}
+alternatives: ['case_59', 'case_145', 'case_245', 'case_282', 'case_291', 'case_343', 'case_346', 'case_470', 'case_518', 'case_626']
+text_values: ['case_36', 'case_44', 'case_158', 'case_296', 'case_532', 'case_569']
+sample requests typed non-standard: []
+
+==============================================================================
+D1. NULL scope cap: chosen = no stated cap (unbounded), alternative = $0
+==============================================================================
+plans changed (MILP pipeline): 67; examples: ['case_38', 'case_63', 'case_70', 'case_74', 'case_109']
+plans changed (greedy cross-check): 67
+NULL-cap allocations: greedy trace 75 in 67 requests; MILP plans 75
+NULL-cap allocations taking >=50% of the REMAINING budget at their turn: 53 in 51 requests
+   case_ids: ['case_38', 'case_63', 'case_70', 'case_74', 'case_115', 'case_116', 'case_119', 'case_179', 'case_191', 'case_197', 'case_205', 'case_231', 'case_235', 'case_254', 'case_298', 'case_312', 'case_319', 'case_328', 'case_333', 'case_348', 'case_360', 'case_370', 'case_386', 'case_398', 'case_400', 'case_408', 'case_416', 'case_417', 'case_422', 'case_440', 'case_453', 'case_461', 'case_465', 'case_466', 'case_477', 'case_481', 'case_487', 'case_497', 'case_515', 'case_520', 'case_542', 'case_544', 'case_548', 'case_554', 'case_567', 'case_586', 'case_600', 'case_604', 'case_618', 'case_631', 'case_634']
+NULL-cap allocations taking >=50% of the TOTAL budget: 49 in 49 requests
+
+==============================================================================
+D2. Full-budget alternatives: chosen = literal per-order incentive; alternative = incentive once per plan
+==============================================================================
+case_59 campaign_22 budget=135 incentive=0.55 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_145 campaign_20 budget=125 incentive=2.00 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_245 campaign_07 budget=150 incentive=0.75 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_282 campaign_07 budget=150 incentive=0.65 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_291 campaign_27 budget=160 incentive=0.65 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_343 campaign_18 budget=160 incentive=0.80 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_346 campaign_20 budget=125 incentive=3.00 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_470 campaign_22 budget=135 incentive=0.60 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_518 campaign_27 budget=160 incentive=0.70 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+case_626 campaign_18 budget=160 incentive=1.25 flags={'per_order_incentive': True, 'round_down': True, 'at_most_one': True, 'subtract_price': True}
+ambiguous requests (missing any of the four literal instructions): 0 []
+samples with incentive_cost_usd or 'full-budget alternatives': []
+   case_59 ad_102 scope_340 ad-limit_739 price=135.0 contrib=6.3 outs=220 spend=1024.2 proj=floor(135.0*220/1024.2)=28 sec=5.88 confirmed meets=True net_per_order=26.0 net_once=40.85
+   case_59 ad_101 scope_340 ad-limit_737 price=135.0 contrib=9.2 outs=160 spend=1024.2 proj=floor(135.0*160/1024.2)=21 sec=6.19 confirmed meets=True net_per_order=46.65 net_once=57.65
+   -> chosen plan ([('ad_101', 'scope_340', 135.0)], 0.0) | alternative plan ([('ad_101', 'scope_340', 135.0)], 0.0)
+   case_145 ad_92 scope_389 ad-limit_749 price=125.0 contrib=28.0 outs=221 spend=1480.87 proj=floor(125.0*221/1480.87)=18 sec=7.14 confirmed meets=True net_per_order=343.0 net_once=377.0
+   case_145 ad_93 scope_389 ad-limit_751 price=125.0 contrib=18.0 outs=289 spend=1480.87 proj=floor(125.0*289/1480.87)=24 sec=7.0 confirmed meets=True net_per_order=259.0 net_once=305.0
+   -> chosen plan ([('ad_92', 'scope_389', 125.0)], 0.0) | alternative plan ([('ad_92', 'scope_389', 125.0)], 0.0)
+   case_245 ad_33 scope_449 ad-limit_743 price=150.0 contrib=10.5 outs=90 spend=661.25 proj=floor(150.0*90/661.25)=20 sec=7.63 confirmed meets=True net_per_order=45.0 net_once=59.25
+   case_245 ad_34 scope_449 ad-limit_745 price=150.0 contrib=7.4 outs=110 spend=661.25 proj=floor(150.0*110/661.25)=24 sec=7.25 confirmed meets=True net_per_order=9.6 net_once=26.85
+   -> chosen plan ([('ad_33', 'scope_449', 150.0)], 0.0) | alternative plan ([('ad_33', 'scope_449', 150.0)], 0.0)
+   case_282 ad_33 scope_471 ad-limit_746 price=150.0 contrib=6.0 outs=196 spend=904.12 proj=floor(150.0*196/904.12)=32 sec=7.63 confirmed meets=True net_per_order=21.2 net_once=41.35
+   case_282 ad_34 scope_471 ad-limit_748 price=150.0 contrib=9.4 outs=154 spend=904.12 proj=floor(150.0*154/904.12)=25 sec=7.25 confirmed meets=True net_per_order=68.75 net_once=84.35
+   -> chosen plan ([('ad_34', 'scope_471', 150.0)], 0.0) | alternative plan ([('ad_34', 'scope_471', 150.0)], 0.0)
+   case_291 ad_127 scope_475 ad-limit_761 price=160.0 contrib=5.2 outs=308 spend=1059.52 proj=floor(160.0*308/1059.52)=46 sec=7.69 confirmed meets=True net_per_order=49.3 net_once=78.55
+   case_291 ad_128 scope_475 ad-limit_763 price=160.0 contrib=7.55 outs=242 spend=1059.52 proj=floor(160.0*242/1059.52)=36 sec=7.46 confirmed meets=True net_per_order=88.4 net_once=111.15
+   -> chosen plan ([('ad_128', 'scope_475', 160.0)], 0.0) | alternative plan ([('ad_128', 'scope_475', 160.0)], 0.0)
+   case_343 ad_81 scope_500 ad-limit_755 price=160.0 contrib=6.1 outs=176 spend=683.04 proj=floor(160.0*176/683.04)=41 sec=8.0 confirmed meets=True net_per_order=57.3 net_once=89.3
+   case_343 ad_82 scope_500 ad-limit_757 price=160.0 contrib=9.4 outs=128 spend=683.04 proj=floor(160.0*128/683.04)=29 sec=7.23 confirmed meets=True net_per_order=89.4 net_once=111.8
+   -> chosen plan ([('ad_82', 'scope_500', 160.0)], 0.0) | alternative plan ([('ad_82', 'scope_500', 160.0)], 0.0)
+   case_346 ad_92 scope_504 ad-limit_752 price=125.0 contrib=17.8 outs=207 spend=899.19 proj=floor(125.0*207/899.19)=28 sec=7.14 confirmed meets=True net_per_order=289.4 net_once=370.4
+   case_346 ad_93 scope_504 ad-limit_754 price=125.0 contrib=27.85 outs=153 spend=899.19 proj=floor(125.0*153/899.19)=21 sec=7.0 confirmed meets=True net_per_order=396.85 net_once=456.85
+   -> chosen plan ([('ad_93', 'scope_504', 125.0)], 0.0) | alternative plan ([('ad_93', 'scope_504', 125.0)], 0.0)
+   case_470 ad_102 scope_564 ad-limit_742 price=135.0 contrib=7.1 outs=108 spend=988.47 proj=floor(135.0*108/988.47)=14 sec=5.88 confirmed meets=True net_per_order=-44.0 net_once=-36.2
+   case_470 ad_101 scope_564 ad-limit_740 price=135.0 contrib=5.85 outs=144 spend=988.47 proj=floor(135.0*144/988.47)=19 sec=6.19 confirmed meets=True net_per_order=-35.25 net_once=-24.45
+   -> chosen plan ([], 135.0) | alternative plan ([], 135.0)
+   case_518 ad_127 scope_594 ad-limit_764 price=160.0 contrib=8.15 outs=126 spend=630.14 proj=floor(160.0*126/630.14)=31 sec=7.69 confirmed meets=True net_per_order=70.95 net_once=91.95
+   case_518 ad_128 scope_594 ad-limit_766 price=160.0 contrib=6.1 outs=154 spend=630.14 proj=floor(160.0*154/630.14)=39 sec=7.46 confirmed meets=True net_per_order=50.6 net_once=77.2
+   -> chosen plan ([('ad_127', 'scope_594', 160.0)], 0.0) | alternative plan ([('ad_127', 'scope_594', 160.0)], 0.0)
+   case_626 ad_81 scope_649 ad-limit_758 price=160.0 contrib=11.6 outs=96 spend=589.6 proj=floor(160.0*96/589.6)=26 sec=8.0 confirmed meets=True net_per_order=109.1 net_once=140.35
+   case_626 ad_82 scope_649 ad-limit_760 price=160.0 contrib=6.75 outs=128 spend=589.6 proj=floor(160.0*128/589.6)=34 sec=7.23 confirmed meets=True net_per_order=27.0 net_once=68.25
+   -> chosen plan ([('ad_81', 'scope_649', 160.0)], 0.0) | alternative plan ([('ad_81', 'scope_649', 160.0)], 0.0)
+plans changed under the alternative: 0 []
+alternative-requests funded under chosen rule: 9 of 10
+
+==============================================================================
+D2b. Other requests whose limit reasons carry contribution terms (not alternatives)
+==============================================================================
+  case_468 outcome_value_usd=42.0 ad-limit_364 eff=2026-06-12 as_of=2026-06-18: Provisional allocation before review of stock and contribution by Coastal Collection SKU.
+  case_468 outcome_value_usd=42.0 ad-limit_365 eff=2026-06-17 as_of=2026-06-18: Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be transferred.
+  case_468 outcome_value_usd=42.0 ad-limit_366 eff=2026-06-22 as_of=2026-06-18: Next release for stock and contribution by Coastal Collection SKU.
+  case_492 outcome_value_usd=42.0 ad-limit_386 eff=2026-06-12 as_of=2026-06-18: Provisional allocation before review of stock and contribution by Coastal Collection SKU.
+  case_492 outcome_value_usd=42.0 ad-limit_387 eff=2026-06-17 as_of=2026-06-18: Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be transferred.
+  case_492 outcome_value_usd=42.0 ad-limit_388 eff=2026-06-22 as_of=2026-06-18: Next release for stock and contribution by Coastal Collection SKU.
+
+==============================================================================
+D3. Ties: chosen = efficiency desc, ad_id asc, scope_id asc (numeric suffix); alternative = creative model picks
+==============================================================================
+scored requests with >=1 exact tie among fundable candidates: 31; examples ['case_61', 'case_64', 'case_75', 'case_101', 'case_103']
+   ... where a tied candidate is funded: 31
+   ... whose tie involves a creative requirement (question gate or limit-reason condition): 24
+plans that change if the tie is resolved the other way (upper bound for 'creative model picks'): 31; examples ['case_61', 'case_64', 'case_75', 'case_101', 'case_103']
+   ... of which involve a creative requirement: 24
+(info) plans that differ between D3 tie order and challenge.py's rowid order: 9 ['case_36', 'case_44', 'case_101', 'case_158', 'case_236']
+  tied case_61 ad_63 scope_1087 copy: Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format. | media: media/draftkings/battle-royale-app-1697032385453118.jpg
+  tied case_61 ad_64 scope_1087 copy: New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like. | media: media/draftkings/football-season-app-1321092556798997.jpg
+  D3 pick case_61: [('ad_63', 'scope_1087', 140.0)]
+  tied case_64 ad_131 scope_1089 copy: New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published. | media: media/linkedin/designed-to-work-1117316390974202.jpg
+  tied case_64 ad_132 scope_1089 copy: 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads | media: media/linkedin/views-without-conversions-1132163459198338.jpg
+  D3 pick case_64: [('ad_131', 'scope_1089', 120.0)]
+  tied case_101 ad_102 scope_1113 copy: Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop. | media: media/chagee/tiramisu-teas-1-1714832280077078-01.jpg
+  tied case_101 ad_101 scope_1113 copy: Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop. | media: media/chagee/tiramisu-teas-1-1714832280077078-02.jpg
+  D3 pick case_101: [('ad_101', 'scope_1113', 135.0)]
+  example case_61: Q: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use football-season first-app-session
+  example case_64: Q: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative
+
+==============================================================================
+D4. A/B assignment_method: distinct values (full text) with counts
+==============================================================================
+    6 | First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.
+    6 | Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.
+    6 | Second treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1531 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1690 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1978 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1993 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1996 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1998 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2016 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2018 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2073 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2084 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2091 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2107 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2114 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2123 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2166 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2213 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2219 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2227 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2229 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2232 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2238 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2249 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2263 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2265 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2269 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2310 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2322 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2337 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2361 and its ad ID.
+    1 | Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2369 and its ad ID.
+    1 | Amazon ran this ad in Atlanta on 2026-06-19. Arm A drew its control group at random from “New Amazon Grocery customers checking ZIP-code delivery”.
+    1 | Amazon ran this ad in Atlanta on 2026-06-19. Arm B received a randomized share of “New Amazon Grocery customers checking ZIP-code delivery”.
+    1 | Amul ran this ad in Nashik on 2026-05-11. Arm A drew its control group at random from “shoppers near participating parlours. Preferred language: Marathi”.
+    1 | Amul ran this ad in Nashik on 2026-05-11. Arm B received a randomized share of “shoppers near participating parlours. Preferred language: Marathi”. The assigned treatment has multiple deliveries.
+    1 | Amul ran this ad in Nashik on 2026-05-11. The placement was Facebook feed. Arm B received a randomized share of “shoppers near participating parlours. Preferred language: Marathi”. The assigned treatment has multiple deliveries.
+    1 | Arm A drew its control group at random from “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater London on 2026-11-23.
+    1 | Arm A drew its control group at random from “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater London on 2026-11-25.
+    1 | Arm A drew its control group at random from “Customers near participating shops browsing tiramisu tea”. CHAGEE ran this ad in Los Angeles on 2026-07-12.
+    1 | Arm A drew its control group at random from “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-07-30.
+    1 | Arm A drew its control group at random from “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-08-03.
+    1 | Arm A drew its control group at random from “Dresser owners looking up anchoring instructions”. IKEA ran this ad in New York City on 2025-12-06.
+    1 | Arm A drew its control group at random from “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-08-30.
+    1 | Arm A drew its control group at random from “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-09-04.
+    1 | Arm A drew its control group at random from “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-03.
+    1 | Arm A drew its control group at random from “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-13.
+    1 | Arm A drew its control group at random from “Gift shoppers browsing the Calico Critters playsets”. Barnes & Noble ran this ad in Northeast on 2026-12-02.
+    1 | Arm A drew its control group at random from “Gift shoppers browsing the Calico Critters playsets”. Barnes & Noble ran this ad in Northeast on 2026-12-05.
+    1 | Arm A drew its control group at random from “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Cities on 2026-12-05.
+    1 | Arm A drew its control group at random from “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Cities on 2026-12-07.
+    1 | Arm A drew its control group at random from “Households checking whether four unlocked phones can switch”. AT&T ran this ad in Dallas–Fort Worth on 2026-02-27.
+    1 | Arm A drew its control group at random from “Households checking whether four unlocked phones can switch”. AT&T ran this ad in Dallas–Fort Worth on 2026-03-01.
+    1 | Arm A drew its control group at random from “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-28.
+    1 | Arm A drew its control group at random from “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-30.
+    1 | Arm A drew its control group at random from “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-09-04.
+    1 | Arm A drew its control group at random from “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-10-02.
+    1 | Arm A drew its control group at random from “New Amazon Grocery customers checking ZIP-code delivery”. Amazon ran this ad in Atlanta on 2026-06-19.
+    1 | Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-11.
+    1 | Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-26.
+    1 | Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-17.
+    1 | Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-25.
+    1 | Arm A drew its control group at random from “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-03.
+    1 | Arm A drew its control group at random from “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-11.
+    1 | Arm A drew its control group at random from “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-20.
+    1 | Arm A drew its control group at random from “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-23.
+    1 | Arm A drew its control group at random from “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-12.
+    1 | Arm A drew its control group at random from “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-16.
+    1 | Arm A drew its control group at random from “Shoppers adding drinks to a festive grocery order”. Red Bull ran this ad in Greater London on 2026-11-29.
+    1 | Arm A drew its control group at random from “Shoppers adding drinks to a festive grocery order”. Red Bull ran this ad in Greater London on 2026-12-05.
+    1 | Arm A drew its control group at random from “Shoppers comparing open-ear clips for daily use”. JBL ran this ad in California on 2026-05-10.
+    1 | Arm A drew its control group at random from “Shoppers comparing open-ear clips for daily use”. JBL ran this ad in California on 2026-07-03.
+    1 | Arm A drew its control group at random from “Shoppers looking for Bose Coastal Collection stock”. Bose ran this ad in New York on 2026-06-03.
+    1 | Arm A drew its control group at random from “Shoppers looking for Bose Coastal Collection stock”. Bose ran this ad in New York on 2026-06-05.
+    1 | Arm A drew its control group at random from “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-22.
+    1 | Arm A drew its control group at random from “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-25.
+    1 | Arm A drew its control group at random from “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-07-19.
+    1 | Arm A drew its control group at random from “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-08-01.
+    1 | Arm A drew its control group at random from “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-09-29.
+    1 | Arm A drew its control group at random from “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.
+    1 | Arm A drew its control group at random from “Small merchants working through their assigned Payment Link exercise”. Stripe ran this ad in US Eastern on 2025-12-25.
+    1 | Arm A drew its control group at random from “Small merchants working through their assigned Payment Link exercise”. Stripe ran this ad in US Eastern on 2026-01-02.
+    1 | Arm A drew its control group at random from “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.
+    1 | Arm A drew its control group at random from “eligible small merchants in the test exercise. Preferred language: Spanish”. Stripe ran this ad in US Eastern on 2026-10-13.
+    1 | Arm A drew its control group at random from “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2025-12-14.
+    1 | Arm A drew its control group at random from “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2026-05-04.
+    1 | Arm A drew its control group at random from “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.
+    1 | Arm A drew its control group at random from “shoppers near participating parlours. Preferred language: Marathi”. Amul ran this ad in Nashik on 2026-05-11.
+    1 | Arm B received a randomized share of “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater London on 2026-11-23.
+    1 | Arm B received a randomized share of “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater London on 2026-11-25.
+    1 | Arm B received a randomized share of “Customers near participating shops browsing tiramisu tea”. CHAGEE ran this ad in Los Angeles on 2026-07-12.
+    1 | Arm B received a randomized share of “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-07-30.
+    1 | Arm B received a randomized share of “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-08-03.
+    1 | Arm B received a randomized share of “Dresser owners looking up anchoring instructions”. IKEA ran this ad in New York City on 2025-12-06.
+    1 | Arm B received a randomized share of “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-08-30.
+    1 | Arm B received a randomized share of “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-09-04.
+    1 | Arm B received a randomized share of “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-03.
+    1 | Arm B received a randomized share of “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-13.
+    1 | Arm B received a randomized share of “Gift shoppers browsing the Calico Critters playsets”. Barnes & Noble ran this ad in Northeast on 2026-12-02.
+    1 | Arm B received a randomized share of “Gift shoppers browsing the Calico Critters playsets”. Barnes & Noble ran this ad in Northeast on 2026-12-05.
+    1 | Arm B received a randomized share of “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Cities on 2026-12-05.
+    1 | Arm B received a randomized share of “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Cities on 2026-12-07.
+    1 | Arm B received a randomized share of “Households checking whether four unlocked phones can switch”. AT&T ran this ad in Dallas–Fort Worth on 2026-02-27.
+    1 | Arm B received a randomized share of “Households checking whether four unlocked phones can switch”. AT&T ran this ad in Dallas–Fort Worth on 2026-03-01.
+    1 | Arm B received a randomized share of “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-28.
+    1 | Arm B received a randomized share of “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-30.
+    1 | Arm B received a randomized share of “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-09-04.
+    1 | Arm B received a randomized share of “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-10-02.
+    1 | Arm B received a randomized share of “New Amazon Grocery customers checking ZIP-code delivery”. Amazon ran this ad in Atlanta on 2026-06-19.
+    1 | Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-11.
+    1 | Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-26.
+    1 | Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-17.
+    1 | Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-25.
+    1 | Arm B received a randomized share of “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-03.
+    1 | Arm B received a randomized share of “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-11.
+    1 | Arm B received a randomized share of “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-20.
+    1 | Arm B received a randomized share of “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-23.
+    1 | Arm B received a randomized share of “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-12.
+    1 | Arm B received a randomized share of “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-16.
+    1 | Arm B received a randomized share of “Shoppers adding drinks to a festive grocery order”. Red Bull ran this ad in Greater London on 2026-11-29.
+    1 | Arm B received a randomized share of “Shoppers adding drinks to a festive grocery order”. Red Bull ran this ad in Greater London on 2026-12-05.
+    1 | Arm B received a randomized share of “Shoppers comparing open-ear clips for daily use”. JBL ran this ad in California on 2026-05-10.
+    1 | Arm B received a randomized share of “Shoppers comparing open-ear clips for daily use”. JBL ran this ad in California on 2026-07-03.
+    1 | Arm B received a randomized share of “Shoppers looking for Bose Coastal Collection stock”. Bose ran this ad in New York on 2026-06-03.
+    1 | Arm B received a randomized share of “Shoppers looking for Bose Coastal Collection stock”. Bose ran this ad in New York on 2026-06-05.
+    1 | Arm B received a randomized share of “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-22.
+    1 | Arm B received a randomized share of “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-25.
+    1 | Arm B received a randomized share of “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-07-19.
+    1 | Arm B received a randomized share of “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-08-01.
+    1 | Arm B received a randomized share of “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-09-29.
+    1 | Arm B received a randomized share of “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.
+    1 | Arm B received a randomized share of “Small merchants working through their assigned Payment Link exercise”. Stripe ran this ad in US Eastern on 2025-12-25.
+    1 | Arm B received a randomized share of “Small merchants working through their assigned Payment Link exercise”. Stripe ran this ad in US Eastern on 2026-01-02.
+    1 | Arm B received a randomized share of “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.
+    1 | Arm B received a randomized share of “eligible small merchants in the test exercise. Preferred language: Spanish”. Stripe ran this ad in US Eastern on 2026-10-13.
+    1 | Arm B received a randomized share of “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2025-12-14.
+    1 | Arm B received a randomized share of “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2026-05-04.
+    1 | Arm B received a randomized share of “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.
+    1 | Arm B received a randomized share of “shoppers near participating parlours. Preferred language: Marathi”. The assigned treatment has multiple deliveries. Amul ran this ad in Nashik on 2026-05-11.
+    1 | Arm B received a randomized share of “shoppers near participating parlours. Preferred language: Marathi”. The assigned treatment has multiple deliveries. Amul ran this ad in Nashik on 2026-05-11. The placement was Facebook feed.
+    1 | CHAGEE ran this ad in Los Angeles on 2026-07-12. Arm A drew its control group at random from “Customers near participating shops browsing tiramisu tea”.
+    1 | CHAGEE ran this ad in Los Angeles on 2026-07-12. Arm B received a randomized share of “Customers near participating shops browsing tiramisu tea”.
+    1 | First treatment delivery. A retry invitation used an unlinked roster of returning practice workspaces. The replay accounts do not share the first-install eligibility check, and workflow completion IDs cannot be joined back to the original subject keys. The regular treatment block was recorded separately.
+    1 | First treatment delivery. After the first treatment block, automatic audience expansion replenished the edit from the general Seattle install pool. The late delivery never used the first-install assignment roster. The retained part of the treatment was also paced to the high-intent pickup audience after assignment.
+    1 | First treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.
+    1 | First treatment delivery. The refill block used the legacy CRM household mapping. Some already exposed households received an additional device assignment, and the reconciliation cannot clear household overlap. The earlier treatment delivery contains only households that responded to the opt-in reminder.
+    1 | First treatment delivery. The returns team added seven returns for the second treatment block. Those orders were removed from the retained-order count. The assignment roster passed deduplication and no replacements joined it.
+    1 | First treatment delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.
+    1 | IKEA ran this ad in New York City on 2025-12-06. Arm A drew its control group at random from “Dresser owners looking up anchoring instructions”.
+    1 | IKEA ran this ad in New York City on 2025-12-06. Arm B received a randomized share of “Dresser owners looking up anchoring instructions”.
+    1 | Main control delivery. A retry invitation used an unlinked roster of returning practice workspaces. The replay accounts do not share the first-install eligibility check, and workflow completion IDs cannot be joined back to the original subject keys. The regular treatment block was recorded separately.
+    1 | Main control delivery. After the first treatment block, automatic audience expansion replenished the edit from the general Seattle install pool. The late delivery never used the first-install assignment roster. The retained part of the treatment was also paced to the high-intent pickup audience after assignment.
+    1 | Main control delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.
+    1 | Main control delivery. The refill block used the legacy CRM household mapping. Some already exposed households received an additional device assignment, and the reconciliation cannot clear household overlap. The earlier treatment delivery contains only households that responded to the opt-in reminder.
+    1 | Main control delivery. The returns team added seven returns for the second treatment block. Those orders were removed from the retained-order count. The assignment roster passed deduplication and no replacements joined it.
+    1 | Main control delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1532 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1689 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1979 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1992 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1995 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1999 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2015 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2019 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2072 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2083 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2090 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2108 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2113 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2122 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2167 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2212 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2220 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2226 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2230 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2233 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2239 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2250 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2262 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2266 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2268 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2309 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2323 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2336 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2360 and its ad ID.
+    1 | Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2370 and its ad ID.
+    1 | Refill delivery under the treatment label. Scope recorded separately from the main panel. A retry invitation used an unlinked roster of returning practice workspaces. The replay accounts do not share the first-install eligibility check, and workflow completion IDs cannot be joined back to the original subject keys. The regular treatment block was recorded separately.
+    1 | Refill delivery under the treatment label. Scope recorded separately from the main panel. After the first treatment block, automatic audience expansion replenished the edit from the general Seattle install pool. The late delivery never used the first-install assignment roster. The retained part of the treatment was also paced to the high-intent pickup audience after assignment.
+    1 | Refill delivery under the treatment label. Scope recorded separately from the main panel. The refill block used the legacy CRM household mapping. Some already exposed households received an additional device assignment, and the reconciliation cannot clear household overlap. The earlier treatment delivery contains only households that responded to the opt-in reminder.
+    1 | Refill delivery under the treatment label. Scope recorded separately from the main panel. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.
+    1 | Second treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.
+    1 | Second treatment delivery. The returns team added seven returns for the second treatment block. Those orders were removed from the retained-order count. The assignment roster passed deduplication and no replacements joined it.
+    1 | Stripe ran this ad in US Eastern on 2026-10-13. Arm A drew its control group at random from “eligible small merchants in the test exercise. Preferred language: Spanish”.
+    1 | Stripe ran this ad in US Eastern on 2026-10-13. Arm B received a randomized share of “eligible small merchants in the test exercise. Preferred language: Spanish”.
+random-like tokens present: {'random': 56, 'randomized': 58, 'randomization': 60}
+rows with a token in {random, randomized, randomised, randomly} only: 114
+rows by exact-token class (token set includes randomization): {'random-token': 174, 'no-random-token': 36}
+   no-random-token rows mentioning roster preassignment / reconciliation: 27
+   no-random-token rows mentioning audience expansion / pool contamination: 3
+   no-random-token rows mentioning late returns adjustment: 3
+   no-random-token rows mentioning session/browser keying: 3
+comparisons with any no-random-token row: 12 ['ab-test_52', 'ab-test_58', 'ab-test_107', 'ab-test_161', 'ab-test_219', 'ab-test_355', 'ab-test_412', 'ab-test_449', 'ab-test_457', 'ab-test_541', 'ab-test_565', 'ab-test_596']; mixed-class comparisons: 0
+rows in affected comparisons: 36
+distinct held_fixed texts in affected comparisons (first 3):
+    Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.
+    Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.
+distinct changed_element texts in affected comparisons (first 3):
+    The incumbent retains the original first sentence.
+    The caption adds “Choose a pickup time in the Starbucks app before you leave.” before the original first sentence.
+    The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.
+scored requests whose scopes contain an affected comparison (comparisons_json differs): 12 ['case_52', 'case_58', 'case_107', 'case_161', 'case_219']
+allocation plans changed by D4 alternative: 0 (the solver does not read A/B results; only comparisons_json and creative_recommendations_json are affected)
+
+==============================================================================
+D5. Exact MILP vs greedy (same gates, same D3 tie order)
+==============================================================================
+disagreements: 9; by reason: {'alternatives: greedy has no 0/1 mode': 9}
+   alternatives: greedy has no 0/1 mode: ['case_59', 'case_145', 'case_245', 'case_282', 'case_291', 'case_343', 'case_346', 'case_518', 'case_626']
+
+==============================================================================
+D5b. Sample match (37) for the exact pipeline
+==============================================================================
+MILP pipeline exact allocation+unallocated match: 37/37; misses: []
+greedy (D3 tie order) exact match: 37/37
+
+==============================================================================
+Invariant check on the 500 MILP plans
+==============================================================================
+violations: 0 | plans with >=1 allocation: 498 of 500
+
+==============================================================================
+D3b. Does ad_id-ascending pick the creative the gate names? (gate phrase vs ad copy + media filename)
+==============================================================================
+  case_61: gate 'football-season first-app-session explainer' -> ad_64 (scores {'ad_63': 1, 'ad_64': 5}); D3 funded ['ad_63']
+  case_64: gate 'views-without-conversions creative and copy' -> ad_132 (scores {'ad_131': 0, 'ad_132': 3}); D3 funded ['ad_131']
+  case_171: gate 'weekend retailer availability multipack video' -> ad_68 (scores {'ad_67': 2, 'ad_68': 3}); D3 funded ['ad_67']
+  case_267: gate 'cost and capacity sizing guide message' -> ad_47 (scores {'ad_46': 1, 'ad_47': 4}); D3 funded ['ad_46']
+  case_304: gate 'QuietComfort Coastal Collection headphones creative' -> ad_124 (scores {'ad_123': 2, 'ad_124': 4}); D3 funded ['ad_123']
+  case_326: gate 'scheduled-post preview wording with checklist' -> ad_61 (scores {'ad_58': 1, 'ad_61': 4}); D3 funded ['ad_58']
+  case_407: gate 'Country Home play-focused creative' -> ad_51 (scores {'ad_50': 0, 'ad_51': 2}); D3 funded ['ad_50']
+  case_452: gate 'Parbhani participating parlour wording and storefront creative' -> ad_72 (scores {'ad_71': 1, 'ad_72': 3}); D3 funded ['ad_71']
+  case_516: gate 'AirPods Max 2 creative' -> ad_11 (scores {'ad_09': 0, 'ad_11': 2}); D3 funded ['ad_09']
+{'tie-dependent, no gate phrase in question': 0, 'D3 pick CONTRADICTS gate': 9, "tie-dependent, no 'requires the shipped creative' phrase": 11, 'D3 pick matches gate': 8, 'gate phrase does not single out one tied ad': 3}
+
+Done.

@@ -1,0 +1,21 @@
+## [STAMP] Kiro block 5b: E61 and E63 closed, S4 passes D10
+
+User Prompt:
+Block 5b (E61, E63): the code finds the sentence holding each value; a value is accepted if it appears in the question text; the model's quote is evidence, not a gate. Add a case_28 "only if" regression test. Re-run the 6 self-check plus 2 sample requests (at most 8 calls); expect 6 of 6 and both samples matching; if it fails, stop and do not loosen the check. (summary; no secrets)
+
+Agent Response Summary:
+code/extract/extractor.py now locates, in code, the sentence of the question that holds all of an item's values (each value must appear as a whole token, so 25 does not match 250 or 1.25) and stores it as the item's quote; the model's quote is kept as model_quote with a verbatim flag. Items with no value (ordering, plain condition gates) keep the verbatim-quote rule, because their quote is their only content. One stricter part was added on purpose: all of an item's values must sit in one sentence, so a cap amount from one sentence cannot be paired with a date from another. Regression test for case_28: the "only if" condition sentence is kept and the v1 truncated quote is rejected. The prompt is unchanged, so the re-run used the cached v3 replies: 0 live calls, 8 cache hits. Self-check 6 of 6 (was 4 of 6), samples 5 of 5 checkable fields, 0 rejected values, 0 failed cases: S4 passes D10. case_28 still returns no gate in the cached reply; the worked answer cannot confirm that field, so it is not scored.
+
+Actions:
+- Live calls this block: 0 (usage.jsonl 22 -> 30 lines; the 8 new lines are status cache_hit)
+- Edited code/extract/extractor.py (sentences, _value_rx, locate, check_item, docstring), code/extract/test_extract.py (LocatedSentence 4 tests, Case28OnlyIf 1 test). Pre-edit copies docs/checks/extractor_pre_5b_20261213T064401Z.py.txt, test_extract_pre_5b_20261213T064401Z.py.txt
+- New outputs (docs/checks): extract_tests_output_20261213T064527Z.txt (20 of 20 OK), extract_5b_20261213T064543Z.json and .txt, extract_compare_20261213T064552Z.txt, api_usage_output_20261213T064634Z.txt (key-pattern matches 0), test_inventory_20261213T064636Z.txt (125 of 125)
+- Edited docs/system.md (E61, E63 closed), docs/roadmap.md (current step 5c, P1.5 note, K4g done)
+- Protected hashes 147 of 147 match; .env never opened; no output.csv; no commits
+
+Context:
+tool=Kiro CLI
+model=Auto
+Branch: main
+Open: E50, E34, E54, E56, E65, E21, E25.
+Next: Block 5c step 1

@@ -1,0 +1,20 @@
+clock (UTC): 2026-12-13T05:44:59Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+latest live list groq_models_20261213T053027Z.txt: GROQ_TEXT_MODEL in it: True
+latest live check groq_live_check_20261213T053027Z.txt: text model matched and replied: True
+live-call cap for this run: 8
+   case_36   signals=['per_ad_value', 'other_price'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_44   signals=['per_ad_value', 'other_price'] status=ok attempts=1 live=1 cache_hit=False rejected=2 
+      rejected per_ad_values: quote is not verbatim in the question
+      rejected per_ad_values: quote is not verbatim in the question
+   case_158  signals=['per_ad_value', 'other_price'] status=ok attempts=1 live=1 cache_hit=False rejected=1 
+      rejected per_ad_values: quote is not verbatim in the question
+   case_296  signals=['per_ad_value', 'other_price'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_532  signals=['per_ad_value', 'other_price'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_569  signals=['per_ad_value', 'other_price'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_28   signals=['extra_gate', 'test_design'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_636  signals=['test_price', 'test_design', 'other_price'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+requests 8; with a signal 8; ok 8; failed cases []
+calls made: 8 (cap 8); cache hits: 0; values rejected for not being verbatim: 3
+saved: docs/checks/extract_rerun_20261213T054459Z.json

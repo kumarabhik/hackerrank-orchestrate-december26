@@ -1,0 +1,41 @@
+clock (UTC): 2026-12-13T05:20:34Z
+
+per_ad_value ($ ... per ... ad_N): scored 6, sample 0
+   case_36: The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11.
+   case_44: The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51.
+
+per_unit_value (per qualifying unit/order): scored 6, sample 0
+   case_36: The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11.
+   case_44: The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51.
+
+full_budget_alternatives: scored 10, sample 0
+   case_59: The reservations are full-budget alternatives.
+   case_145: The reservations are full-budget alternatives.
+
+extra_gate (only if / both checks / at least N%): scored 42, sample 1
+   case_28: Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.
+   case_55: Account note: Recommend a follow-up creative test for ad_46 only if the current cohort has a settled count of zero.
+   case_74: Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.
+
+test_price ($ test / per arm / fee): scored 14, sample 1
+   case_636: The release-notes team can reserve an experiment at $25 of media for each arm.
+   case_91: A useful comparison requires at least $24 of media per arm.
+   case_113: A useful comparison requires at least $24 of media per arm.
+
+ordering (rank / order / prefer / first): scored 43, sample 0
+   case_43: Require at least 9 confirmed outcomes before funding an unproven option.
+   case_70: Require at least 8 confirmed outcomes before funding an unproven option.
+
+effective date in text: scored 24, sample 0
+   case_36: The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11.
+   case_44: The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51.
+
+named record id (delivery_/report/limit/ab-test): scored 57, sample 0
+   case_46: Use delivery_1963 as the reference extract for this review.
+   case_57: Use delivery_1967 as the reference extract for this review.
+
+any $ amount: scored 146, sample 12
+   case_01: Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff.
+   case_02: Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer.
+   case_36: We can run one more $125 block for Target.
+   case_38: Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%?

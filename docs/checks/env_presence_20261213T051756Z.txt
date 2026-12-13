@@ -1,0 +1,10 @@
+clock (UTC): 2026-12-13T05:17:56Z
+.env at the repository root present: True; lines that are not KEY=VALUE: []
+variable                   state    source
+GROQ_API_KEY               set      .env
+OPENAI_API_KEY             not set  none
+GROQ_TEXT_MODEL            set      .env
+GROQ_VISION_MODEL          set      .env
+OPENAI_MODEL               not set  none
+LLM_REQUESTS_PER_MINUTE    not set  none
+LLM_DAILY_REQUEST_CAP      not set  none

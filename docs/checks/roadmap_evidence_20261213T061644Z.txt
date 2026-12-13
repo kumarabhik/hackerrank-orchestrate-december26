@@ -1,0 +1,52 @@
+clock (UTC): 2026-12-13T06:16:44Z
+
+P0.9: corrected to done (earlier partial)
+   docs/checks/env_presence_20261212T195702Z.txt:4: GROQ_API_KEY               set      .env
+   docs/system.md:54: | E42 | The openai Python package was not installed: `import openai` raised a traceback at the start of block 2b part 1 | block 2b part 1 first comman
+   docs/DECISIONS_v2.md:89: **Status: final (Block 4b).** Text: `openai/gpt-oss-120b`. Vision: `qwen/qwen3.8-27b`. The history below is kept.
+   -> supported (3 of 3 evidence lines)
+
+P1.3: corrected to done (earlier not started)
+   docs/checks/evidence_port_check_20261212T200255Z.txt:3: 1. code/evidence reproduces challenge.candidates for 537 requests (2100 candidate rows): 0 differences []
+   docs/checks/evidence_port_check_20261212T200255Z.txt:4: 2. sample allocations 37/37
+   docs/checks/sample_writer_check_20261213T060042Z.txt:6: metric rows equal on every sample field: 270
+   -> supported (3 of 3 evidence lines)
+
+P1.4: corrected to done (earlier not started)
+   code/evidence/test_evidence.py:79: def test_snapshot_after_as_of_is_ignored(self):
+   code/evidence/test_evidence.py:83: def test_limit_effective_after_as_of_is_ignored(self):
+   code/evidence/test_evidence.py:75: def test_delivery_after_as_of_is_dropped(self):
+   docs/checks/test_inventory_20261213T060433Z.txt:5: code/evidence/test_evidence.py         tests   8  passed
+   -> supported (4 of 4 evidence lines)
+
+P3.2: corrected to done (earlier not started)
+   docs/DECISIONS_v2.md:89: **Status: final (Block 4b).** Text: `openai/gpt-oss-120b`. Vision: `qwen/qwen3.8-27b`. The history below is kept.
+   docs/checks/groq_live_check_20261213T053027Z.txt:24: GROQ_TEXT_MODEL: match
+   docs/checks/vision_recheck_20261213T053348Z.txt:4: RESULT vision=ok; live calls in this run: 1
+   -> supported (3 of 3 evidence lines)
+
+P1.5: corrected to partial (earlier not started)
+   code/extract/extractor.py:28: PROMPT_VERSION = "extract-v3"
+   docs/checks/s4_decision_4c_20261213T054633Z.txt:12: S4 blocked: 2 mismatches on the self-check (case_44 lost both per-ad values, case_158 lost ad_124) because the model's quotes under prompt v3 are not 
+   still missing (why partial, not done): a passing live check: confirmed missing
+   -> supported (2 of 2 evidence lines)
+
+P2.4: corrected to partial (earlier not started)
+   docs/checks/validator_500_20261213T060021Z.txt:19: VALIDATOR 500: PASS
+   code/validator/checks.py:42: ("I11_within_shared_cap", "the total allocated to the ads a shared cap covers is at most the cap in force at as_of "
+   still missing (why partial, not done): repair loop: confirmed missing
+   -> supported (2 of 2 evidence lines)
+
+P2.5: corrected to partial (earlier not started)
+   code/solver/test_milp.py:35: def test_plan_over_the_cap_is_reduced_to_fit(self):
+   docs/checks/test_inventory_20261213T060433Z.txt:11: code/solver/test_milp.py               tests   9  passed
+   still missing (why partial, not done): unit tests for budget, scope caps and ties: confirmed missing
+   -> supported (2 of 2 evidence lines)
+
+P6.2: corrected to partial (earlier not started)
+   docs/checks/evaluator_tests_output_20261213T061330Z.txt:15: Ran 12 tests in 0.125s
+   docs/checks/evaluator_scored_20261213T061439Z.txt:501: TOTAL cases 500: PASS 209, PENDING 289, WARN 2, FAIL 0; requests with no row: 0
+   still missing (why partial, not done): code/evaluation/evaluation.md for the 500-row run: confirmed missing
+   -> supported (2 of 2 evidence lines)
+
+items to revert: none

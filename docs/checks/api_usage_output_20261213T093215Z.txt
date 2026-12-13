@@ -1,0 +1,802 @@
+
+== 1.1 Claude/Anthropic strings in code/ and docs/ (case-insensitive; docs/graph and this script excluded)
+docs/checks/kiro_accept.py:1: [docs: describes Claude Code / build history] """Acceptance checks for Kiro tasks (AGENTS.md R8). Owned by the claude-code side; Kiro must not edit this file.
+docs/checks/kiro_accept.py:86: [docs: describes Claude Code / build history] return "BLOCKED", "tests delivered; code/evidence/cutoff.py (roadmap P1.3, claude-code) not written yet"
+docs/checks/requirements_audit.py:453: [docs: describes Claude Code / build history] ("R49", "agent_trace_instructions.md", "Create a fresh `agent-trace/` directory at the repository root. Create one subdirectory per tool you used.", "agent-trac
+docs/checks/requirements_audit_20261213T070159Z.txt:147: [docs: describes Claude Code / build history] satisfied by: agent-trace/kiro, agent-trace/claude-code
+docs/checks/requirements_audit_20261213T070159Z.txt:224: [docs: describes Claude Code / build history] R49 [not started] agent-trace/kiro, agent-trace/claude-code
+docs/checks/roadmap_owners.py:18: [docs: describes Claude Code / build history] new = new.replace("Owners: `claude-code` or `kiro`; `user` marks a decision or setup only the user can do.",
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:4: [docs: describes Claude Code / build history] Owners: `claude-code` or `kiro`; `user` marks a decision or setup only the user can do.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:10: [docs: describes Claude Code / build history] - **Owner from now on:** kiro for everything. Items above that say `claude-code` are now kiro's.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:12: [docs: describes Claude Code / build history] - **Block 1 result:** D6 is recorded as final in docs/system.md. Evidence is in docs/checks/api_usage_output.txt: 0 Claude/Anthropic matches in code/, no `anthr
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:23: [docs: describes Claude Code / build history] - [x] **A1** Inventory files changed under docs/ and code/ in the last 3 days, and mark them DRAFT. Owner: claude-code. Check: `find docs code -type f -mtime -3
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:24: [docs: describes Claude Code / build history] - [x] **A2** List every markdown file with its size and a one-line purpose. Owner: claude-code. Check: `find . -iname "*.md"` was printed in session A.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:25: [docs: describes Claude Code / build history] - [x] **A3** Read the required files in order and give a one-line summary of each. Owner: claude-code. Check: summaries printed in the session A reply.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:26: [docs: describes Claude Code / build history] - [x] **A4** Create this roadmap. Owner: claude-code. Check: `docs/roadmap.md` exists with phases P0–P6.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:27: [docs: describes Claude Code / build history] - [x] **A5** Create docs/system.md (errors and fixes, decisions, assumptions). Owner: claude-code. Check: `docs/system.md` exists with E01–E12 from the prompt.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:28: [docs: describes Claude Code / build history] - [x] **A6** Append "Working rules v3" to AGENTS.md and keep the original text. Owner: claude-code. Check: `cmp` of the first N bytes of AGENTS.md against `docs
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:29: [docs: describes Claude Code / build history] - [x] **A7** Enable graphify (code-only, local AST, no LLM). Owner: claude-code. Check: `graphify extract . --code-only --out docs/graph` printed "258 nodes, 52
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:30: [docs: describes Claude Code / build history] - [x] **A8** Run the session A stop checks: protected-file hashes, key-pattern grep, log entry. Owner: claude-code. Check: printed in the session A reply.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:35: [docs: describes Claude Code / build history] - [x] **P1.1** Verify the dataset (inventory, cutoff traps, 37/37 baseline). Owner: claude-code. Check: `docs/checks/verify_output.txt` prints "SUMMARY allocati
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:36: [docs: describes Claude Code / build history] - [x] **P1.2** Challenge DESIGN.md (P1–P12, N1–N8). Owner: claude-code. Check: `docs/checks/challenge_output.txt` exists.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:37: [docs: describes Claude Code / build history] - [x] **P1.3** (done in block 3: code/evidence/; evidence_port_check_20261212T200255Z.txt "0 differences", "sample allocations 37/37") Move the evidence-pack co
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:39: [docs: describes Claude Code / build history] - [~] **P1.5** (built as S4 in code/extract/; live check failing, E61) Directive extractor (LLM) for per-ad values, extra gates and test prices in question text
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:40: [docs: describes Claude Code / build history] - [ ] **P1.6** Derive the SQLite file list from problem_statement.md instead of the hardcoded list in verify_dataset.py:109 (E01). Owner: claude-code. Check: a 
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:44: [docs: describes Claude Code / build history] - [x] **P2.1** Exact MILP solver (D5) in the check scripts. Owner: claude-code. Check: `docs/checks/finalise_output.txt` prints "requests differing between run 
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:45: [docs: describes Claude Code / build history] - [x] **P2.2** (done in block 2a; evidence fix_ab_output.txt) Move the solver to `code/solver/milp.py`. This is a DRAFT from the interrupted run. Owner: claude-
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:46: [docs: describes Claude Code / build history] - [x] **C1** (done in block 2a; evidence fix_ab_output.txt) All-or-nothing bookings: one binary per indivisible row; allocation = full limit amount or 0. DRAFT.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:47: [docs: describes Claude Code / build history] - [~] **C2** (code and offline tests done; live run pending) Creative gate v2: LLM text judgment, verbatim quote, keyword ordering only, cap of 40 calls. DRAFT;
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:48: [docs: describes Claude Code / build history] - [x] **C3** (done in block 2a; D1 final in DECISIONS_v2.md) NULL-cap funding above observed history: flag only, no cap. DRAFT. Owner: claude-code. Check: the f
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:49: [docs: describes Claude Code / build history] - [~] **P2.3** (Fix A and D1 written in block 2a; the rest is open) Write DECISIONS_v2.md (D1–D5 plus C1–C3 items) with the file that prints each count. Owner: 
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:50: [docs: describes Claude Code / build history] - [~] **P2.4** (validator built: I1-I11 in code/validator/, 0 failures on 500 plans, validator_500_20261213T060021Z.txt; repair loop not built) Validator and re
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:55: [docs: describes Claude Code / build history] - [~] **P3.1** Provider adapters for Groq and OpenAI, with cache, usage log, retries and call cap. Offline tests pass; the live path has not been exercised. Own
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:56: [docs: describes Claude Code / build history] - [~] **C4** (code and offline tests done; live run pending; use docs/checks/provider_smoke_v2.py) Groq smoke test (at most 5 live calls; no OpenAI). Blocked on
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:57: [docs: describes Claude Code / build history] - [x] **P3.2** (superseded by D9: model ids come from GROQ_TEXT_MODEL and GROQ_VISION_MODEL in .env, confirmed live) Replace the placeholder names in models.jso
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:58: [docs: describes Claude Code / build history] - [ ] **P3.3** Media pre-pass (vision captions and frames per media sha256). Owner: claude-code. Check: 88 files tagged, printed count.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:60: [docs: describes Claude Code / build history] - [ ] **P3.5** Planner (LLM using tools) that writes the metrics, creative recommendations, comparisons and rationale. Owner: claude-code. Check: 0 validator fa
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:61: [docs: describes Claude Code / build history] - [ ] **C5** DESIGN_v2.md: same 17 sections, corrected figures, every [verified] tag pointing at a printed line, under 3,500 words. Owner: claude-code. Check: a
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:62: [docs: describes Claude Code / build history] - [ ] **C6** Session C summary, then update roadmap and system. Owner: claude-code. Check: printed summary.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:66: [docs: describes Claude Code / build history] - [ ] **B1** Split the work between claude-code and kiro; write `docs/kiro/TASK_01.md`… (at most 12), each with goal, inputs, output path and acceptance command
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:67: [docs: describes Claude Code / build history] - [ ] **P4.1** Accept the Kiro results: claude-code runs each acceptance command and prints the result. Owner: claude-code. Check: one printed result per task.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:71: [docs: describes Claude Code / build history] - [ ] **B2** Write docs/REVIEW_UX.md: one command, dry run, progress and cost, errors, README, resumability, glossary. Owner: claude-code. Check: every question
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:72: [docs: describes Claude Code / build history] - [ ] **B3** Implicit requirements, each marked [assumption]. Owner: claude-code. Check: printed list.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:73: [docs: describes Claude Code / build history] - [ ] **B4** Update the roadmap after session B. Owner: claude-code. Check: "What I am doing now" points at the next step.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:78: [docs: describes Claude Code / build history] - [~] **P6.2** (deterministic evaluator built with E1-E8, 12 evaluator tests and 2 entry-point tests, code/evaluation/; the LLM judge and the 500-row evaluation
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:80: [docs: describes Claude Code / build history] - [ ] **P6.4** Full 500-request run producing `output.csv`. Needs the user's go-ahead (R6). Owner: claude-code. Check: header plus 500 unique case_ids, printed.
+docs/checks/roadmap_pre_5a_owners_20261213T064051Z.md.txt:81: [docs: describes Claude Code / build history] - [ ] **P6.5** code.zip, chat_transcript.zip and agent-trace.zip per SUBMISSION.md, with no docs/graph and no secrets. Owner: claude-code. Check: `python -m zip
+docs/checks/roadmap_table_20261213T060325Z.txt:6: [docs: describes Claude Code / build history] A1         done         claude-code  Inventory files changed under docs/ and code/ in the last 3 days, and mark them DRAFT.
+docs/checks/roadmap_table_20261213T060325Z.txt:7: [docs: describes Claude Code / build history] A2         done         claude-code  List every markdown file with its size and a one-line purpose.
+docs/checks/roadmap_table_20261213T060325Z.txt:8: [docs: describes Claude Code / build history] A3         done         claude-code  Read the required files in order and give a one-line summary of each.
+docs/checks/roadmap_table_20261213T060325Z.txt:9: [docs: describes Claude Code / build history] A4         done         claude-code  Create this roadmap.
+docs/checks/roadmap_table_20261213T060325Z.txt:10: [docs: describes Claude Code / build history] A5         done         claude-code  Create docs/system.md (errors and fixes, decisions, assumptions).
+docs/checks/roadmap_table_20261213T060325Z.txt:11: [docs: describes Claude Code / build history] A6         done         claude-code  Append "Working rules v3" to AGENTS.md and keep the original text.
+docs/checks/roadmap_table_20261213T060325Z.txt:12: [docs: describes Claude Code / build history] A7         done         claude-code  Enable graphify (code-only, local AST, no LLM).
+docs/checks/roadmap_table_20261213T060325Z.txt:13: [docs: describes Claude Code / build history] A8         done         claude-code  Run the session A stop checks: protected-file hashes, key-pattern grep, log entry.
+docs/checks/roadmap_table_20261213T060325Z.txt:15: [docs: describes Claude Code / build history] P1.1       done         claude-code  Verify the dataset (inventory, cutoff traps, 37/37 baseline).
+docs/checks/roadmap_table_20261213T060325Z.txt:16: [docs: describes Claude Code / build history] P1.2       done         claude-code  Challenge DESIGN.md (P1–P12, N1–N8).
+docs/checks/roadmap_table_20261213T060325Z.txt:17: [docs: describes Claude Code / build history] P1.3       not started  claude-code  Move the evidence-pack code from `docs/checks/challenge.py` into `code/evidence/`.
+docs/checks/roadmap_table_20261213T060325Z.txt:19: [docs: describes Claude Code / build history] P1.5       not started  claude-code  Directive extractor (LLM) for per-ad values, extra gates and test prices in question text.
+docs/checks/roadmap_table_20261213T060325Z.txt:20: [docs: describes Claude Code / build history] P1.6       not started  claude-code  Derive the SQLite file list from problem_statement.md instead of the hardcoded list in verify_dataset.py:109 (
+docs/checks/roadmap_table_20261213T060325Z.txt:21: [docs: describes Claude Code / build history] P2.1       done         claude-code  Exact MILP solver (D5) in the check scripts.
+docs/checks/roadmap_table_20261213T060325Z.txt:22: [docs: describes Claude Code / build history] P2.2       done         claude-code  (done in block 2a; evidence fix_ab_output.txt) Move the solver to `code/solver/milp.py`.
+docs/checks/roadmap_table_20261213T060325Z.txt:23: [docs: describes Claude Code / build history] C1         done         claude-code  (done in block 2a; evidence fix_ab_output.txt) All-or-nothing bookings: one binary per indivisible row; alloca
+docs/checks/roadmap_table_20261213T060325Z.txt:24: [docs: describes Claude Code / build history] C2         partial      claude-code  (code and offline tests done; live run pending) Creative gate v2: LLM text judgment, verbatim quote, keyword o
+docs/checks/roadmap_table_20261213T060325Z.txt:25: [docs: describes Claude Code / build history] C3         done         claude-code  (done in block 2a; D1 final in DECISIONS_v2.md) NULL-cap funding above observed history: flag only, no cap.
+docs/checks/roadmap_table_20261213T060325Z.txt:26: [docs: describes Claude Code / build history] P2.3       partial      claude-code  (Fix A and D1 written in block 2a; the rest is open) Write DECISIONS_v2.md (D1–D5 plus C1–C3 items) with the f
+docs/checks/roadmap_table_20261213T060325Z.txt:27: [docs: describes Claude Code / build history] P2.4       not started  claude-code  Validator and repair loop (invariants 1–10, citation checks).
+docs/checks/roadmap_table_20261213T060325Z.txt:29: [docs: describes Claude Code / build history] P3.1       partial      claude-code  Provider adapters for Groq and OpenAI, with cache, usage log, retries and call cap.
+docs/checks/roadmap_table_20261213T060325Z.txt:30: [docs: describes Claude Code / build history] C4         partial      claude-code  (code and offline tests done; live run pending; use docs/checks/provider_smoke_v2.py) Groq smoke test (at most
+docs/checks/roadmap_table_20261213T060325Z.txt:32: [docs: describes Claude Code / build history] P3.3       not started  claude-code  Media pre-pass (vision captions and frames per media sha256).
+docs/checks/roadmap_table_20261213T060325Z.txt:34: [docs: describes Claude Code / build history] P3.5       not started  claude-code  Planner (LLM using tools) that writes the metrics, creative recommendations, comparisons and rationale.
+docs/checks/roadmap_table_20261213T060325Z.txt:35: [docs: describes Claude Code / build history] C5         not started  claude-code  DESIGN_v2.md: same 17 sections, corrected figures, every [verified] tag pointing at a printed line, under 3,50
+docs/checks/roadmap_table_20261213T060325Z.txt:36: [docs: describes Claude Code / build history] C6         not started  claude-code  Session C summary, then update roadmap and system.
+docs/checks/roadmap_table_20261213T060325Z.txt:37: [docs: describes Claude Code / build history] B1         not started  claude-code  Split the work between claude-code and kiro; write `docs/kiro/TASK_01.md`… (at most 12), each with goal, input
+docs/checks/roadmap_table_20261213T060325Z.txt:38: [docs: describes Claude Code / build history] P4.1       not started  claude-code  Accept the Kiro results: claude-code runs each acceptance command and prints the result.
+docs/checks/roadmap_table_20261213T060325Z.txt:39: [docs: describes Claude Code / build history] B2         not started  claude-code  Write docs/REVIEW_UX.md: one command, dry run, progress and cost, errors, README, resumability, glossary.
+docs/checks/roadmap_table_20261213T060325Z.txt:40: [docs: describes Claude Code / build history] B3         not started  claude-code  Implicit requirements, each marked [assumption].
+docs/checks/roadmap_table_20261213T060325Z.txt:41: [docs: describes Claude Code / build history] B4         not started  claude-code  Update the roadmap after session B.
+docs/checks/roadmap_table_20261213T060325Z.txt:45: [docs: describes Claude Code / build history] P6.4       not started  claude-code  Full 500-request run producing `output.csv`.
+docs/checks/roadmap_table_20261213T060325Z.txt:46: [docs: describes Claude Code / build history] P6.5       not started  claude-code  code.zip, chat_transcript.zip and agent-trace.zip per SUBMISSION.md, with no docs/graph and no secrets.
+docs/checks/roadmap_table_20261213T060421Z.txt:6: [docs: describes Claude Code / build history] A1         done         claude-code  Inventory files changed under docs/ and code/ in the last 3 days, and mark them DRAFT.
+docs/checks/roadmap_table_20261213T060421Z.txt:7: [docs: describes Claude Code / build history] A2         done         claude-code  List every markdown file with its size and a one-line purpose.
+docs/checks/roadmap_table_20261213T060421Z.txt:8: [docs: describes Claude Code / build history] A3         done         claude-code  Read the required files in order and give a one-line summary of each.
+docs/checks/roadmap_table_20261213T060421Z.txt:9: [docs: describes Claude Code / build history] A4         done         claude-code  Create this roadmap.
+docs/checks/roadmap_table_20261213T060421Z.txt:10: [docs: describes Claude Code / build history] A5         done         claude-code  Create docs/system.md (errors and fixes, decisions, assumptions).
+docs/checks/roadmap_table_20261213T060421Z.txt:11: [docs: describes Claude Code / build history] A6         done         claude-code  Append "Working rules v3" to AGENTS.md and keep the original text.
+docs/checks/roadmap_table_20261213T060421Z.txt:12: [docs: describes Claude Code / build history] A7         done         claude-code  Enable graphify (code-only, local AST, no LLM).
+docs/checks/roadmap_table_20261213T060421Z.txt:13: [docs: describes Claude Code / build history] A8         done         claude-code  Run the session A stop checks: protected-file hashes, key-pattern grep, log entry.
+docs/checks/roadmap_table_20261213T060421Z.txt:15: [docs: describes Claude Code / build history] P1.1       done         claude-code  Verify the dataset (inventory, cutoff traps, 37/37 baseline).
+docs/checks/roadmap_table_20261213T060421Z.txt:16: [docs: describes Claude Code / build history] P1.2       done         claude-code  Challenge DESIGN.md (P1–P12, N1–N8).
+docs/checks/roadmap_table_20261213T060421Z.txt:17: [docs: describes Claude Code / build history] P1.3       done         claude-code  (done in block 3: code/evidence/; evidence_port_check_20261212T200255Z.txt "0 differences", "sample allocation
+docs/checks/roadmap_table_20261213T060421Z.txt:19: [docs: describes Claude Code / build history] P1.5       partial      claude-code  (built as S4 in code/extract/; live check failing, E61) Directive extractor (LLM) for per-ad values, extra gat
+docs/checks/roadmap_table_20261213T060421Z.txt:20: [docs: describes Claude Code / build history] P1.6       not started  claude-code  Derive the SQLite file list from problem_statement.md instead of the hardcoded list in verify_dataset.py:109 (
+docs/checks/roadmap_table_20261213T060421Z.txt:21: [docs: describes Claude Code / build history] P2.1       done         claude-code  Exact MILP solver (D5) in the check scripts.
+docs/checks/roadmap_table_20261213T060421Z.txt:22: [docs: describes Claude Code / build history] P2.2       done         claude-code  (done in block 2a; evidence fix_ab_output.txt) Move the solver to `code/solver/milp.py`.
+docs/checks/roadmap_table_20261213T060421Z.txt:23: [docs: describes Claude Code / build history] C1         done         claude-code  (done in block 2a; evidence fix_ab_output.txt) All-or-nothing bookings: one binary per indivisible row; alloca
+docs/checks/roadmap_table_20261213T060421Z.txt:24: [docs: describes Claude Code / build history] C2         partial      claude-code  (code and offline tests done; live run pending) Creative gate v2: LLM text judgment, verbatim quote, keyword o
+docs/checks/roadmap_table_20261213T060421Z.txt:25: [docs: describes Claude Code / build history] C3         done         claude-code  (done in block 2a; D1 final in DECISIONS_v2.md) NULL-cap funding above observed history: flag only, no cap.
+docs/checks/roadmap_table_20261213T060421Z.txt:26: [docs: describes Claude Code / build history] P2.3       partial      claude-code  (Fix A and D1 written in block 2a; the rest is open) Write DECISIONS_v2.md (D1–D5 plus C1–C3 items) with the f
+docs/checks/roadmap_table_20261213T060421Z.txt:27: [docs: describes Claude Code / build history] P2.4       partial      claude-code  (validator built: I1-I11 in code/validator/, 0 failures on 500 plans, validator_500_20261213T060021Z.txt; repa
+docs/checks/roadmap_table_20261213T060421Z.txt:29: [docs: describes Claude Code / build history] P3.1       partial      claude-code  Provider adapters for Groq and OpenAI, with cache, usage log, retries and call cap.
+docs/checks/roadmap_table_20261213T060421Z.txt:30: [docs: describes Claude Code / build history] C4         partial      claude-code  (code and offline tests done; live run pending; use docs/checks/provider_smoke_v2.py) Groq smoke test (at most
+docs/checks/roadmap_table_20261213T060421Z.txt:32: [docs: describes Claude Code / build history] P3.3       not started  claude-code  Media pre-pass (vision captions and frames per media sha256).
+docs/checks/roadmap_table_20261213T060421Z.txt:34: [docs: describes Claude Code / build history] P3.5       not started  claude-code  Planner (LLM using tools) that writes the metrics, creative recommendations, comparisons and rationale.
+docs/checks/roadmap_table_20261213T060421Z.txt:35: [docs: describes Claude Code / build history] C5         not started  claude-code  DESIGN_v2.md: same 17 sections, corrected figures, every [verified] tag pointing at a printed line, under 3,50
+docs/checks/roadmap_table_20261213T060421Z.txt:36: [docs: describes Claude Code / build history] C6         not started  claude-code  Session C summary, then update roadmap and system.
+docs/checks/roadmap_table_20261213T060421Z.txt:37: [docs: describes Claude Code / build history] B1         not started  claude-code  Split the work between claude-code and kiro; write `docs/kiro/TASK_01.md`… (at most 12), each with goal, input
+docs/checks/roadmap_table_20261213T060421Z.txt:38: [docs: describes Claude Code / build history] P4.1       not started  claude-code  Accept the Kiro results: claude-code runs each acceptance command and prints the result.
+docs/checks/roadmap_table_20261213T060421Z.txt:39: [docs: describes Claude Code / build history] B2         not started  claude-code  Write docs/REVIEW_UX.md: one command, dry run, progress and cost, errors, README, resumability, glossary.
+docs/checks/roadmap_table_20261213T060421Z.txt:40: [docs: describes Claude Code / build history] B3         not started  claude-code  Implicit requirements, each marked [assumption].
+docs/checks/roadmap_table_20261213T060421Z.txt:41: [docs: describes Claude Code / build history] B4         not started  claude-code  Update the roadmap after session B.
+docs/checks/roadmap_table_20261213T060421Z.txt:45: [docs: describes Claude Code / build history] P6.4       not started  claude-code  Full 500-request run producing `output.csv`.
+docs/checks/roadmap_table_20261213T060421Z.txt:46: [docs: describes Claude Code / build history] P6.5       not started  claude-code  code.zip, chat_transcript.zip and agent-trace.zip per SUBMISSION.md, with no docs/graph and no secrets.
+docs/checks/roadmap_table_20261213T061734Z.txt:6: [docs: describes Claude Code / build history] A1         done         claude-code  Inventory files changed under docs/ and code/ in the last 3 days, and mark them DRAFT.
+docs/checks/roadmap_table_20261213T061734Z.txt:7: [docs: describes Claude Code / build history] A2         done         claude-code  List every markdown file with its size and a one-line purpose.
+docs/checks/roadmap_table_20261213T061734Z.txt:8: [docs: describes Claude Code / build history] A3         done         claude-code  Read the required files in order and give a one-line summary of each.
+docs/checks/roadmap_table_20261213T061734Z.txt:9: [docs: describes Claude Code / build history] A4         done         claude-code  Create this roadmap.
+docs/checks/roadmap_table_20261213T061734Z.txt:10: [docs: describes Claude Code / build history] A5         done         claude-code  Create docs/system.md (errors and fixes, decisions, assumptions).
+docs/checks/roadmap_table_20261213T061734Z.txt:11: [docs: describes Claude Code / build history] A6         done         claude-code  Append "Working rules v3" to AGENTS.md and keep the original text.
+docs/checks/roadmap_table_20261213T061734Z.txt:12: [docs: describes Claude Code / build history] A7         done         claude-code  Enable graphify (code-only, local AST, no LLM).
+docs/checks/roadmap_table_20261213T061734Z.txt:13: [docs: describes Claude Code / build history] A8         done         claude-code  Run the session A stop checks: protected-file hashes, key-pattern grep, log entry.
+docs/checks/roadmap_table_20261213T061734Z.txt:15: [docs: describes Claude Code / build history] P1.1       done         claude-code  Verify the dataset (inventory, cutoff traps, 37/37 baseline).
+docs/checks/roadmap_table_20261213T061734Z.txt:16: [docs: describes Claude Code / build history] P1.2       done         claude-code  Challenge DESIGN.md (P1–P12, N1–N8).
+docs/checks/roadmap_table_20261213T061734Z.txt:17: [docs: describes Claude Code / build history] P1.3       done         claude-code  (done in block 3: code/evidence/; evidence_port_check_20261212T200255Z.txt "0 differences", "sample allocation
+docs/checks/roadmap_table_20261213T061734Z.txt:19: [docs: describes Claude Code / build history] P1.5       partial      claude-code  (built as S4 in code/extract/; live check failing, E61) Directive extractor (LLM) for per-ad values, extra gat
+docs/checks/roadmap_table_20261213T061734Z.txt:20: [docs: describes Claude Code / build history] P1.6       not started  claude-code  Derive the SQLite file list from problem_statement.md instead of the hardcoded list in verify_dataset.py:109 (
+docs/checks/roadmap_table_20261213T061734Z.txt:21: [docs: describes Claude Code / build history] P2.1       done         claude-code  Exact MILP solver (D5) in the check scripts.
+docs/checks/roadmap_table_20261213T061734Z.txt:22: [docs: describes Claude Code / build history] P2.2       done         claude-code  (done in block 2a; evidence fix_ab_output.txt) Move the solver to `code/solver/milp.py`.
+docs/checks/roadmap_table_20261213T061734Z.txt:23: [docs: describes Claude Code / build history] C1         done         claude-code  (done in block 2a; evidence fix_ab_output.txt) All-or-nothing bookings: one binary per indivisible row; alloca
+docs/checks/roadmap_table_20261213T061734Z.txt:24: [docs: describes Claude Code / build history] C2         partial      claude-code  (code and offline tests done; live run pending) Creative gate v2: LLM text judgment, verbatim quote, keyword o
+docs/checks/roadmap_table_20261213T061734Z.txt:25: [docs: describes Claude Code / build history] C3         done         claude-code  (done in block 2a; D1 final in DECISIONS_v2.md) NULL-cap funding above observed history: flag only, no cap.
+docs/checks/roadmap_table_20261213T061734Z.txt:26: [docs: describes Claude Code / build history] P2.3       partial      claude-code  (Fix A and D1 written in block 2a; the rest is open) Write DECISIONS_v2.md (D1–D5 plus C1–C3 items) with the f
+docs/checks/roadmap_table_20261213T061734Z.txt:27: [docs: describes Claude Code / build history] P2.4       partial      claude-code  (validator built: I1-I11 in code/validator/, 0 failures on 500 plans, validator_500_20261213T060021Z.txt; repa
+docs/checks/roadmap_table_20261213T061734Z.txt:29: [docs: describes Claude Code / build history] P3.1       partial      claude-code  Provider adapters for Groq and OpenAI, with cache, usage log, retries and call cap.
+docs/checks/roadmap_table_20261213T061734Z.txt:30: [docs: describes Claude Code / build history] C4         partial      claude-code  (code and offline tests done; live run pending; use docs/checks/provider_smoke_v2.py) Groq smoke test (at most
+docs/checks/roadmap_table_20261213T061734Z.txt:32: [docs: describes Claude Code / build history] P3.3       not started  claude-code  Media pre-pass (vision captions and frames per media sha256).
+docs/checks/roadmap_table_20261213T061734Z.txt:34: [docs: describes Claude Code / build history] P3.5       not started  claude-code  Planner (LLM using tools) that writes the metrics, creative recommendations, comparisons and rationale.
+docs/checks/roadmap_table_20261213T061734Z.txt:35: [docs: describes Claude Code / build history] C5         not started  claude-code  DESIGN_v2.md: same 17 sections, corrected figures, every [verified] tag pointing at a printed line, under 3,50
+docs/checks/roadmap_table_20261213T061734Z.txt:36: [docs: describes Claude Code / build history] C6         not started  claude-code  Session C summary, then update roadmap and system.
+docs/checks/roadmap_table_20261213T061734Z.txt:37: [docs: describes Claude Code / build history] B1         not started  claude-code  Split the work between claude-code and kiro; write `docs/kiro/TASK_01.md`… (at most 12), each with goal, input
+docs/checks/roadmap_table_20261213T061734Z.txt:38: [docs: describes Claude Code / build history] P4.1       not started  claude-code  Accept the Kiro results: claude-code runs each acceptance command and prints the result.
+docs/checks/roadmap_table_20261213T061734Z.txt:39: [docs: describes Claude Code / build history] B2         not started  claude-code  Write docs/REVIEW_UX.md: one command, dry run, progress and cost, errors, README, resumability, glossary.
+docs/checks/roadmap_table_20261213T061734Z.txt:40: [docs: describes Claude Code / build history] B3         not started  claude-code  Implicit requirements, each marked [assumption].
+docs/checks/roadmap_table_20261213T061734Z.txt:41: [docs: describes Claude Code / build history] B4         not started  claude-code  Update the roadmap after session B.
+docs/checks/roadmap_table_20261213T061734Z.txt:45: [docs: describes Claude Code / build history] P6.4       not started  claude-code  Full 500-request run producing `output.csv`.
+docs/checks/roadmap_table_20261213T061734Z.txt:46: [docs: describes Claude Code / build history] P6.5       not started  claude-code  code.zip, chat_transcript.zip and agent-trace.zip per SUBMISSION.md, with no docs/graph and no secrets.
+docs/checks/roadmap_table_20261213T061756Z.txt:6: [docs: describes Claude Code / build history] A1         done         claude-code  Inventory files changed under docs/ and code/ in the last 3 days, and mark them DRAFT.
+docs/checks/roadmap_table_20261213T061756Z.txt:7: [docs: describes Claude Code / build history] A2         done         claude-code  List every markdown file with its size and a one-line purpose.
+docs/checks/roadmap_table_20261213T061756Z.txt:8: [docs: describes Claude Code / build history] A3         done         claude-code  Read the required files in order and give a one-line summary of each.
+docs/checks/roadmap_table_20261213T061756Z.txt:9: [docs: describes Claude Code / build history] A4         done         claude-code  Create this roadmap.
+docs/checks/roadmap_table_20261213T061756Z.txt:10: [docs: describes Claude Code / build history] A5         done         claude-code  Create docs/system.md (errors and fixes, decisions, assumptions).
+docs/checks/roadmap_table_20261213T061756Z.txt:11: [docs: describes Claude Code / build history] A6         done         claude-code  Append "Working rules v3" to AGENTS.md and keep the original text.
+docs/checks/roadmap_table_20261213T061756Z.txt:12: [docs: describes Claude Code / build history] A7         done         claude-code  Enable graphify (code-only, local AST, no LLM).
+docs/checks/roadmap_table_20261213T061756Z.txt:13: [docs: describes Claude Code / build history] A8         done         claude-code  Run the session A stop checks: protected-file hashes, key-pattern grep, log entry.
+docs/checks/roadmap_table_20261213T061756Z.txt:15: [docs: describes Claude Code / build history] P1.1       done         claude-code  Verify the dataset (inventory, cutoff traps, 37/37 baseline).
+docs/checks/roadmap_table_20261213T061756Z.txt:16: [docs: describes Claude Code / build history] P1.2       done         claude-code  Challenge DESIGN.md (P1–P12, N1–N8).
+docs/checks/roadmap_table_20261213T061756Z.txt:17: [docs: describes Claude Code / build history] P1.3       done         claude-code  (done in block 3: code/evidence/; evidence_port_check_20261212T200255Z.txt "0 differences", "sample allocation
+docs/checks/roadmap_table_20261213T061756Z.txt:19: [docs: describes Claude Code / build history] P1.5       partial      claude-code  (built as S4 in code/extract/; live check failing, E61) Directive extractor (LLM) for per-ad values, extra gat
+docs/checks/roadmap_table_20261213T061756Z.txt:20: [docs: describes Claude Code / build history] P1.6       not started  claude-code  Derive the SQLite file list from problem_statement.md instead of the hardcoded list in verify_dataset.py:109 (
+docs/checks/roadmap_table_20261213T061756Z.txt:21: [docs: describes Claude Code / build history] P2.1       done         claude-code  Exact MILP solver (D5) in the check scripts.
+docs/checks/roadmap_table_20261213T061756Z.txt:22: [docs: describes Claude Code / build history] P2.2       done         claude-code  (done in block 2a; evidence fix_ab_output.txt) Move the solver to `code/solver/milp.py`.
+docs/checks/roadmap_table_20261213T061756Z.txt:23: [docs: describes Claude Code / build history] C1         done         claude-code  (done in block 2a; evidence fix_ab_output.txt) All-or-nothing bookings: one binary per indivisible row; alloca
+docs/checks/roadmap_table_20261213T061756Z.txt:24: [docs: describes Claude Code / build history] C2         partial      claude-code  (code and offline tests done; live run pending) Creative gate v2: LLM text judgment, verbatim quote, keyword o
+docs/checks/roadmap_table_20261213T061756Z.txt:25: [docs: describes Claude Code / build history] C3         done         claude-code  (done in block 2a; D1 final in DECISIONS_v2.md) NULL-cap funding above observed history: flag only, no cap.
+docs/checks/roadmap_table_20261213T061756Z.txt:26: [docs: describes Claude Code / build history] P2.3       partial      claude-code  (Fix A and D1 written in block 2a; the rest is open) Write DECISIONS_v2.md (D1–D5 plus C1–C3 items) with the f
+docs/checks/roadmap_table_20261213T061756Z.txt:27: [docs: describes Claude Code / build history] P2.4       partial      claude-code  (validator built: I1-I11 in code/validator/, 0 failures on 500 plans, validator_500_20261213T060021Z.txt; repa
+docs/checks/roadmap_table_20261213T061756Z.txt:29: [docs: describes Claude Code / build history] P3.1       partial      claude-code  Provider adapters for Groq and OpenAI, with cache, usage log, retries and call cap.
+docs/checks/roadmap_table_20261213T061756Z.txt:30: [docs: describes Claude Code / build history] C4         partial      claude-code  (code and offline tests done; live run pending; use docs/checks/provider_smoke_v2.py) Groq smoke test (at most
+docs/checks/roadmap_table_20261213T061756Z.txt:32: [docs: describes Claude Code / build history] P3.3       not started  claude-code  Media pre-pass (vision captions and frames per media sha256).
+docs/checks/roadmap_table_20261213T061756Z.txt:34: [docs: describes Claude Code / build history] P3.5       not started  claude-code  Planner (LLM using tools) that writes the metrics, creative recommendations, comparisons and rationale.
+docs/checks/roadmap_table_20261213T061756Z.txt:35: [docs: describes Claude Code / build history] C5         not started  claude-code  DESIGN_v2.md: same 17 sections, corrected figures, every [verified] tag pointing at a printed line, under 3,50
+docs/checks/roadmap_table_20261213T061756Z.txt:36: [docs: describes Claude Code / build history] C6         not started  claude-code  Session C summary, then update roadmap and system.
+docs/checks/roadmap_table_20261213T061756Z.txt:37: [docs: describes Claude Code / build history] B1         not started  claude-code  Split the work between claude-code and kiro; write `docs/kiro/TASK_01.md`… (at most 12), each with goal, input
+docs/checks/roadmap_table_20261213T061756Z.txt:38: [docs: describes Claude Code / build history] P4.1       not started  claude-code  Accept the Kiro results: claude-code runs each acceptance command and prints the result.
+docs/checks/roadmap_table_20261213T061756Z.txt:39: [docs: describes Claude Code / build history] B2         not started  claude-code  Write docs/REVIEW_UX.md: one command, dry run, progress and cost, errors, README, resumability, glossary.
+docs/checks/roadmap_table_20261213T061756Z.txt:40: [docs: describes Claude Code / build history] B3         not started  claude-code  Implicit requirements, each marked [assumption].
+docs/checks/roadmap_table_20261213T061756Z.txt:41: [docs: describes Claude Code / build history] B4         not started  claude-code  Update the roadmap after session B.
+docs/checks/roadmap_table_20261213T061756Z.txt:45: [docs: describes Claude Code / build history] P6.4       not started  claude-code  Full 500-request run producing `output.csv`.
+docs/checks/roadmap_table_20261213T061756Z.txt:46: [docs: describes Claude Code / build history] P6.5       not started  claude-code  code.zip, chat_transcript.zip and agent-trace.zip per SUBMISSION.md, with no docs/graph and no secrets.
+docs/DECISIONS_v2.md:297: [docs: describes Claude Code / build history] Decision (user, Block 5a): Claude Code is unavailable; every block and roadmap item assigned to claude-code is assigned to kiro. R8 (a Kiro result is accepted o
+docs/roadmap.md:65: [docs: describes Claude Code / build history] - [ ] **B1** Split the work between claude-code and kiro; write `docs/kiro/TASK_01.md`… (at most 12), each with goal, inputs, output path and acceptance command
+docs/roadmap.md:66: [docs: describes Claude Code / build history] - [ ] **P4.1** Accept the Kiro results: claude-code runs each acceptance command and prints the result. Owner: kiro. Check: one printed result per task.
+docs/system.md:34: [docs: describes Claude Code / build history] | E24 | docs/checks/api_usage_output.txt is stale: it prints 38 docs matches, a fresh run prints 42 (new text contains the label claude-code). Matches in code/ 
+docs/system.md:109: [docs: describes Claude Code / build history] - **1.1** Strings `anthropic`, `claude-`, `api.anthropic.com`, `ANTHROPIC_API_KEY` (case-insensitive): 0 matches in code/. 38 matches in docs/, all of them the 
+docs/system.md:110: [docs: UNCLASSIFIED, needs review] - **1.2** No .py file under code/ imports `anthropic`. Third-party imports are only `openai` (code/providers/base.py:271, lazy), `numpy` and `scipy.optimize` (c
+SUMMARY 1.1 matches in code/: 0; matches in docs/: 182
+
+== 1.2 Imports per .py file under code/
+code/evaluation/evaluator.py: __future__@29, json@31, re@32, dataclasses@33, extract.signals@35, gate@36, gate.requirements@37, validator@38
+code/evaluation/main.py: __future__@8, argparse@10, csv@11, sys@12, collections@13, pathlib@14, evaluator@20, evidence@21
+code/evaluation/test_evaluator.py: json@5, sys@6, unittest@7, pathlib@8, evaluator@14, evidence@15, solver.allocate@16, writer@17, evaluator@154, evaluator@169
+code/evaluation/test_main.py: shutil@7, subprocess@8, sys@9, tempfile@10, unittest@11, pathlib@12, evidence@18, solver.allocate@19, writer@20
+code/evidence/__init__.py: .data@2, .pack@3
+code/evidence/data.py: __future__@6, csv@8, os@9, sqlite3@10, collections@11, pathlib@12, typing@13
+code/evidence/pack.py: __future__@11, collections@13, typing@14, .data@16
+code/evidence/test_evidence.py: os@5, sqlite3@6, sys@7, tempfile@8, unittest@9, pathlib@10, evidence@14, evidence.data@15
+code/extract/__init__.py: .extractor@2, .signals@3
+code/extract/extractor.py: __future__@21, json@23, re@24, time@25, dataclasses@26, typing@27, .signals@29
+code/extract/signals.py: __future__@16, re@18
+code/extract/test_extract.py: json@5, os@6, sys@7, tempfile@8, unittest@9, pathlib@10, types@11, unittest@12, extract@17, providers@18, providers.test_providers@19, extract.extractor@142, csv@201
+code/gate/__init__.py: .creative@2
+code/gate/creative.py: __future__@13, json@15, re@16, dataclasses@17, typing@18, providers@127
+code/gate/guard.py: __future__@8, collections@10, typing@11, .creative@13, .requirements@14, providers@39
+code/gate/requirements.py: __future__@7, re@9
+code/gate/test_gate.py: json@5, os@6, sys@7, tempfile@8, unittest@9, pathlib@10, types@11, unittest@12, gate@17, providers@18, providers.test_providers@19
+code/gate/test_guard.py: os@5, subprocess@6, sys@7, tempfile@8, unittest@9, pathlib@10, gate.guard@16
+code/main.py: __future__@12, argparse@14, csv@15, sys@16, pathlib@17, gate.guard@22
+code/planner/__init__.py: .context@2, .planner@3
+code/planner/context.py: __future__@15, re@17, functools@18, pathlib@19, typing@20, evidence.pack@22
+code/planner/planner.py: __future__@21, hashlib@23, json@24, re@25, dataclasses@26, typing@27, providers.base@29, solver.flags@30, .context@32
+code/planner/test_planner.py: json@6, sys@7, unittest@8, pathlib@9, types@10, evidence@15, planner@16, solver.allocate@17, writer@18, planner.planner@162
+code/providers/__init__.py: .base@2, .envconfig@6, .groq_provider@7, .openai_provider@8
+code/providers/base.py: __future__@7, base64@9, hashlib@10, json@11, os@12, random@13, re@14, time@15, abc@16, dataclasses@17, datetime@18, pathlib@19, typing@20, .envconfig@22, openai@418
+code/providers/budget.py: __future__@9, json@11, time@12, datetime@13, pathlib@14, typing@15
+code/providers/envconfig.py: __future__@11, os@13, pathlib@14, typing@15
+code/providers/groq_provider.py: .base@7
+code/providers/openai_provider.py: .base@6
+code/providers/test_budget.py: json@5, sys@6, tempfile@7, unittest@8, pathlib@9, providers.budget@13
+code/providers/test_envconfig.py: json@7, os@8, sys@9, tempfile@10, unittest@11, pathlib@12, unittest@13, providers@17
+code/providers/test_pacing.py: os@5, sys@6, unittest@7, pathlib@8, unittest@9, providers@13, providers.budget@14, providers.test_providers@15, planner@112, evidence@117, planner@118, solver.allocate@119, writer@120
+code/providers/test_providers.py: json@6, os@7, sys@8, tempfile@9, unittest@10, pathlib@11, types@12, unittest@13, providers@17
+code/providers/test_reasoning_effort.py: json@6, os@7, sys@8, unittest@9, pathlib@10, types@11, unittest@12, providers@16, providers.base@17, providers.test_providers@18
+code/providers/test_redact_org.py: json@6, os@7, re@8, sys@9, unittest@10, pathlib@11, types@12, unittest@13, providers@17, providers.base@18, providers.test_providers@19, evidence@61, planner@62, solver.allocate@63, writer@64
+code/solver/__init__.py: .flags@2, .milp@3
+code/solver/allocate.py: __future__@15, math@17, re@18, typing@19, numpy@21, scipy.optimize@22, .milp@24, .textcaps@25
+code/solver/flags.py: __future__@7, typing@9
+code/solver/milp.py: __future__@20, math@22, re@23, collections@24, typing@25, numpy@27, scipy.optimize@28
+code/solver/rationale.py: __future__@6, typing@8, .flags@10
+code/solver/test_milp.py: math@5, sys@6, unittest@7, pathlib@8, solver.milp@12, solver.textcaps@13
+code/solver/test_rationale.py: sys@2, unittest@3, pathlib@4, solver@8, solver.rationale@9
+code/solver/textcaps.py: __future__@11, re@13, dataclasses@14, typing@15
+code/validator/__init__.py: .checks@2
+code/validator/checks.py: __future__@8, json@10, math@11, re@12, dataclasses@13, pathlib@14, typing@15, solver.textcaps@209
+code/validator/test_validator.py: copy@6, json@7, sys@8, unittest@9, pathlib@10, evidence@15, solver.allocate@16, validator@17, writer@18
+code/writer/__init__.py: .csvfile@2, .format@3
+code/writer/csvfile.py: __future__@10, csv@12, os@13, tempfile@14, pathlib@15, typing@16, gate.guard@41
+code/writer/format.py: __future__@16, json@18, typing@19, solver.rationale@21
+code/writer/test_nullzero.py: sys@6, unittest@7, pathlib@8, types@9, writer.format@13, solver.allocate@60
+code/writer/test_writer.py: csv@6, json@7, sys@8, tempfile@9, unittest@10, pathlib@11, unittest@12, writer@17
+SUMMARY 1.2 any file imports the anthropic package: False
+
+== 1.3 Network-related lines in code/ (client libs, URLs, base_url)
+code/cache/llm/015413e864856fab21fbca8f5b478205d9d675ce3c4ab214f2e1d04b8f514846.json:2: hosts=- | "provider": "groq",
+code/cache/llm/015413e864856fab21fbca8f5b478205d9d675ce3c4ab214f2e1d04b8f514846.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/015413e864856fab21fbca8f5b478205d9d675ce3c4ab214f2e1d04b8f514846.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/02459da7bd5400b07e54937e36de2ba13da76c524f99dffd9b62033421c222c8.json:2: hosts=- | "provider": "groq",
+code/cache/llm/02459da7bd5400b07e54937e36de2ba13da76c524f99dffd9b62033421c222c8.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/02459da7bd5400b07e54937e36de2ba13da76c524f99dffd9b62033421c222c8.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/03e90b1282fef1e25ebe1db2ea57355c29683249b9f1f5cdbb308e380dafb247.json:2: hosts=- | "provider": "groq",
+code/cache/llm/03e90b1282fef1e25ebe1db2ea57355c29683249b9f1f5cdbb308e380dafb247.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/03e90b1282fef1e25ebe1db2ea57355c29683249b9f1f5cdbb308e380dafb247.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/048a251ea5ce26f818adfabb009e3dde93463969c6e116920a40cb007ab61da5.json:2: hosts=- | "provider": "groq",
+code/cache/llm/048a251ea5ce26f818adfabb009e3dde93463969c6e116920a40cb007ab61da5.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/048a251ea5ce26f818adfabb009e3dde93463969c6e116920a40cb007ab61da5.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/05a3451ddb436950cd0ed12fdfd33fa5d7fef29ce4a0359eeac2a8daea361c78.json:2: hosts=- | "provider": "groq",
+code/cache/llm/05a3451ddb436950cd0ed12fdfd33fa5d7fef29ce4a0359eeac2a8daea361c78.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/05a3451ddb436950cd0ed12fdfd33fa5d7fef29ce4a0359eeac2a8daea361c78.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/0c7544a1fcc3b4a64a89be8593f93484fe6e6489aca1dc82c1473f4df048fdc5.json:2: hosts=- | "provider": "groq",
+code/cache/llm/0c7544a1fcc3b4a64a89be8593f93484fe6e6489aca1dc82c1473f4df048fdc5.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/0c7544a1fcc3b4a64a89be8593f93484fe6e6489aca1dc82c1473f4df048fdc5.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/0fb614cfe31a601573b6f9c06384511401bffaa57f518b2d7ada2d49c922c251.json:2: hosts=- | "provider": "groq",
+code/cache/llm/0fb614cfe31a601573b6f9c06384511401bffaa57f518b2d7ada2d49c922c251.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/0fb614cfe31a601573b6f9c06384511401bffaa57f518b2d7ada2d49c922c251.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/17c40fe71ac4774605705a414c4a214710dcb8dc20e8f0ff8d71345c148ed022.json:2: hosts=- | "provider": "groq",
+code/cache/llm/17c40fe71ac4774605705a414c4a214710dcb8dc20e8f0ff8d71345c148ed022.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/17c40fe71ac4774605705a414c4a214710dcb8dc20e8f0ff8d71345c148ed022.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/1b3e0dc1764ff517b9c2854417dab2b0e1099fdfafe0b9e0332ac45ec7bdc5f3.json:2: hosts=- | "provider": "groq",
+code/cache/llm/1b3e0dc1764ff517b9c2854417dab2b0e1099fdfafe0b9e0332ac45ec7bdc5f3.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/1b3e0dc1764ff517b9c2854417dab2b0e1099fdfafe0b9e0332ac45ec7bdc5f3.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/1c94a06b32232a181986a20c1caa29d00f4f0c652274e3e0a3554c2443135407.json:2: hosts=- | "provider": "groq",
+code/cache/llm/1c94a06b32232a181986a20c1caa29d00f4f0c652274e3e0a3554c2443135407.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/1c94a06b32232a181986a20c1caa29d00f4f0c652274e3e0a3554c2443135407.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/22d4b88b27b0734bd8faf2367dad9080657e3e50989984465ffd8e8a5752e438.json:2: hosts=- | "provider": "groq",
+code/cache/llm/22d4b88b27b0734bd8faf2367dad9080657e3e50989984465ffd8e8a5752e438.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/22d4b88b27b0734bd8faf2367dad9080657e3e50989984465ffd8e8a5752e438.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/2f0cfb4aa148885633970a3a513c2c3e8b795de1c0bf39b6df13c33458a1c288.json:2: hosts=- | "provider": "groq",
+code/cache/llm/2f0cfb4aa148885633970a3a513c2c3e8b795de1c0bf39b6df13c33458a1c288.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/2f0cfb4aa148885633970a3a513c2c3e8b795de1c0bf39b6df13c33458a1c288.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/30ad64b559318799ce896683c20578d73f96369cd87fc7a961fcbcdc25b23866.json:2: hosts=- | "provider": "groq",
+code/cache/llm/30ad64b559318799ce896683c20578d73f96369cd87fc7a961fcbcdc25b23866.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/30ad64b559318799ce896683c20578d73f96369cd87fc7a961fcbcdc25b23866.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/32b3dc8ddeafe7336e3fbc4c0bfdb4b69d031feb074bce2bf47aa6db47576198.json:2: hosts=- | "provider": "groq",
+code/cache/llm/32b3dc8ddeafe7336e3fbc4c0bfdb4b69d031feb074bce2bf47aa6db47576198.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/32b3dc8ddeafe7336e3fbc4c0bfdb4b69d031feb074bce2bf47aa6db47576198.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/32bf6d83ed00920b48f2ddad6a8bbdbda7f1222ac06666c21bbc8fc2d7cf0370.json:2: hosts=- | "provider": "groq",
+code/cache/llm/32bf6d83ed00920b48f2ddad6a8bbdbda7f1222ac06666c21bbc8fc2d7cf0370.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/32bf6d83ed00920b48f2ddad6a8bbdbda7f1222ac06666c21bbc8fc2d7cf0370.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/3455dc2f105f00e3f1e2457e43f13f530f3db1a7f2f6b9bdf1eee5d02bacbac0.json:2: hosts=- | "provider": "groq",
+code/cache/llm/3455dc2f105f00e3f1e2457e43f13f530f3db1a7f2f6b9bdf1eee5d02bacbac0.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/3455dc2f105f00e3f1e2457e43f13f530f3db1a7f2f6b9bdf1eee5d02bacbac0.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/34ab00332fb50b64095a3d221fd28029db7bffb27991662679a0ab1ff2bb4e54.json:2: hosts=- | "provider": "groq",
+code/cache/llm/34ab00332fb50b64095a3d221fd28029db7bffb27991662679a0ab1ff2bb4e54.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/34ab00332fb50b64095a3d221fd28029db7bffb27991662679a0ab1ff2bb4e54.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/35448a6446554388e41f82e69ab0c6afb890c11fba40d93cb0c420f7b1c42b06.json:2: hosts=- | "provider": "groq",
+code/cache/llm/35448a6446554388e41f82e69ab0c6afb890c11fba40d93cb0c420f7b1c42b06.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/35448a6446554388e41f82e69ab0c6afb890c11fba40d93cb0c420f7b1c42b06.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/35be892a21a9013dc0f02ef76243e41d6f6a7da975c020449aa058d0988cd967.json:2: hosts=- | "provider": "groq",
+code/cache/llm/35be892a21a9013dc0f02ef76243e41d6f6a7da975c020449aa058d0988cd967.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/35be892a21a9013dc0f02ef76243e41d6f6a7da975c020449aa058d0988cd967.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/3caa015f9cba1575511e7c386ebd7461ba090d001b36b536bb61b729d3eece3b.json:2: hosts=- | "provider": "groq",
+code/cache/llm/3caa015f9cba1575511e7c386ebd7461ba090d001b36b536bb61b729d3eece3b.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/3caa015f9cba1575511e7c386ebd7461ba090d001b36b536bb61b729d3eece3b.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/3e66a4dfd910ee7083be51f49f839000533ae4d8c632ac19204ae2f5d15763c3.json:2: hosts=- | "provider": "groq",
+code/cache/llm/3e66a4dfd910ee7083be51f49f839000533ae4d8c632ac19204ae2f5d15763c3.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/3e66a4dfd910ee7083be51f49f839000533ae4d8c632ac19204ae2f5d15763c3.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/3f4f56371e95c9fc14540e1fb238ea7488a0c41c1f2e38f2503ee7e09db57d44.json:2: hosts=- | "provider": "groq",
+code/cache/llm/3f4f56371e95c9fc14540e1fb238ea7488a0c41c1f2e38f2503ee7e09db57d44.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/3f4f56371e95c9fc14540e1fb238ea7488a0c41c1f2e38f2503ee7e09db57d44.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/40dedcd1a3e0f1ef00881dfb100387f23bf83d315fe5dd7bdc7f53f22a44483d.json:2: hosts=- | "provider": "groq",
+code/cache/llm/40dedcd1a3e0f1ef00881dfb100387f23bf83d315fe5dd7bdc7f53f22a44483d.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/40dedcd1a3e0f1ef00881dfb100387f23bf83d315fe5dd7bdc7f53f22a44483d.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/47c1fcbef75f1fa571854ac7909c940626e0349e74b4d472a8550e9bf1d556f6.json:2: hosts=- | "provider": "groq",
+code/cache/llm/47c1fcbef75f1fa571854ac7909c940626e0349e74b4d472a8550e9bf1d556f6.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/47c1fcbef75f1fa571854ac7909c940626e0349e74b4d472a8550e9bf1d556f6.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/4f1fd0648ff187d8f74f872a35e958dab9dd595f5ca8d8779a5033d7d44745f3.json:2: hosts=- | "provider": "groq",
+code/cache/llm/4f1fd0648ff187d8f74f872a35e958dab9dd595f5ca8d8779a5033d7d44745f3.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/4f1fd0648ff187d8f74f872a35e958dab9dd595f5ca8d8779a5033d7d44745f3.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/51f56ad09e14ddca640c9ace2093eeaba772ca47c69ea7443de68e6872c0cc0d.json:2: hosts=- | "provider": "groq",
+code/cache/llm/51f56ad09e14ddca640c9ace2093eeaba772ca47c69ea7443de68e6872c0cc0d.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/51f56ad09e14ddca640c9ace2093eeaba772ca47c69ea7443de68e6872c0cc0d.json:4: hosts=- | "text": "{\n  \"creative_recommendations\": [],\n  \"comparisons\": [],\n  \"evidence_refs\": [\n    {\n      \"source_id\": \"row_ad_03_sco
+code/cache/llm/51f56ad09e14ddca640c9ace2093eeaba772ca47c69ea7443de68e6872c0cc0d.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/538352b624744b4b791153d6511e02d9ff7d83a057b01c117c7772c645417bbe.json:2: hosts=- | "provider": "groq",
+code/cache/llm/538352b624744b4b791153d6511e02d9ff7d83a057b01c117c7772c645417bbe.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/538352b624744b4b791153d6511e02d9ff7d83a057b01c117c7772c645417bbe.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/55045f40ff1453d28f2cc3f7bc9f8ffed337bd0c7fd3ef257db86a1a646edc7c.json:2: hosts=- | "provider": "groq",
+code/cache/llm/55045f40ff1453d28f2cc3f7bc9f8ffed337bd0c7fd3ef257db86a1a646edc7c.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/55045f40ff1453d28f2cc3f7bc9f8ffed337bd0c7fd3ef257db86a1a646edc7c.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/572ea729e0501176553cf60e5b386ab4aab05f10cd208514d67a35bee7d5985e.json:2: hosts=- | "provider": "groq",
+code/cache/llm/572ea729e0501176553cf60e5b386ab4aab05f10cd208514d67a35bee7d5985e.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/572ea729e0501176553cf60e5b386ab4aab05f10cd208514d67a35bee7d5985e.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/59f78277d7a9e84df48b33f56a65cc687a3f1068010b652eb4ef824bfab11ef3.json:2: hosts=- | "provider": "groq",
+code/cache/llm/59f78277d7a9e84df48b33f56a65cc687a3f1068010b652eb4ef824bfab11ef3.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/59f78277d7a9e84df48b33f56a65cc687a3f1068010b652eb4ef824bfab11ef3.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/5e7c21ab9808bdc79a6b32528f2cbb560ff2955cd1a7f71bc8db7720127a901b.json:2: hosts=- | "provider": "groq",
+code/cache/llm/5e7c21ab9808bdc79a6b32528f2cbb560ff2955cd1a7f71bc8db7720127a901b.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/5e7c21ab9808bdc79a6b32528f2cbb560ff2955cd1a7f71bc8db7720127a901b.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/64702cd469f79e913fc0aeb6a6c30ce57d2c9c442305e5cd799ca135f9654c3f.json:2: hosts=- | "provider": "groq",
+code/cache/llm/64702cd469f79e913fc0aeb6a6c30ce57d2c9c442305e5cd799ca135f9654c3f.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/64702cd469f79e913fc0aeb6a6c30ce57d2c9c442305e5cd799ca135f9654c3f.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/657624b7db2236687125be43e15dc21e58112369c1f5d98aa67c8e01e2ceabef.json:2: hosts=- | "provider": "groq",
+code/cache/llm/657624b7db2236687125be43e15dc21e58112369c1f5d98aa67c8e01e2ceabef.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/657624b7db2236687125be43e15dc21e58112369c1f5d98aa67c8e01e2ceabef.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/67c3a195aa12ea89ee5b340aae524c71fe2d6fd048e014ff9145ceddda55b05d.json:2: hosts=- | "provider": "groq",
+code/cache/llm/67c3a195aa12ea89ee5b340aae524c71fe2d6fd048e014ff9145ceddda55b05d.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/67c3a195aa12ea89ee5b340aae524c71fe2d6fd048e014ff9145ceddda55b05d.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/6a6f91114373ac2af7c3f555c2b86ff76c464d8ee53061a42b3b9287af783b86.json:2: hosts=- | "provider": "groq",
+code/cache/llm/6a6f91114373ac2af7c3f555c2b86ff76c464d8ee53061a42b3b9287af783b86.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/6a6f91114373ac2af7c3f555c2b86ff76c464d8ee53061a42b3b9287af783b86.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/6bb5bc96c8415f431e45363d6eba9b57c63cd97578983c3ccd42d87470a8b0bc.json:2: hosts=- | "provider": "groq",
+code/cache/llm/6bb5bc96c8415f431e45363d6eba9b57c63cd97578983c3ccd42d87470a8b0bc.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/6bb5bc96c8415f431e45363d6eba9b57c63cd97578983c3ccd42d87470a8b0bc.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/6c0d06a9cf7471830eb6c1d216c476584d3187665a4606607b60851837ac90a2.json:2: hosts=- | "provider": "groq",
+code/cache/llm/6c0d06a9cf7471830eb6c1d216c476584d3187665a4606607b60851837ac90a2.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/6c0d06a9cf7471830eb6c1d216c476584d3187665a4606607b60851837ac90a2.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/6c7f35c0261b18e8a5c9bf6e7d843d4a8283e7849bc0c5f2905278502da22bb3.json:2: hosts=- | "provider": "groq",
+code/cache/llm/6c7f35c0261b18e8a5c9bf6e7d843d4a8283e7849bc0c5f2905278502da22bb3.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/6c7f35c0261b18e8a5c9bf6e7d843d4a8283e7849bc0c5f2905278502da22bb3.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/6ed2384ab208250da807ebb0fb6480d6d0f277857fa4a374076c8e623403d8b0.json:2: hosts=- | "provider": "groq",
+code/cache/llm/6ed2384ab208250da807ebb0fb6480d6d0f277857fa4a374076c8e623403d8b0.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/6ed2384ab208250da807ebb0fb6480d6d0f277857fa4a374076c8e623403d8b0.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/6f41f9c261d149f9ba920f0791017454c93f242370cb0278b92ee427cb278bd2.json:2: hosts=- | "provider": "groq",
+code/cache/llm/6f41f9c261d149f9ba920f0791017454c93f242370cb0278b92ee427cb278bd2.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/6f41f9c261d149f9ba920f0791017454c93f242370cb0278b92ee427cb278bd2.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/712a38e574d38729bd0fe497cb437aab912887240a39f32d015f748ae6e69bbb.json:2: hosts=- | "provider": "groq",
+code/cache/llm/712a38e574d38729bd0fe497cb437aab912887240a39f32d015f748ae6e69bbb.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/712a38e574d38729bd0fe497cb437aab912887240a39f32d015f748ae6e69bbb.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/72c9becb217df9753884e5430a6502c07a1c0e9276d7e203707572024f7b50a1.json:2: hosts=- | "provider": "groq",
+code/cache/llm/72c9becb217df9753884e5430a6502c07a1c0e9276d7e203707572024f7b50a1.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/72c9becb217df9753884e5430a6502c07a1c0e9276d7e203707572024f7b50a1.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/7b24e2672fbb05a4ce0239610d6dacf84faa20f6a5c85ed0a65a4dca2d8057f1.json:2: hosts=- | "provider": "groq",
+code/cache/llm/7b24e2672fbb05a4ce0239610d6dacf84faa20f6a5c85ed0a65a4dca2d8057f1.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/7b24e2672fbb05a4ce0239610d6dacf84faa20f6a5c85ed0a65a4dca2d8057f1.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/7bcbda57c24b1303432ed477b97ded41dfdd7b211a8b4dbc16c437432a7f8e81.json:2: hosts=- | "provider": "groq",
+code/cache/llm/7bcbda57c24b1303432ed477b97ded41dfdd7b211a8b4dbc16c437432a7f8e81.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/7bcbda57c24b1303432ed477b97ded41dfdd7b211a8b4dbc16c437432a7f8e81.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/7c8a97b68fc4b8df49256998a04ac66c9c9bcbdeb08b87a34ae8983d913600ce.json:2: hosts=- | "provider": "groq",
+code/cache/llm/7c8a97b68fc4b8df49256998a04ac66c9c9bcbdeb08b87a34ae8983d913600ce.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/7c8a97b68fc4b8df49256998a04ac66c9c9bcbdeb08b87a34ae8983d913600ce.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/7ddec418cec7a8a5d897bde11084e6e8603db7dc71d0749186b5e35446a85b0b.json:2: hosts=- | "provider": "groq",
+code/cache/llm/7ddec418cec7a8a5d897bde11084e6e8603db7dc71d0749186b5e35446a85b0b.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/7ddec418cec7a8a5d897bde11084e6e8603db7dc71d0749186b5e35446a85b0b.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/81dac4f3b1cd5057ce56a05ea36877019dfa129c65ed30381799b223a4dadd5f.json:2: hosts=- | "provider": "groq",
+code/cache/llm/81dac4f3b1cd5057ce56a05ea36877019dfa129c65ed30381799b223a4dadd5f.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/81dac4f3b1cd5057ce56a05ea36877019dfa129c65ed30381799b223a4dadd5f.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/84cff4e66239c227276bfc463ce49488223f3ea3c291d8a9664c82335e9d3bee.json:2: hosts=- | "provider": "groq",
+code/cache/llm/84cff4e66239c227276bfc463ce49488223f3ea3c291d8a9664c82335e9d3bee.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/84cff4e66239c227276bfc463ce49488223f3ea3c291d8a9664c82335e9d3bee.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/852db72f70120a73880c2f48746d09862209fedbc771a88e8b5548419ac77375.json:2: hosts=- | "provider": "groq",
+code/cache/llm/852db72f70120a73880c2f48746d09862209fedbc771a88e8b5548419ac77375.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/852db72f70120a73880c2f48746d09862209fedbc771a88e8b5548419ac77375.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/858059e3c30cab3cdffa73da91bc99fd39373f3f8d1149dc68ccd82575649e2c.json:2: hosts=- | "provider": "groq",
+code/cache/llm/858059e3c30cab3cdffa73da91bc99fd39373f3f8d1149dc68ccd82575649e2c.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/858059e3c30cab3cdffa73da91bc99fd39373f3f8d1149dc68ccd82575649e2c.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/86a31a684544c3adc945239ae43f122e112d3738ec245584d6e7e399ae6dbb3b.json:2: hosts=- | "provider": "groq",
+code/cache/llm/86a31a684544c3adc945239ae43f122e112d3738ec245584d6e7e399ae6dbb3b.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/86a31a684544c3adc945239ae43f122e112d3738ec245584d6e7e399ae6dbb3b.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/875cde950d4902f4c4715ac7c31ff59b07ffc7d300d61e492986274e58e68202.json:2: hosts=- | "provider": "groq",
+code/cache/llm/875cde950d4902f4c4715ac7c31ff59b07ffc7d300d61e492986274e58e68202.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/875cde950d4902f4c4715ac7c31ff59b07ffc7d300d61e492986274e58e68202.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/88b45f07d3f45eeb9cebd8c3a0e3e401e25c4db17b89bb01d692215e58ad4fef.json:2: hosts=- | "provider": "groq",
+code/cache/llm/88b45f07d3f45eeb9cebd8c3a0e3e401e25c4db17b89bb01d692215e58ad4fef.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/88b45f07d3f45eeb9cebd8c3a0e3e401e25c4db17b89bb01d692215e58ad4fef.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/89b660bd3e67a22484704ff34cddd14f6413dc384d62df9169eb160ec2571ec1.json:2: hosts=- | "provider": "groq",
+code/cache/llm/89b660bd3e67a22484704ff34cddd14f6413dc384d62df9169eb160ec2571ec1.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/89b660bd3e67a22484704ff34cddd14f6413dc384d62df9169eb160ec2571ec1.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/8c75777f8cb1afeafff9ecfac8f407e2d179e24b23804d0b7663dad512111bac.json:2: hosts=- | "provider": "groq",
+code/cache/llm/8c75777f8cb1afeafff9ecfac8f407e2d179e24b23804d0b7663dad512111bac.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/8c75777f8cb1afeafff9ecfac8f407e2d179e24b23804d0b7663dad512111bac.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/8c7c0bef80bb4d3ba62b0ea8fb8c9c6287f024fa9a482a2b1ce1eb1912e98df4.json:2: hosts=- | "provider": "groq",
+code/cache/llm/8c7c0bef80bb4d3ba62b0ea8fb8c9c6287f024fa9a482a2b1ce1eb1912e98df4.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/8c7c0bef80bb4d3ba62b0ea8fb8c9c6287f024fa9a482a2b1ce1eb1912e98df4.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/8e13673c0304c0533ea39d467f7a80a406a6fd763c5872b03420f879257fa9ff.json:2: hosts=- | "provider": "groq",
+code/cache/llm/8e13673c0304c0533ea39d467f7a80a406a6fd763c5872b03420f879257fa9ff.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/8e13673c0304c0533ea39d467f7a80a406a6fd763c5872b03420f879257fa9ff.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/8e364ba8f1d79067725c883f2f2ce23d41acbb7a6808853fc3d7299e0470c476.json:2: hosts=- | "provider": "groq",
+code/cache/llm/8e364ba8f1d79067725c883f2f2ce23d41acbb7a6808853fc3d7299e0470c476.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/8e364ba8f1d79067725c883f2f2ce23d41acbb7a6808853fc3d7299e0470c476.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/911aa8c9c50191306a29eafd16d7a1d8c52110d416018264f2051af57e1b8a5d.json:2: hosts=- | "provider": "groq",
+code/cache/llm/911aa8c9c50191306a29eafd16d7a1d8c52110d416018264f2051af57e1b8a5d.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/911aa8c9c50191306a29eafd16d7a1d8c52110d416018264f2051af57e1b8a5d.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/94576a5a8acea03d8ab324461e932cd7819b9ff7fd339d2eb0e1d2b9d30b698f.json:2: hosts=- | "provider": "groq",
+code/cache/llm/94576a5a8acea03d8ab324461e932cd7819b9ff7fd339d2eb0e1d2b9d30b698f.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/94576a5a8acea03d8ab324461e932cd7819b9ff7fd339d2eb0e1d2b9d30b698f.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/98450b4408ed9a2419d961787a102309ca6832a60f81819519b9de02a41fb67e.json:2: hosts=- | "provider": "groq",
+code/cache/llm/98450b4408ed9a2419d961787a102309ca6832a60f81819519b9de02a41fb67e.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/98450b4408ed9a2419d961787a102309ca6832a60f81819519b9de02a41fb67e.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/98d44b975a88996f7231fe68299e6b5e3b667eafcdaa0c74fcc51158d0baf0f3.json:2: hosts=- | "provider": "groq",
+code/cache/llm/98d44b975a88996f7231fe68299e6b5e3b667eafcdaa0c74fcc51158d0baf0f3.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/98d44b975a88996f7231fe68299e6b5e3b667eafcdaa0c74fcc51158d0baf0f3.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/9ab2a57da75fd5b6cb6fec1fa3c60bd794af2f284f3ff84afe77e90feb1c3b1d.json:2: hosts=- | "provider": "groq",
+code/cache/llm/9ab2a57da75fd5b6cb6fec1fa3c60bd794af2f284f3ff84afe77e90feb1c3b1d.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/9ab2a57da75fd5b6cb6fec1fa3c60bd794af2f284f3ff84afe77e90feb1c3b1d.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/9b52d1ae399aabb40c702155dae03d20800609caf450b79a8cae9d17487d522e.json:2: hosts=- | "provider": "groq",
+code/cache/llm/9b52d1ae399aabb40c702155dae03d20800609caf450b79a8cae9d17487d522e.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/9b52d1ae399aabb40c702155dae03d20800609caf450b79a8cae9d17487d522e.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/9be0d17a0180741a53ab7183ee2acbb755765c3993280cb9a409e90bd990eee5.json:2: hosts=- | "provider": "groq",
+code/cache/llm/9be0d17a0180741a53ab7183ee2acbb755765c3993280cb9a409e90bd990eee5.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/9be0d17a0180741a53ab7183ee2acbb755765c3993280cb9a409e90bd990eee5.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/9c97d697539fcc7da397e092f148870b96cc265f05afd12d55262e6e62e4e992.json:2: hosts=- | "provider": "groq",
+code/cache/llm/9c97d697539fcc7da397e092f148870b96cc265f05afd12d55262e6e62e4e992.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/9c97d697539fcc7da397e092f148870b96cc265f05afd12d55262e6e62e4e992.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/9e950a4bcd9a19b50617422a73066cbf2fd81c8f3f18ad7abe7c9e02e76ac79b.json:2: hosts=- | "provider": "groq",
+code/cache/llm/9e950a4bcd9a19b50617422a73066cbf2fd81c8f3f18ad7abe7c9e02e76ac79b.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/9e950a4bcd9a19b50617422a73066cbf2fd81c8f3f18ad7abe7c9e02e76ac79b.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/9f3d3a0ebf3d87540ab35839d1937d6ff97cd73481baeed2c6476023396acab2.json:2: hosts=- | "provider": "groq",
+code/cache/llm/9f3d3a0ebf3d87540ab35839d1937d6ff97cd73481baeed2c6476023396acab2.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/9f3d3a0ebf3d87540ab35839d1937d6ff97cd73481baeed2c6476023396acab2.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/9fd341bce5803bee7ef505d83644271f4ba06b15b93447443e7d02be5a8298fb.json:2: hosts=- | "provider": "groq",
+code/cache/llm/9fd341bce5803bee7ef505d83644271f4ba06b15b93447443e7d02be5a8298fb.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/9fd341bce5803bee7ef505d83644271f4ba06b15b93447443e7d02be5a8298fb.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/a1394838c51c49f7be8d2f994dde1c95c03882cfa26d260f5b9d81c2bec50d1b.json:2: hosts=- | "provider": "groq",
+code/cache/llm/a1394838c51c49f7be8d2f994dde1c95c03882cfa26d260f5b9d81c2bec50d1b.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/a1394838c51c49f7be8d2f994dde1c95c03882cfa26d260f5b9d81c2bec50d1b.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/a45e6cebde7824dba47557d992ff2a8eb164f217f13cce60249f78ade31637b5.json:2: hosts=- | "provider": "groq",
+code/cache/llm/a45e6cebde7824dba47557d992ff2a8eb164f217f13cce60249f78ade31637b5.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/a45e6cebde7824dba47557d992ff2a8eb164f217f13cce60249f78ade31637b5.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/a5273f141879e68c460069f1da7bac4c767663c07074f79118afab5c37e9a82f.json:2: hosts=- | "provider": "groq",
+code/cache/llm/a5273f141879e68c460069f1da7bac4c767663c07074f79118afab5c37e9a82f.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/a5273f141879e68c460069f1da7bac4c767663c07074f79118afab5c37e9a82f.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/aae952c1c041d10c6b49f5d7b9f9e420291b05e12872110760405551289d7506.json:2: hosts=- | "provider": "groq",
+code/cache/llm/aae952c1c041d10c6b49f5d7b9f9e420291b05e12872110760405551289d7506.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/aae952c1c041d10c6b49f5d7b9f9e420291b05e12872110760405551289d7506.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/ac145509571ffee25b752da637c4db4a2dce42be4cf1f15174afcc1e7ef037d9.json:2: hosts=- | "provider": "groq",
+code/cache/llm/ac145509571ffee25b752da637c4db4a2dce42be4cf1f15174afcc1e7ef037d9.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/ac145509571ffee25b752da637c4db4a2dce42be4cf1f15174afcc1e7ef037d9.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/b02aeec847c04141a5975eb97b17c5c979657cafbf31231500c53db5cd28f3f3.json:2: hosts=- | "provider": "groq",
+code/cache/llm/b02aeec847c04141a5975eb97b17c5c979657cafbf31231500c53db5cd28f3f3.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/b02aeec847c04141a5975eb97b17c5c979657cafbf31231500c53db5cd28f3f3.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/b1af8abbf65e6fa397d3836d537d4457145cec3722e94c65811606f64262dcf2.json:2: hosts=- | "provider": "groq",
+code/cache/llm/b1af8abbf65e6fa397d3836d537d4457145cec3722e94c65811606f64262dcf2.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/b1af8abbf65e6fa397d3836d537d4457145cec3722e94c65811606f64262dcf2.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/bcb4bcdf4bc56aa8d9894afbdd46fbcde5ce7cdfd5d8e9af5f12319920c83a1f.json:2: hosts=- | "provider": "groq",
+code/cache/llm/bcb4bcdf4bc56aa8d9894afbdd46fbcde5ce7cdfd5d8e9af5f12319920c83a1f.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/bcb4bcdf4bc56aa8d9894afbdd46fbcde5ce7cdfd5d8e9af5f12319920c83a1f.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/bcdc7ece416f8823ef1e2a19161068dedbee34293fe7b05bf95489363c394574.json:2: hosts=- | "provider": "groq",
+code/cache/llm/bcdc7ece416f8823ef1e2a19161068dedbee34293fe7b05bf95489363c394574.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/bcdc7ece416f8823ef1e2a19161068dedbee34293fe7b05bf95489363c394574.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/bf1a35ce678cdccbc6f37a3125c620ed50594b09c8d09ae2718f0d7aced6fa85.json:2: hosts=- | "provider": "groq",
+code/cache/llm/bf1a35ce678cdccbc6f37a3125c620ed50594b09c8d09ae2718f0d7aced6fa85.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/bf1a35ce678cdccbc6f37a3125c620ed50594b09c8d09ae2718f0d7aced6fa85.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/bf1b4f7272daa60a01066596a8a8aa74de8207a9bf0923e225bc25878739fcd0.json:2: hosts=- | "provider": "groq",
+code/cache/llm/bf1b4f7272daa60a01066596a8a8aa74de8207a9bf0923e225bc25878739fcd0.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/bf1b4f7272daa60a01066596a8a8aa74de8207a9bf0923e225bc25878739fcd0.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/c020948444bbf4c8b5c6bab966d064ca09a9d240c3616e852479d2de74b4f378.json:2: hosts=- | "provider": "groq",
+code/cache/llm/c020948444bbf4c8b5c6bab966d064ca09a9d240c3616e852479d2de74b4f378.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/c020948444bbf4c8b5c6bab966d064ca09a9d240c3616e852479d2de74b4f378.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/c21c1bde1297cfed500cd2d8ceae94bc7805742356762b9b7fe91b9a1d72a171.json:2: hosts=- | "provider": "groq",
+code/cache/llm/c21c1bde1297cfed500cd2d8ceae94bc7805742356762b9b7fe91b9a1d72a171.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/c21c1bde1297cfed500cd2d8ceae94bc7805742356762b9b7fe91b9a1d72a171.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/c9c237259d5fdeecffc19795013f311f9d6091a888bf92a165deef400d782e03.json:2: hosts=- | "provider": "groq",
+code/cache/llm/c9c237259d5fdeecffc19795013f311f9d6091a888bf92a165deef400d782e03.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/c9c237259d5fdeecffc19795013f311f9d6091a888bf92a165deef400d782e03.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/cd733021f85f8ed93981dc43a00ee261a5bd21405dc8a05f25ff27119912b1d5.json:2: hosts=- | "provider": "groq",
+code/cache/llm/cd733021f85f8ed93981dc43a00ee261a5bd21405dc8a05f25ff27119912b1d5.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/cd733021f85f8ed93981dc43a00ee261a5bd21405dc8a05f25ff27119912b1d5.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/ce1980577a2c642858d6b1ecde54a2cab604fc39cc58d14daf73b080e971a8b1.json:2: hosts=- | "provider": "groq",
+code/cache/llm/ce1980577a2c642858d6b1ecde54a2cab604fc39cc58d14daf73b080e971a8b1.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/ce1980577a2c642858d6b1ecde54a2cab604fc39cc58d14daf73b080e971a8b1.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/d0c71db355d8b6e12152f1323682b84735b6ff6fc1f96cc4f4145ca457b48122.json:2: hosts=- | "provider": "groq",
+code/cache/llm/d0c71db355d8b6e12152f1323682b84735b6ff6fc1f96cc4f4145ca457b48122.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/d0c71db355d8b6e12152f1323682b84735b6ff6fc1f96cc4f4145ca457b48122.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/d0fb19c5be24d6c92faa4418320bc2dee13bdf3e5394d728ce1451f70b6ecd34.json:2: hosts=- | "provider": "groq",
+code/cache/llm/d0fb19c5be24d6c92faa4418320bc2dee13bdf3e5394d728ce1451f70b6ecd34.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/d0fb19c5be24d6c92faa4418320bc2dee13bdf3e5394d728ce1451f70b6ecd34.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/d15acee7a419a61a80debe894e21ce887879494ae8509a1fd68f8465bda8490e.json:2: hosts=- | "provider": "groq",
+code/cache/llm/d15acee7a419a61a80debe894e21ce887879494ae8509a1fd68f8465bda8490e.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/d15acee7a419a61a80debe894e21ce887879494ae8509a1fd68f8465bda8490e.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/d199ce3296bc84ecdbd4b35a0283c5f6cc49f6b7c7ddc89edd2ff85e94b4429f.json:2: hosts=- | "provider": "groq",
+code/cache/llm/d199ce3296bc84ecdbd4b35a0283c5f6cc49f6b7c7ddc89edd2ff85e94b4429f.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/d199ce3296bc84ecdbd4b35a0283c5f6cc49f6b7c7ddc89edd2ff85e94b4429f.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/d352aef723b3e4bcc4292347533c6c06fd213230591727c87eedf46d35575edb.json:2: hosts=- | "provider": "groq",
+code/cache/llm/d352aef723b3e4bcc4292347533c6c06fd213230591727c87eedf46d35575edb.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/d352aef723b3e4bcc4292347533c6c06fd213230591727c87eedf46d35575edb.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/d515ca469b0249eca125f1c464c3ce5154b69e963dcb0f2e5629f1d192cc1123.json:2: hosts=- | "provider": "groq",
+code/cache/llm/d515ca469b0249eca125f1c464c3ce5154b69e963dcb0f2e5629f1d192cc1123.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/d515ca469b0249eca125f1c464c3ce5154b69e963dcb0f2e5629f1d192cc1123.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/d8a5b7f481fb08a0137c60b6d861850794f99e44036c379da1f4af2a291da91c.json:2: hosts=- | "provider": "groq",
+code/cache/llm/d8a5b7f481fb08a0137c60b6d861850794f99e44036c379da1f4af2a291da91c.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/d8a5b7f481fb08a0137c60b6d861850794f99e44036c379da1f4af2a291da91c.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/db412f5ebd28b5e0bae39cfb1a0f46da756502115ad587a05b32677acf3eff58.json:2: hosts=- | "provider": "groq",
+code/cache/llm/db412f5ebd28b5e0bae39cfb1a0f46da756502115ad587a05b32677acf3eff58.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/db412f5ebd28b5e0bae39cfb1a0f46da756502115ad587a05b32677acf3eff58.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/e476a535a3947529524d482c33c71d8903af7650d6c21d13e629d36fe72d0a38.json:2: hosts=- | "provider": "groq",
+code/cache/llm/e476a535a3947529524d482c33c71d8903af7650d6c21d13e629d36fe72d0a38.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/e476a535a3947529524d482c33c71d8903af7650d6c21d13e629d36fe72d0a38.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/e7c8a99a04ae200f2a076e283409dbdcc912be6e3b48050a3094d2b369490af1.json:2: hosts=- | "provider": "groq",
+code/cache/llm/e7c8a99a04ae200f2a076e283409dbdcc912be6e3b48050a3094d2b369490af1.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/e7c8a99a04ae200f2a076e283409dbdcc912be6e3b48050a3094d2b369490af1.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/eace5b8b9e9e92917abd862610e7d446ec5ca075c30778929539f92beb6e0e9a.json:2: hosts=- | "provider": "groq",
+code/cache/llm/eace5b8b9e9e92917abd862610e7d446ec5ca075c30778929539f92beb6e0e9a.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/eace5b8b9e9e92917abd862610e7d446ec5ca075c30778929539f92beb6e0e9a.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/ed2b5e0dad77d7ed7144574ea00fb25c928803f46d91cae7a367f93d6d22e2de.json:2: hosts=- | "provider": "groq",
+code/cache/llm/ed2b5e0dad77d7ed7144574ea00fb25c928803f46d91cae7a367f93d6d22e2de.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/ed2b5e0dad77d7ed7144574ea00fb25c928803f46d91cae7a367f93d6d22e2de.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/ed561036a14bd7056df52cf2f0d7b58ec0c885d6a70687585a7a9c6d16f17029.json:2: hosts=- | "provider": "groq",
+code/cache/llm/edad4aa3528dbd37f95a11b229d815b92c3bd06dc8cf4fd56e01ef7ba88e7e71.json:2: hosts=- | "provider": "groq",
+code/cache/llm/edad4aa3528dbd37f95a11b229d815b92c3bd06dc8cf4fd56e01ef7ba88e7e71.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/edad4aa3528dbd37f95a11b229d815b92c3bd06dc8cf4fd56e01ef7ba88e7e71.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/edff0bb41e738450ef90fe84092b05e4c1acd8f89e2a25dfde46ad0d2a0f043f.json:2: hosts=- | "provider": "groq",
+code/cache/llm/edff0bb41e738450ef90fe84092b05e4c1acd8f89e2a25dfde46ad0d2a0f043f.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/edff0bb41e738450ef90fe84092b05e4c1acd8f89e2a25dfde46ad0d2a0f043f.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/ef065f7082f7b9309b6042434d84197fe1c022934c8e49bae42ca0abe1b491f1.json:2: hosts=- | "provider": "groq",
+code/cache/llm/ef065f7082f7b9309b6042434d84197fe1c022934c8e49bae42ca0abe1b491f1.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/ef065f7082f7b9309b6042434d84197fe1c022934c8e49bae42ca0abe1b491f1.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/f01b8a3315b71faad5e1ed329468fa0c22d24f5fab5964a3b3745e7dccded4bb.json:2: hosts=- | "provider": "groq",
+code/cache/llm/f01b8a3315b71faad5e1ed329468fa0c22d24f5fab5964a3b3745e7dccded4bb.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/f01b8a3315b71faad5e1ed329468fa0c22d24f5fab5964a3b3745e7dccded4bb.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/f1331c86fd0b889c6e1bb29f76b3017fbde9d8eb605ff1710547f8e8e85b1724.json:2: hosts=- | "provider": "groq",
+code/cache/llm/f1331c86fd0b889c6e1bb29f76b3017fbde9d8eb605ff1710547f8e8e85b1724.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/f1331c86fd0b889c6e1bb29f76b3017fbde9d8eb605ff1710547f8e8e85b1724.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/f255d8d2d9df1d3f4ec8dbe2512afae0c1c22474078cb14523183d931e0c63ea.json:2: hosts=- | "provider": "groq",
+code/cache/llm/f255d8d2d9df1d3f4ec8dbe2512afae0c1c22474078cb14523183d931e0c63ea.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/f255d8d2d9df1d3f4ec8dbe2512afae0c1c22474078cb14523183d931e0c63ea.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/f719e77945b3a5fc58824af632e1ce850866c2d6a39dfb1889c85b6ac2dd950e.json:2: hosts=- | "provider": "groq",
+code/cache/llm/f719e77945b3a5fc58824af632e1ce850866c2d6a39dfb1889c85b6ac2dd950e.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/f719e77945b3a5fc58824af632e1ce850866c2d6a39dfb1889c85b6ac2dd950e.json:4: hosts=- | "text": "{\n  \"creative_recommendations\": [],\n  \"comparisons\": [\n    {\n      \"status\": \"analyzed\",\n      \"comparison_id\": \"co
+code/cache/llm/f719e77945b3a5fc58824af632e1ce850866c2d6a39dfb1889c85b6ac2dd950e.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/f7aa82498bd8f684b8060ce239de927c9397f361cc0992a5d6ec4d7fd967ec0f.json:2: hosts=- | "provider": "groq",
+code/cache/llm/f7aa82498bd8f684b8060ce239de927c9397f361cc0992a5d6ec4d7fd967ec0f.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/f7aa82498bd8f684b8060ce239de927c9397f361cc0992a5d6ec4d7fd967ec0f.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/fb46ccfb46837a34bc76e6c8d8b6b29deaad13493eec51a51570e517495a35a0.json:2: hosts=- | "provider": "groq",
+code/cache/llm/fb46ccfb46837a34bc76e6c8d8b6b29deaad13493eec51a51570e517495a35a0.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/fb46ccfb46837a34bc76e6c8d8b6b29deaad13493eec51a51570e517495a35a0.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/fc8728af59f2f8b30fbe1378774af4276a687aaf1eb0d3efc0d8c74280aabfc8.json:2: hosts=- | "provider": "groq",
+code/cache/llm/fc8728af59f2f8b30fbe1378774af4276a687aaf1eb0d3efc0d8c74280aabfc8.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/fc8728af59f2f8b30fbe1378774af4276a687aaf1eb0d3efc0d8c74280aabfc8.json:9: hosts=- | "model": "openai/gpt-oss-120b"
+code/cache/llm/fd0246845895b8aaa6274c893c5c3eedad841f3a0cd8876950d53be9331ae9c2.json:2: hosts=- | "provider": "groq",
+code/cache/llm/fd0246845895b8aaa6274c893c5c3eedad841f3a0cd8876950d53be9331ae9c2.json:3: hosts=- | "requested_model": "openai/gpt-oss-120b",
+code/cache/llm/fd0246845895b8aaa6274c893c5c3eedad841f3a0cd8876950d53be9331ae9c2.json:10: hosts=- | "model": "openai/gpt-oss-120b"
+code/evaluation/main.py:3: hosts=- | python -B code/evaluation/main.py --draft <output csv> [--requests dataset/marketing_requests.csv] [--out FILE]
+code/evaluation/main.py:29: hosts=- | ap.add_argument("--requests", default=str(CODE.parent / "dataset" / "marketing_requests.csv"))
+code/evaluation/main.py:36: hosts=- | with open(a.requests, encoding="utf-8", newline="") as f:
+code/evaluation/main.py:45: hosts=- | print(f"{row['case_id']:9s} FAIL  case_id not in the requests file")
+code/evaluation/main.py:53: hosts=- | f"FAIL {tot['FAIL']}; requests with no row: {len(missing)}")
+code/evaluation/test_evaluator.py:20: hosts=- | REQ = next(r for r in DS.requests("sample_marketing_requests.csv") if r["case_id"] == "case_02")
+code/evaluation/test_evaluator.py:32: hosts=- | req = next(r for r in DS.requests("sample_marketing_requests.csv") if r["case_id"] == cid)
+code/evaluation/test_evaluator.py:42: hosts=- | req = next(r for r in DS.requests("sample_marketing_requests.csv") if r["case_id"] == "case_13")
+code/evaluation/test_evaluator.py:75: hosts=- | req = next(r for r in DS.requests("marketing_requests.csv") + DS.requests("sample_marketing_requests.csv")
+code/evaluation/test_evaluator.py:155: hosts=- | req = next(r for r in DS.requests("marketing_requests.csv")
+code/evaluation/test_evaluator.py:170: hosts=- | req = next(r for r in DS.requests("marketing_requests.csv")
+code/evaluation/test_main.py:2: hosts=- | copy of the samples (draft rows built by the pipeline, plus a copy of the sample requests file) and checks the
+code/evaluation/test_main.py:30: hosts=- | for r in ds.requests("sample_marketing_requests.csv"):
+code/evaluation/test_main.py:34: hosts=- | cls.reqs = d / "requests.csv"
+code/evaluation/test_main.py:44: hosts=- | "--requests", str(self.reqs), *extra], capture_output=True, text=True, encoding="utf-8")
+code/evidence/data.py:86: hosts=- | def requests(self, name: str = "marketing_requests.csv") -> list:
+code/extract/extractor.py:4: hosts=- | - Runs only when the question fires a directive signal (extract/signals.py); other requests get an empty result
+code/extract/extractor.py:6: hosts=- | - One call per request to the configured Groq text model (GROQ_TEXT_MODEL) through code/providers/, temperature 0,
+code/extract/extractor.py:261: hosts=- | return {"requests": len(rs), "with_signal": sum(1 for r in rs if r.status != "no_signal"),
+code/extract/signals.py:10: hosts=- | - text_cap, scenario_spend, test_design, other_price: added in block 4c after the detector check found requests
+code/gate/creative.py:5: hosts=- | - text requirement -> the configured Groq text model returns pass | fail | unknown plus a verbatim quote
+code/gate/creative.py:125: hosts=- | """Build a Groq-backed gate, or a gate that judges nothing and says why. No call is made here.
+code/gate/creative.py:127: hosts=- | from providers import GroqProvider, default_config  # code/ must be on sys.path; Groq only (D6)
+code/gate/creative.py:135: hosts=- | return cls(skip_reason="gate skipped: no Groq text model (set GROQ_TEXT_MODEL)", max_calls=max_calls)
+code/gate/guard.py:23: hosts=- | def text_or_mixed_requirements(requests: Iterable[Mapping]) -> list:
+code/gate/guard.py:24: hosts=- | """[(case_id, type, phrase)] for every text or mixed requirement in the requests' question text."""
+code/gate/guard.py:26: hosts=- | for r in requests:
+code/gate/guard.py:34: hosts=- | def check_gate_ready(requests: Iterable[Mapping], env: Optional[Mapping] = None, dotenv_path=None) -> dict:
+code/gate/guard.py:44: hosts=- | tm = text_or_mixed_requirements(requests)
+code/gate/guard.py:49: hosts=- | f"STOPPED: GROQ_API_KEY is not set, and {summary['requests_affected']} requests have "
+code/main.py:3: hosts=- | python -B code/main.py [--requests dataset/marketing_requests.csv]
+code/main.py:34: hosts=- | ap.add_argument("--requests", default=str(CODE.parent / "dataset" / "marketing_requests.csv"))
+code/main.py:39: hosts=- | path = Path(a.requests)
+code/main.py:41: hosts=- | print(f"STOPPED: requests file not found: {path}. No output was written.", file=sys.stderr)
+code/main.py:43: hosts=- | requests = load_requests(path)
+code/main.py:45: hosts=- | summary = check_gate_ready(requests, dotenv_path=a.dotenv)
+code/planner/test_planner.py:21: hosts=- | SAMPLES = {r["case_id"]: r for r in DS.requests("sample_marketing_requests.csv")}
+code/providers/__init__.py:10: hosts=- | PROVIDERS = {"groq": GroqProvider, "openai": OpenAIProvider}
+code/providers/base.py:129: hosts=- | docs/checks/token_calibration_20261213T071423Z.txt: Groq reported 2840 input tokens for 11080 bytes (3.9 bytes
+code/providers/base.py:160: hosts=- | """Remove any secret value, anything shaped like a Groq/OpenAI key, and organisation ids (D16)."""
+code/providers/base.py:168: hosts=- | # D18 (block 5d-close): reasoning_effort is documented by Groq only for GPT-OSS 20B and 120B
+code/providers/base.py:169: hosts=- | GPT_OSS_MODELS = frozenset({"openai/gpt-oss-120b", "openai/gpt-oss-20b"})
+code/providers/base.py:336: hosts=- | """Shared logic for any provider that speaks the OpenAI chat-completions API."""
+code/providers/base.py:340: hosts=- | base_url: Optional[str] = None
+code/providers/base.py:416: hosts=- | def _default_client(api_key: str, base_url: Optional[str]):
+code/providers/base.py:418: hosts=- | from openai import OpenAI  # imported lazily so tests and offline checks need no package
+code/providers/base.py:420: hosts=- | raise ProviderError("the 'openai' Python package is not installed (pip install openai)") from e
+code/providers/base.py:422: hosts=- | if base_url:
+code/providers/base.py:423: hosts=- | kwargs["base_url"] = base_url
+code/providers/base.py:424: hosts=- | return OpenAI(**kwargs)
+code/providers/base.py:429: hosts=- | self._client = self._client_factory(key, self.base_url)
+code/providers/envconfig.py:91: hosts=- | """The configured Groq model id for role "text" or "vision" (GROQ_TEXT_MODEL / GROQ_VISION_MODEL), or None
+code/providers/groq_provider.py:1: hosts=- | """Groq adapter (OpenAI-compatible endpoint). Key: GROQ_API_KEY.
+code/providers/groq_provider.py:4: hosts=- | models.json["groq"]. The vision model is usable only when the caller passes vision_confirmed=True after checking
+code/providers/groq_provider.py:11: hosts=- | name = "groq"
+code/providers/groq_provider.py:13: hosts=['api.groq.com'] | base_url = "https://api.groq.com/openai/v1"
+code/providers/models.json:3: hosts=- | "groq": {
+code/providers/models.json:9: hosts=- | "openai": {
+code/providers/openai_provider.py:1: hosts=- | """OpenAI adapter. Key: OPENAI_API_KEY. Base URL: the openai library default.
+code/providers/openai_provider.py:4: hosts=- | and models.json["openai"] holds placeholder entries only.
+code/providers/openai_provider.py:10: hosts=- | name = "openai"
+code/providers/openai_provider.py:12: hosts=- | base_url = None          # use the library default
+code/providers/test_envconfig.py:75: hosts=- | models.write_text(json.dumps({"groq": {"models": [
+code/providers/test_envconfig.py:104: hosts=- | models.write_text(json.dumps({"groq": {"models": [{"name": "m", "roles": ["text"], "placeholder": False}]}}),
+code/providers/test_envconfig.py:126: hosts=- | models.write_text(json.dumps({"groq": {"models": [{"name": "m", "roles": ["text"], "placeholder": False}]}}),
+code/providers/test_pacing.py:122: hosts=- | req = next(r for r in ds.requests("sample_marketing_requests.csv") if r["case_id"] == "case_02")
+code/providers/test_providers.py:23: hosts=- | "groq": {"models": [
+code/providers/test_providers.py:27: hosts=- | "openai": {"models": [{"name": "fake-text", "roles": ["text"], "vision": False, "placeholder": False}]},
+code/providers/test_providers.py:72: hosts=- | def factory(key, base_url):
+code/providers/test_providers.py:74: hosts=- | self.factory_args = (key, base_url)
+code/providers/test_providers.py:82: hosts=- | args = ("groq", "m1", 0, 50, "sys", "user", [b"abc", b"def"])
+code/providers/test_providers.py:100: hosts=- | for i, v in ((0, "openai"), (3, 51), (4, "sys2"), (5, "user2")):
+code/providers/test_providers.py:140: hosts=- | def test_groq_base_url_and_key_from_env(self):
+code/providers/test_providers.py:143: hosts=['api.groq.com'] | self.assertEqual(self.factory_args, (FAKE_KEY, "https://api.groq.com/openai/v1"))
+code/providers/test_providers.py:145: hosts=- | def test_openai_uses_library_default_base_url(self):
+code/providers/test_reasoning_effort.py:20: hosts=- | MODELS = {"groq": {"models": [
+code/providers/test_reasoning_effort.py:21: hosts=- | {"name": "openai/gpt-oss-120b", "roles": ["text"], "vision": False, "placeholder": False},
+code/providers/test_reasoning_effort.py:22: hosts=- | {"name": "openai/gpt-oss-20b", "roles": ["text"], "vision": False, "placeholder": False},
+code/providers/test_reasoning_effort.py:48: hosts=- | for m in ("openai/gpt-oss-120b", "openai/gpt-oss-20b"):
+code/providers/test_reasoning_effort.py:56: hosts=- | kw_off = self.sent(model="openai/gpt-oss-120b")              # GPT-OSS but the caller did not ask (gate, S4)
+code/providers/test_reasoning_effort.py:67: hosts=- | p.complete("s", "u", model="openai/gpt-oss-120b", max_tokens=5, reasoning_effort="xhigh")
+code/providers/test_reasoning_effort.py:69: hosts=- | kw = self.sent(model="openai/gpt-oss-120b", low_reasoning="xhigh")   # any truthy flag still means "low"
+code/providers/test_reasoning_effort.py:73: hosts=- | base = cache_key("groq", "m", 0, 5, "s", "u")
+code/providers/test_reasoning_effort.py:74: hosts=- | self.assertEqual(base, cache_key("groq", "m", 0, 5, "s", "u", extras={}))   # gate and S4 keys unchanged
+code/providers/test_reasoning_effort.py:75: hosts=- | self.assertNotEqual(base, cache_key("groq", "m", 0, 5, "s", "u", extras={"reasoning_effort": "low"}))
+code/providers/test_reasoning_effort.py:83: hosts=- | r = self.make(client=Len()).complete("s", "u", model="openai/gpt-oss-120b", max_tokens=5, low_reasoning=True)
+code/providers/test_redact_org.py:73: hosts=- | req = next(r for r in ds.requests("sample_marketing_requests.csv") if r["case_id"] == "case_02")
+code/solver/allocate.py:11: hosts=- | - "full-budget alternatives" requests: at most one option, net > 0, secondary passes, price <= budget (D2).
+code/validator/test_validator.py:21: hosts=- | SAMPLE = DS.requests("sample_marketing_requests.csv")
+code/validator/test_validator.py:56: hosts=- | req = next(r for r in DS.requests("marketing_requests.csv") if r["case_id"] == "case_82")
+code/writer/csvfile.py:37: hosts=- | requests: Optional[list] = None, allow_final: bool = False, guard_env: Optional[Mapping] = None,
+code/writer/csvfile.py:45: hosts=- | if requests is None:
+code/writer/csvfile.py:46: hosts=- | raise WriteRefused("refusing to write output.csv: the requests are needed to run the creative-gate guard")
+code/writer/csvfile.py:48: hosts=- | check_gate_ready(requests, env=guard_env, dotenv_path=guard_dotenv)
+code/writer/test_writer.py:72: hosts=- | write_rows(FINAL_OUTPUT, [row()], HEADER, requests=[], allow_final=False)
+code/writer/test_writer.py:79: hosts=- | write_rows(FINAL_OUTPUT, [row()], HEADER, requests=[{"case_id": "c", "question": TEXT_Q}],
+SUMMARY 1.3 distinct hosts found: {'api.groq.com': ['code/providers/groq_provider.py:13', 'code/providers/test_providers.py:143']}
+SUMMARY 1.3 host strings outside code/providers/: none
+
+== 1.4 LLM call sites outside code/providers/
+code/extract/extractor.py:238: [OUTSIDE] res = self.provider.complete(SYSTEM, build_user_prompt(req), model=self.model, temperature=0,
+code/gate/creative.py:156: [OUTSIDE] res = self.provider.complete(SYSTEM, build_user_prompt(requirement, req_type, ad.get("ad_copy"), ad.get("cta")),
+code/planner/planner.py:282: [OUTSIDE] res = self.provider.complete(SYSTEM, user_prompt(ctx, feedback), model=self.model, temperature=0,
+code/providers/base.py:418: [providers] from openai import OpenAI  # imported lazily so tests and offline checks need no package
+code/providers/base.py:536: [providers] resp = self._live(lambda: client.chat.completions.create(
+code/providers/test_envconfig.py:112: [providers] p.complete("s", "u", model="m", max_tokens=5)
+code/providers/test_envconfig.py:137: [providers] p.complete("s", "u", model="m", max_tokens=5)
+code/providers/test_pacing.py:73: [providers] r = p.complete("s", "u", model="fake-text", max_tokens=5, stage="planner", case_id="case_x")
+code/providers/test_pacing.py:91: [providers] p.complete("s", "u" * 120, model="fake-text", max_tokens=50)        # estimate 41 + 50 = 91
+code/providers/test_pacing.py:92: [providers] p.complete("s", "v" * 120, model="fake-text", max_tokens=50)        # 91 + 91 > 100: waits ~60 s
+code/providers/test_providers.py:109: [providers] self.make().complete("s", "u", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:117: [providers] self.make(OpenAIProvider).list_models()
+code/providers/test_providers.py:137: [providers] p.complete("s", "u", model=m, max_tokens=5)
+code/providers/test_providers.py:142: [providers] self.make().complete("s", "u", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:147: [providers] self.make(OpenAIProvider).complete("s", "u", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:163: [providers] r1 = p.complete("Reply with one word.", "Say OK", model="fake-text", max_tokens=5, stage="t")
+code/providers/test_providers.py:164: [providers] r2 = p.complete("Reply with one word.", "Say OK", model="fake-text", max_tokens=5, stage="t")
+code/providers/test_providers.py:177: [providers] self.make().complete("SYSTEM-SENTINEL", "USER-SENTINEL", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:189: [providers] r = self.make(client=c).complete("s", "u", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:195: [providers] self.make(client=c).complete("s", "u", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:202: [providers] self.make(client=c).complete("s", f"u{status}", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:208: [providers] p.complete("s", "a", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:209: [providers] p.complete("s", "b", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:210: [providers] p.complete("s", "a", model="fake-text", max_tokens=5)        # cache hit, not a live call
+code/providers/test_providers.py:212: [providers] p.complete("s", "c", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:241: [providers] p.complete("s", "u", model="fake-text", max_tokens=5, stage="t", case_id="case_x")
+code/providers/test_providers.py:254: [providers] self.make(client=c).complete("s", "u", model="fake-text", max_tokens=5)
+code/providers/test_providers.py:262: [providers] p.complete("s", "u", model="fake-text", max_tokens=5)
+code/providers/test_reasoning_effort.py:44: [providers] p.complete("s", "u", max_tokens=5, **call)
+code/providers/test_reasoning_effort.py:67: [providers] p.complete("s", "u", model="openai/gpt-oss-120b", max_tokens=5, reasoning_effort="xhigh")
+code/providers/test_reasoning_effort.py:83: [providers] r = self.make(client=Len()).complete("s", "u", model="openai/gpt-oss-120b", max_tokens=5, low_reasoning=True)
+code/providers/test_redact_org.py:51: [providers] p.complete("s", "u", model="fake-text", max_tokens=5, stage="planner", case_id="case_x")
+SUMMARY 1.4 call sites outside code/providers/: ['code/extract/extractor.py:238', 'code/gate/creative.py:156', 'code/planner/planner.py:282']
+
+== 1.5 Provider rules: file:line
+R-a key read only from the environment, then the repo-root .env (envconfig): code/providers/base.py:410
+R-b error text names the variable only, no key value: missing
+R-c cache key = sha256(provider, model, temperature, max_tokens, prompt, image hashes): code/providers/base.py:203, code/providers/base.py:205
+R-c image hashes in cache key: code/providers/base.py:214
+R-d usage log path (code/traces/usage.jsonl): code/providers/base.py:28, code/providers/base.py:284
+R-e live-call cap in provider: code/providers/base.py:346, code/providers/base.py:356, code/providers/base.py:444, code/providers/base.py:445
+R-e smoke test cap = 5: docs/checks/provider_smoke.py:21
+R-e smoke test passes cap to providers: docs/checks/provider_smoke.py:50, docs/checks/provider_smoke.py:100
+-- UsageLog record fields (to confirm no prompt/response text):
+   code/providers/base.py:276: class UsageLog:
+   code/providers/base.py:277:     """Appends one JSON line per call. Never receives prompt or response text.
+   code/providers/base.py:278:     status: "ok" (live call answered), "failed" (live call sent, no usable response; error_code holds the HTTP
+   code/providers/base.py:279:     status or the exception class), "cache_hit" (answered from the disk cache; not a live call)."""
+   code/providers/base.py:280: 
+   code/providers/base.py:281:     FIELDS = ("timestamp", "provider", "model", "stage", "case_id", "input_tokens",
+   code/providers/base.py:282:               "output_tokens", "latency_s", "cache_hit", "prompt_hash", "status", "error_code", "finish_reason")
+   code/providers/base.py:283: 
+   code/providers/base.py:284:     def __init__(self, path: Union[str, Path] = DEFAULT_USAGE_LOG):
+   code/providers/base.py:285:         self.path = Path(path)
+   code/providers/base.py:286: 
+   code/providers/base.py:287:     def write(self, **fields: Any) -> dict:
+   code/providers/base.py:288:         rec = {k: fields.get(k) for k in self.FIELDS}
+   code/providers/base.py:289:         rec["timestamp"] = rec["timestamp"] or datetime.now(timezone.utc).isoformat(timespec="milliseconds")
+   code/providers/base.py:290:         self.path.parent.mkdir(parents=True, exist_ok=True)
+   code/providers/base.py:291:         with open(self.path, "a", encoding="utf-8", newline="\n") as f:
+   code/providers/base.py:292:             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+   code/providers/base.py:293:         return rec
+   code/providers/base.py:294: 
+   code/providers/base.py:295: 
+   code/providers/base.py:296: # --------------------------------------------------------------------------- retry policy
+   code/providers/base.py:297: def _status_of(exc: BaseException) -> Optional[int]:
+   code/providers/base.py:298:     for attr in ("status_code", "status", "http_status"):
+   code/providers/base.py:299:         v = getattr(exc, attr, None)
+   code/providers/base.py:300:         if isinstance(v, int):
+   code/providers/base.py:301:             return v
+   code/providers/base.py:302:     resp = getattr(exc, "response", None)
+   code/providers/base.py:303:     v = getattr(resp, "status_code", None)
+   code/providers/base.py:304:     return v if isinstance(v, int) else None
+   code/providers/base.py:305: 
+   code/providers/base.py:306: 
+   code/providers/base.py:307: def is_retryable(exc: BaseException) -> bool:
+   code/providers/base.py:308:     status = _status_of(exc)
+   code/providers/base.py:309:     if status in NO_RETRY_STATUS:
+   code/providers/base.py:310:         return False
+   code/providers/base.py:311:     if status in RETRY_STATUS or (status is not None and 500 <= status < 600):
+   code/providers/base.py:312:         return True
+   code/providers/base.py:313:     return type(exc).__name__ in RETRY_CLASS_NAMES
+   code/providers/base.py:314: 
+   code/providers/base.py:315: 
+   code/providers/base.py:316: # --------------------------------------------------------------------------- interface
+-- scan for any key echo in error/log text (f-strings mentioning key):
+   code/providers/base.py:259: return self.dir / f"{key}.json"
+   code/providers/base.py:377: raise ProviderError(f"{var} looks like an API key, not a model id; fix it in .env (value not shown)")
+   code/providers/base.py:467: f"waiting: {redact(exc, key)}", status_code=code,
+   code/providers/base.py:477: f"{self.name}: {type(exc).__name__} after {attempt} attempt(s): {redact(exc, key)}",
+   code/providers/base.py:480: raise ProviderCallError(f"{self.name}: failed: {redact(last, key)}")  # pragma: no cover
+
+== 1.6 Provider/model requirements in SUBMISSION.md and problem_statement.md
+SUBMISSION.md:13: Include the runnable agent, evaluator, and tool code, plus prompts, runtime configuration templates, dependency manifests or lockfiles, and a solution README. Include the scored agent traces and both reports. Use `evaluation/evaluation.md` 
+problem_statement.md:104: - List the model providers and model names used, the number of model calls, and the input and output token counts.
+problem_statement.md:106: - If you use multiple models, include per-model breakdowns and overall totals in the same file.
+SUMMARY 1.6 candidate lines printed: 3 (read each; requirement/forbid judgement is made in the report)
+
+== 1.7 Key-pattern grep over docs/, code/, log.txt, AGENTS.md
+env files not opened (names only): ['.env']
+SUMMARY 1.7 key-pattern matches: 0 (files scanned: 490)
+
+== 1.8 Offline provider unit tests
+
+  failed call -> usage lines: 1; line: {'timestamp': '2026-12-13T09:32:19.211+00:00', 'provider': 'groq', 'model': 'fake-text', 'stage': 't', 'case_id': 'case_x', 'input_tokens': 0, 'output_tokens': 0, 'latency_s': 0.0, 'cache_hit': False, 'prompt_hash': 'fad351ff62590fd0097318b04768995eceb38228a958ba670168f781c76b54ed', 'status': 'failed', 'error_code': 400, 'finish_reason': None}
+  429 then success -> lines: [('failed', 429), ('ok', None)]
+test_live_call_cap_refuses_extra_calls (test_providers.Behaviour.test_live_call_cap_refuses_extra_calls) ... ok
+test_no_retry_on_auth_or_bad_request_and_key_redacted (test_providers.Behaviour.test_no_retry_on_auth_or_bad_request_and_key_redacted) ... ok
+test_retry_on_429_then_success (test_providers.Behaviour.test_retry_on_429_then_success) ... ok
+test_retry_stops_after_4_attempts (test_providers.Behaviour.test_retry_stops_after_4_attempts) ... ok
+test_usage_and_cache_hit (test_providers.Behaviour.test_usage_and_cache_hit) ... ok
+test_usage_log_has_no_prompt_or_response_text (test_providers.Behaviour.test_usage_log_has_no_prompt_or_response_text) ... ok
+test_vision_sends_base64_data_url (test_providers.Behaviour.test_vision_sends_base64_data_url) ... ok
+test_cap_refusal_writes_no_line (test_providers.FailedCallLogging.test_cap_refusal_writes_no_line) ... ok
+test_failed_call_writes_one_failed_line_without_key_or_body (test_providers.FailedCallLogging.test_failed_call_writes_one_failed_line_without_key_or_body) ... ok
+test_retry_writes_one_line_per_attempt (test_providers.FailedCallLogging.test_retry_writes_one_line_per_attempt) ... ok
+test_model_changes_key (test_providers.T1CacheKey.test_model_changes_key) ... ok
+test_one_image_byte_changes_key (test_providers.T1CacheKey.test_one_image_byte_changes_key) ... ok
+test_provider_max_tokens_system_user_change_key (test_providers.T1CacheKey.test_provider_max_tokens_system_user_change_key) ... ok
+test_same_inputs_same_key (test_providers.T1CacheKey.test_same_inputs_same_key) ... ok
+test_temperature_changes_key (test_providers.T1CacheKey.test_temperature_changes_key) ... ok
+test_groq_base_url_and_key_from_env (test_providers.T2Guards.test_groq_base_url_and_key_from_env) ... ok
+test_missing_groq_key_names_variable (test_providers.T2Guards.test_missing_groq_key_names_variable) ... ok
+test_missing_openai_key_names_variable (test_providers.T2Guards.test_missing_openai_key_names_variable) ... ok
+test_non_vision_model_refused_before_any_call (test_providers.T2Guards.test_non_vision_model_refused_before_any_call) ... ok
+test_openai_uses_library_default_base_url (test_providers.T2Guards.test_openai_uses_library_default_base_url) ... ok
+test_unlisted_and_placeholder_models_refused (test_providers.T2Guards.test_unlisted_and_placeholder_models_refused) ... ok
+test_vision_guard_runs_even_without_key (test_providers.T2Guards.test_vision_guard_runs_even_without_key) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.329s
+
+OK
+SUMMARY 1.8 exit code: 0 | tests run: 22 | result: OK

@@ -1,0 +1,62 @@
+[
+ {
+  "case_id": "case_70",
+  "ad": "ad_92",
+  "scope": "scope_351",
+  "funded": 125.0,
+  "history": 79.45,
+  "ratio": 1.57,
+  "sample": false,
+  "flags": [
+   "funded above observed historical spend"
+  ]
+ },
+ {
+  "case_id": "case_74",
+  "ad": "ad_127",
+  "scope": "scope_352",
+  "funded": 160.0,
+  "history": 77.56,
+  "ratio": 2.06,
+  "sample": false,
+  "flags": [
+   "funded above observed historical spend"
+  ]
+ },
+ {
+  "case_id": "case_348",
+  "ad": "ad_33",
+  "scope": "scope_506",
+  "funded": 150.0,
+  "history": 135.61,
+  "ratio": 1.11,
+  "sample": false,
+  "flags": [
+   "funded above observed historical spend"
+  ]
+ },
+ {
+  "case_id": "case_422",
+  "ad": "ad_01",
+  "scope": "scope_547",
+  "funded": 120.0,
+  "history": 83.53,
+  "ratio": 1.44,
+  "sample": false,
+  "flags": [
+   "funded above observed historical spend"
+  ]
+ },
+ {
+  "case_id": "case_634",
+  "ad": "ad_37",
+  "scope": "scope_653",
+  "funded": 155.0,
+  "history": 94.36,
+  "ratio": 1.64,
+  "sample": false,
+  "flags": [
+   "funded above observed historical spend"
+  ]
+ }
+]

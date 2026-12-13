@@ -1,0 +1,333 @@
+{
+ "created": "20261213T053129Z",
+ "summary": {
+  "requests": 8,
+  "with_signal": 8,
+  "ok": 8,
+  "failed": [],
+  "live_calls": 8,
+  "cache_hits": 0,
+  "rejected_values": 1
+ },
+ "results": [
+  {
+   "case_id": "case_36",
+   "signals": [
+    "per_ad_value"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_09",
+      "value_usd": "22",
+      "basis": "per qualifying unit",
+      "quote": "are $22 per qualifying unit for ad_09"
+     },
+     {
+      "ad_id": "ad_11",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "and $25 for ad_11"
+     }
+    ],
+    "effective_date": {
+     "date": "2026-12-15",
+     "quote": "effective on 2026-12-15"
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [
+     {
+      "instruction": "run one more $125 block for Target",
+      "quote": "We can run one more $125 block for Target."
+     }
+    ],
+    "named_records": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 1,
+   "cache_hit": false
+  },
+  {
+   "case_id": "case_44",
+   "signals": [
+    "per_ad_value"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_50",
+      "value_usd": "22",
+      "basis": "per qualifying unit",
+      "quote": "$22 per qualifying unit for ad_50"
+     },
+     {
+      "ad_id": "ad_51",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "$25 for ad_51"
+     }
+    ],
+    "effective_date": {
+     "date": "2026-12-15",
+     "quote": "effective on 2026-12-15"
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [],
+    "named_records": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 1,
+   "cache_hit": false
+  },
+  {
+   "case_id": "case_158",
+   "signals": [
+    "per_ad_value"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_123",
+      "value_usd": "22",
+      "basis": "per qualifying unit",
+      "quote": "$22 per qualifying unit for ad_123"
+     },
+     {
+      "ad_id": "ad_124",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "$25 for ad_124"
+     }
+    ],
+    "effective_date": {
+     "date": "2026-06-16",
+     "quote": "effective on 2026-06-16"
+    },
+    "gates": [
+     {
+      "kind": "condition",
+      "metric": "service limit",
+      "operator": null,
+      "value": null,
+      "quote": "preserving our service limit"
+     },
+     {
+      "kind": "condition",
+      "metric": "paid, fulfilled orders for a featured Coastal Collection product after accounting for returns",
+      "operator": null,
+      "value": null,
+      "quote": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns"
+     }
+    ],
+    "test_prices": [],
+    "ordering": [
+     {
+      "instruction": "Calculate value using the signed contribution per qualifying unit for each product.",
+      "quote": "Calculate value using the signed contribution per qualifying unit for each product."
+     }
+    ],
+    "named_records": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 1,
+   "cache_hit": false
+  },
+  {
+   "case_id": "case_296",
+   "signals": [
+    "per_ad_value"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_123",
+      "value_usd": "18",
+      "basis": "per qualifying unit",
+      "quote": "$18 per qualifying unit for ad_123"
+     },
+     {
+      "ad_id": "ad_124",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "$25 for ad_124"
+     }
+    ],
+    "effective_date": {
+     "date": "2026-06-16",
+     "quote": "effective on 2026-06-16"
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [
+     {
+      "instruction": "run one more $155 block for Bose",
+      "quote": "We can run one more $155 block for Bose"
+     }
+    ],
+    "named_records": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 1,
+   "cache_hit": false
+  },
+  {
+   "case_id": "case_532",
+   "signals": [
+    "per_ad_value"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_09",
+      "value_usd": "18",
+      "basis": "per qualifying unit",
+      "quote": "$18 per qualifying unit for ad_09"
+     },
+     {
+      "ad_id": "ad_11",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "$25 for ad_11"
+     }
+    ],
+    "effective_date": {
+     "date": "2026-12-15",
+     "quote": "effective on 2026-12-15"
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [
+     {
+      "instruction": "calculate value using the signed contribution per qualifying unit for each product",
+      "quote": "Calculate value using the signed contribution per qualifying unit for each product."
+     }
+    ],
+    "named_records": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 1,
+   "cache_hit": false
+  },
+  {
+   "case_id": "case_569",
+   "signals": [
+    "per_ad_value"
+   ],
+   "directives": {
+    "per_ad_values": [
+     {
+      "ad_id": "ad_50",
+      "value_usd": "18",
+      "basis": "per qualifying unit",
+      "quote": "$18 per qualifying unit for ad_50"
+     },
+     {
+      "ad_id": "ad_51",
+      "value_usd": "25",
+      "basis": "per qualifying unit",
+      "quote": "$25 for ad_51"
+     }
+    ],
+    "effective_date": {
+     "date": "2026-12-15",
+     "quote": "effective on 2026-12-15"
+    },
+    "gates": [],
+    "test_prices": [],
+    "ordering": [
+     {
+      "instruction": "calculate value using the signed contribution per qualifying unit for each product",
+      "quote": "Calculate value using the signed contribution per qualifying unit for each product."
+     }
+    ],
+    "named_records": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 1,
+   "cache_hit": false
+  },
+  {
+   "case_id": "case_28",
+   "signals": [
+    "extra_gate"
+   ],
+   "directives": {
+    "per_ad_values": [],
+    "effective_date": null,
+    "gates": [
+     {
+      "kind": "condition",
+      "metric": "paid and fulfilled order",
+      "operator": null,
+      "value": null,
+      "quote": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions."
+     }
+    ],
+    "test_prices": [],
+    "ordering": [
+     {
+      "instruction": "commit to strongest eligible placements",
+      "quote": "Commit only to the strongest eligible placements."
+     }
+    ],
+    "named_records": []
+   },
+   "status": "ok",
+   "rejected": [],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 1,
+   "cache_hit": false
+  },
+  {
+   "case_id": "case_636",
+   "signals": [
+    "test_price"
+   ],
+   "directives": {
+    "per_ad_values": [],
+    "effective_date": null,
+    "gates": [],
+    "test_prices": [],
+    "ordering": [
+     {
+      "instruction": "book the current Copilot ad with mature results up to the Northeast rollout cap",
+      "quote": "First book the current Copilot ad with mature results up to the Northeast rollout cap"
+     }
+    ],
+    "named_records": []
+   },
+   "status": "ok",
+   "rejected": [
+    [
+     "per_ad_values",
+     "value of 'ad_id' is not verbatim in its quote"
+    ]
+   ],
+   "error": "",
+   "attempts": 1,
+   "live_calls": 1,
+   "cache_hit": false
+  }
+ ]
+}

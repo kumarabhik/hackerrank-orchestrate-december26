@@ -1,0 +1,12 @@
+clock (UTC): 2026-12-13T05:46:33Z
+sources: extract_compare_20261213T054544Z.txt, extract_rerun_20261213T054459Z.json, detector_check_20261213T054429Z.txt
+(1) checkable fields on all eight: self-check 4 of 6, samples 5 of 5; mismatches 2 -> NOT met
+      case_44   expected [('ad_50', 22.0), ('ad_51', 25.0)]  extracted []  -> MISMATCH  (status ok, rejected 2)
+      case_158  expected [('ad_123', 22.0), ('ad_124', 25.0)]  extracted [('ad_123', 22.0)]  -> MISMATCH  (status ok, rejected 1)
+(2) failed cases: [] -> met
+(3) rejected values: 3; each explained: True -> met
+      case_44 per_ad_values: quote is not verbatim in the question; cause: the model lower-cased 'The' at the start of both quotes, so neither quote is verbatim
+      case_44 per_ad_values: quote is not verbatim in the question; cause: the model lower-cased 'The' at the start of both quotes, so neither quote is verbatim
+      case_158 per_ad_values: quote is not verbatim in the question; cause: the model's second quote 'are $25 for ad_124' joins words that are not adjacent in the question
+(4) detector misses: 0 -> met
+S4 blocked: 2 mismatches on the self-check (case_44 lost both per-ad values, case_158 lost ad_124) because the model's quotes under prompt v3 are not verbatim; the test-price defect is fixed (case_636 now 25 per arm) and the detector has 0 misses

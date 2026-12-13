@@ -1,0 +1,22 @@
+## [STAMP] Kiro block 5c: creative gate live run, D3 final
+
+User Prompt:
+Block 5c: gate live run on 20 requirements and 40 pairs, at most 40 calls; a pass needs a quote the code can find; print verdicts, demoted keyword passes and 37/37; D3 final if it passes. (summary; no secrets)
+
+Agent Response Summary:
+New script docs/checks/gate_live_run.py runs code/gate on every (request, ad) pair with a creative requirement and re-plans with code/solver/allocate.plan_request (verdict map plus shared caps). Dry run first: 20 requirements (visual 9, mixed 6, text 5), 40 pairs, 22 judgements need the text model. Before the live run the gate's max_tokens was raised from 120 to 1000, because the text model reasons before answering (D9); gate tests 15 of 15. Live run: 22 live calls (cap 40, 3 attempts per call), 0 provider errors, 0 quote rejections; verdicts pass 6, fail 5, unknown 29 (9 mixed passes capped, 18 visual pairs not sent); all 6 passes carry a quote found verbatim by the code; 7 keyword passes demoted; 4 model passes had keyword coverage below 1.00. 17 scored plans change; 15 gated requests now fund nothing because their visual or mixed requirement stays unknown (E74, open, for 5e). Samples 37/37. D3 final.
+
+Actions:
+- Live calls this block: 22 (usage.jsonl 30 -> 52 lines; total live calls 44)
+- Edited code/gate/creative.py (max_tokens 1000; pre-edit copy docs/checks/creative_pre_5c_20261213T064810Z.py.txt)
+- Created docs/checks/gate_live_run.py
+- New outputs (docs/checks): gate_live_run_20261213T064914Z.txt (dry run), gate_tests_output_20261213T064924Z.txt (15 OK), gate_live_run_20261213T064935Z.txt, gate_verdicts_20261213T064935Z.json, api_usage_output_20261213T065056Z.txt (key-pattern matches 0)
+- Edited docs/DECISIONS_v2.md (D3 final), docs/system.md (E74 open), docs/roadmap.md (C2, K2b part 2, K5b, K5c, current step 5d)
+- Protected hashes 147 of 147 match; .env never opened; no output.csv; no commits
+
+Context:
+tool=Kiro CLI
+model=Auto
+Branch: main
+Open: E74, E50, E34, E54, E56, E65, E21, E25.
+Next: Block 5d step 1

@@ -1,0 +1,7 @@
+clock (UTC): 2026-12-13T06:13:56Z; draft: draft_scored_after_20261213T060130Z.csv
+pending source values: 67
+written as null: 67
+written as 0: 0
+written as another value: 0
+eligible row missing from the draft: 0
+PENDING SCAN: PASS

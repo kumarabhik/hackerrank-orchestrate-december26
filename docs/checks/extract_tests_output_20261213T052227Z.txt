@@ -1,0 +1,24 @@
+test_cache_hit_makes_no_second_call (test_extract.Extractor.test_cache_hit_makes_no_second_call) ... ok
+test_cap_refusal_fails_the_case (test_extract.Extractor.test_cap_refusal_fails_the_case) ... ok
+test_invalid_json_fails_without_retry (test_extract.Extractor.test_invalid_json_fails_without_retry) ... ok
+test_no_signal_means_no_call (test_extract.Extractor.test_no_signal_means_no_call) ... ok
+test_non_verbatim_value_rejected_and_counted (test_extract.Extractor.test_non_verbatim_value_rejected_and_counted) ... ok
+test_retries_stop_after_three_and_case_fails (test_extract.Extractor.test_retries_stop_after_three_and_case_fails) ... ok
+test_retry_then_success (test_extract.Extractor.test_retry_then_success) ... ok
+test_signals_fire_only_on_directive_text (test_extract.Extractor.test_signals_fire_only_on_directive_text) ... ok
+test_verbatim_values_accepted (test_extract.Extractor.test_verbatim_values_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.124s
+
+OK
+
+  cache -> client calls=1, second cache_hit=True, live=0
+
+  non-verbatim -> kept 1 per_ad_values, rejected=[('per_ad_values', "value of 'value_usd' is not verbatim in its quote"), ('gates', 'quote is not verbatim in the question')]
+
+  retry limit -> status=failed attempts=4 client calls=4 error='ProviderCallError: groq: FakeStatusError after 1 attempt(s):'
+
+  retry -> status=ok attempts=3 client calls=3 sleeps=[1, 2]
+
+  verbatim -> status=ok per_ad_values=[{'ad_id': 'ad_09', 'value_usd': '22', 'basis': 'per qualifying unit', 'quote': '$22 per qualifying unit for ad_09'}] rejected=[]

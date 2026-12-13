@@ -1,0 +1,15 @@
+......................................
+----------------------------------------------------------------------
+Ran 38 tests in 1.745s
+
+OK
+
+  report: [('GROQ_API_KEY', 'set', '.env'), ('OPENAI_API_KEY', 'not set', 'none'), ('GROQ_TEXT_MODEL', 'not set', 'none'), ('GROQ_VISION_MODEL', 'not set', 'none'), ('OPENAI_MODEL', 'set', '.env'), ('LLM_REQUESTS_PER_MINUTE', 'set', '.env'), ('LLM_DAILY_REQUEST_CAP', 'not set', 'none')]
+
+  missing-key message: GROQ_API_KEY is not set in the process environment or in the .env file at the repository root; set it in one of them and run again (no value is ever shown)
+  unreadable-file message: cannot read bad.env: UnicodeDecodeError
+
+  failed call -> usage lines: 1; line: {'timestamp': '2026-12-13T07:17:04.245+00:00', 'provider': 'groq', 'model': 'fake-text', 'stage': 't', 'case_id': 'case_x', 'input_tokens': 0, 'output_tokens': 0, 'latency_s': 0.0, 'cache_hit': False, 'prompt_hash': 'fad351ff62590fd0097318b04768995eceb38228a958ba670168f781c76b54ed', 'status': 'failed', 'error_code': 400}
+  429 then success -> lines: [('failed', 429), ('ok', None)]
+
+  stored error text: groq: PlantedOrgError after 1 attempt(s): Error code: 400 - Bad request for model in organization `<redacted-org>` service tier on_demand

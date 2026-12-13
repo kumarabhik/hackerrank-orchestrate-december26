@@ -1,0 +1,26 @@
+clock (UTC): 2026-12-12T18:29:45Z
+
+== STEP 2. sha256 of the saved files, compared with the recorded values
+plans_before_fixA.json: sha256 026cc00ce5c370937bca7a69bf0399a8e335a5524ff544eccb858bb06ac7ab5c  modified 2026-12-12T18:10:17Z
+   recorded: 026cc00ce5c370937bca7a69bf0399a8e335a5524ff544eccb858bb06ac7ab5c (plans_fixA_output.txt 'saved ... sha256' line) -> MATCH
+   cases: 500 (unique 500) -> OK
+plans_after_fixA.json: sha256 036af79da4baab38fbd16f4db814619ac2ceb970075a7bb1399583b45c591942  modified 2026-12-12T18:10:18Z
+   recorded: 036af79da4baab38fbd16f4db814619ac2ceb970075a7bb1399583b45c591942 (plans_fixA_output.txt 'saved ... sha256' line) -> MATCH
+   cases: 500 (unique 500) -> OK
+plans_fixA_output.txt: sha256 ff56bbfba946d0f3f5fcfc75f4e08f97db7e051b2c874d79cac3415d14c939bd  modified 2026-12-12T18:10:19Z
+   recorded: none (-) -> no full recorded hash; 8-char prefixes found in log.txt/DECISIONS_v2.md that match: none
+
+== STEP 3. Diff of the two saved JSON files (no solver run)
+same case_id set: True
+  case_54   before: ad_41/scope_336=$89; ad_42/scope_336=$71  unallocated $0 after: ad_41/scope_336=$150  unallocated $10
+  case_63   before: ad_28/scope_345=$83; ad_29/scope_345=$62  unallocated $0 after: ad_28/scope_345=$131  unallocated $14
+  case_197  before: ad_75/scope_417=$69; ad_76/scope_417=$86  unallocated $0 after: ad_76/scope_417=$142  unallocated $13
+  case_247  before: ad_131/scope_451=$53; ad_132/scope_451=$67  unallocated $0 after: ad_132/scope_451=$107  unallocated $13
+  case_307  before: ad_41/scope_480=$75; ad_42/scope_480=$85  unallocated $0 after: ad_42/scope_480=$151  unallocated $9
+  case_308  before: ad_131/scope_482=$65; ad_132/scope_482=$55  unallocated $0 after: ad_131/scope_482=$112  unallocated $8
+  case_440  before: ad_28/scope_556=$65; ad_29/scope_556=$80  unallocated $0 after: ad_29/scope_556=$138  unallocated $7
+  case_477  before: ad_12/scope_568=$73; ad_13/scope_568=$57  unallocated $0 after: ad_12/scope_568=$116  unallocated $14
+  case_520  before: ad_12/scope_596=$60; ad_13/scope_596=$70  unallocated $0 after: ad_13/scope_596=$123  unallocated $7
+  case_586  before: ad_75/scope_638=$82; ad_76/scope_638=$73  unallocated $0 after: ad_75/scope_638=$139  unallocated $16
+differing case_ids: 10 ['case_54', 'case_63', 'case_197', 'case_247', 'case_307', 'case_308', 'case_440', 'case_477', 'case_520', 'case_586']
+matches the expected 10: True

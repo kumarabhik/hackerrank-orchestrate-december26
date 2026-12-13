@@ -1,0 +1,10 @@
+clock (UTC): 2026-12-13T06:00:42Z
+wrote 37 rows to docs/checks/sample_writer_20261213T060042Z.csv
+allocations_json ok: 37
+unallocated_budget_usd ok: 37
+metric rows compared: 270
+metric rows equal on every sample field: 270
+MISMATCHES in solver-producible fields: 0
+row order differs from the sample (ordering is not a content field): 1 ['case_02']
+fields we write that a sample row does not carry (not mismatches): {'secondary.numerator': 266, 'secondary.denominator': 266, 'qualifying_outcomes': 4, 'spend_usd': 4}
+SAMPLE WRITER CHECK: PASS

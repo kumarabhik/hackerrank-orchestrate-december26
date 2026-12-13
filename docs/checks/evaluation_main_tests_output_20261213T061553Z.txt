@@ -1,0 +1,9 @@
+test_1_writes_the_evaluation_file (test_main.EntryPoint.test_1_writes_the_evaluation_file) ... ok
+test_2_refuses_to_overwrite (test_main.EntryPoint.test_2_refuses_to_overwrite) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.351s
+
+OK
+
+  exit=0; TOTAL cases 37: PASS 23, PENDING 14, WARN 0, FAIL 0; requests with no row: 0; file written: True

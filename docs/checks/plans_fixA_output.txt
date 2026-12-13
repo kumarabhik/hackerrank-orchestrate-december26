@@ -1,0 +1,113 @@
+scipy 1.17.1; python 3.11.9; scored=500 sample=37
+
+==============================================================================
+STEP 3. Plans before Fix A (all-or-nothing rows off), saved for all scored requests
+==============================================================================
+code path: docs/checks/decisions.py final_plan -> dec.solve_milp (the code behind decisions_output.txt), run fresh now
+fresh run equals the import-time dec.BASE for all scored requests: True (differing: 0)
+code/solver with the all-or-nothing rows off equals the decisions.py plans: differing 0
+saved 500 plans to docs/checks/plans_before_fixA.json  sha256 026cc00ce5c370937bca7a69bf0399a8e335a5524ff544eccb858bb06ac7ab5c
+
+==============================================================================
+STEP 4. Plans after Fix A (all-or-nothing rows on), saved for all scored requests
+==============================================================================
+saved 500 plans to docs/checks/plans_after_fixA.json  sha256 036af79da4baab38fbd16f4db814619ac2ceb970075a7bb1399583b45c591942
+
+==============================================================================
+STEP 5. Diff of the two files (read back from disk)
+==============================================================================
+case_ids in before: 500; after: 500; same set: True
+  case_54   BEFORE ad_41/scope_336=$89; ad_42/scope_336=$71      unalloc $0   |   AFTER ad_41/scope_336=$150         unalloc $10
+  case_63   BEFORE ad_28/scope_345=$83; ad_29/scope_345=$62      unalloc $0   |   AFTER ad_28/scope_345=$131         unalloc $14
+  case_197  BEFORE ad_75/scope_417=$69; ad_76/scope_417=$86      unalloc $0   |   AFTER ad_76/scope_417=$142         unalloc $13
+  case_247  BEFORE ad_131/scope_451=$53; ad_132/scope_451=$67    unalloc $0   |   AFTER ad_132/scope_451=$107        unalloc $13
+  case_307  BEFORE ad_41/scope_480=$75; ad_42/scope_480=$85      unalloc $0   |   AFTER ad_42/scope_480=$151         unalloc $9
+  case_308  BEFORE ad_131/scope_482=$65; ad_132/scope_482=$55    unalloc $0   |   AFTER ad_131/scope_482=$112        unalloc $8
+  case_440  BEFORE ad_28/scope_556=$65; ad_29/scope_556=$80      unalloc $0   |   AFTER ad_29/scope_556=$138         unalloc $7
+  case_477  BEFORE ad_12/scope_568=$73; ad_13/scope_568=$57      unalloc $0   |   AFTER ad_12/scope_568=$116         unalloc $14
+  case_520  BEFORE ad_12/scope_596=$60; ad_13/scope_596=$70      unalloc $0   |   AFTER ad_13/scope_596=$123         unalloc $7
+  case_586  BEFORE ad_75/scope_638=$82; ad_76/scope_638=$73      unalloc $0   |   AFTER ad_75/scope_638=$139         unalloc $16
+differing case_ids: 10 ['case_54', 'case_63', 'case_197', 'case_247', 'case_307', 'case_308', 'case_440', 'case_477', 'case_520', 'case_586']
+CHECK 5: exactly the 10 expected case_ids differ: OK
+
+==============================================================================
+STEP 6. Synthetic cases for the all-or-nothing constraint
+==============================================================================
+scipy version: 1.17.1
+import path used by the pipeline: `from solver import solve_rows` with code/ on sys.path -> C:/Users/kumar/Downloads/XOXO/hackerrank(2)/hackerrank-orchestrate-december26/code/solver/__init__.py -> C:/Users/kumar/Downloads/XOXO/hackerrank(2)/hackerrank-orchestrate-december26/code/solver/milp.py
+solver call: scipy.optimize.milp from C:/Users/kumar/AppData/Local/Programs/Python/Python311/Lib/site-packages/scipy/optimize
+S1 budget 200, indivisible row fits
+   tests: the full $150 block is taken and the other $50 goes to the ordinary row
+   inputs: budget=200; rows=ad_1/scope_1 w=2.0 indiv=150.0 acap=150.0 scap=inf; ad_2/scope_2 w=1.0 indiv=None acap=100.0 scap=inf
+   expected: [('ad_1', 'scope_1', 150.0), ('ad_2', 'scope_2', 50.0)] unallocated 0.0
+   actual:   [('ad_1', 'scope_1', 150.0), ('ad_2', 'scope_2', 50.0)] unallocated 0.0   OK
+S2 budget 149, indivisible row too big for the budget by $1
+   tests: the best-efficiency row is skipped instead of being booked at $149; $49 stays unallocated
+   inputs: budget=149; rows=ad_1/scope_1 w=2.0 indiv=150.0 acap=150.0 scap=inf; ad_2/scope_2 w=1.0 indiv=None acap=100.0 scap=inf
+   expected: [('ad_2', 'scope_2', 100.0)] unallocated 49.0
+   actual:   [('ad_2', 'scope_2', 100.0)] unallocated 49.0   OK
+S3 budget 150, indivisible row fits the budget exactly
+   tests: exact fit: the row is booked in full and nothing is left for the ordinary row
+   inputs: budget=150; rows=ad_1/scope_1 w=2.0 indiv=150.0 acap=150.0 scap=inf; ad_2/scope_2 w=1.0 indiv=None acap=100.0 scap=inf
+   expected: [('ad_1', 'scope_1', 150.0)] unallocated 0.0
+   actual:   [('ad_1', 'scope_1', 150.0)] unallocated 0.0   OK
+S4 (extra) budget 300, scope cap $100 is below the $150 booking
+   tests: the booking does not fit the scope room, so it is skipped; it is not booked partly
+   inputs: budget=300; rows=ad_1/scope_1 w=2.0 indiv=150.0 acap=150.0 scap=100.0; ad_2/scope_2 w=1.0 indiv=None acap=100.0 scap=inf
+   expected: [('ad_2', 'scope_2', 100.0)] unallocated 200.0
+   actual:   [('ad_2', 'scope_2', 100.0)] unallocated 200.0   OK
+synthetic cases passed: 4 of 4
+
+==============================================================================
+STEP 7. Leftover budget in the 10 changed requests: is there a better plan?
+==============================================================================
+method: exact integer-dollar dynamic programme, independent of the MILP. For each scope it builds best value for every spend 0..budget over that scope's rows (all-or-nothing rows take 0 or their amount; other rows take any whole-dollar amount up to their cap), then combines scopes by a knapsack over the budget. It reports the optimum value, and the largest spend among plans whose value is within 1e-9 of the optimum.
+solver status is printed per request. HiGHS 'status 0' means optimal within its default relative gap (mip_rel_gap = 1e-4); only the dynamic programme below proves exact optimality for these small instances.
+case_54   budget=$160 plan=[('ad_41', 'scope_336', 150.0)] unallocated=$10 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=11.148732; dp optimum=11.148732; max spend among optimal plans=150; unfunded fundable rows (ad, scope, largest booking): [('ad_42', 'scope_336', 71.0)]
+          -> no better plan found
+case_63   budget=$145 plan=[('ad_28', 'scope_345', 131.0)] unallocated=$14 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=15.182538; dp optimum=15.182538; max spend among optimal plans=131; unfunded fundable rows (ad, scope, largest booking): [('ad_29', 'scope_345', 62.0)]
+          -> no better plan found
+case_197  budget=$155 plan=[('ad_76', 'scope_417', 142.0)] unallocated=$13 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=32.824780; dp optimum=32.824780; max spend among optimal plans=142; unfunded fundable rows (ad, scope, largest booking): [('ad_75', 'scope_417', 69.0)]
+          -> no better plan found
+case_247  budget=$120 plan=[('ad_132', 'scope_451', 107.0)] unallocated=$13 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=17.769870; dp optimum=17.769870; max spend among optimal plans=107; unfunded fundable rows (ad, scope, largest booking): [('ad_131', 'scope_451', 53.0)]
+          -> no better plan found
+case_307  budget=$160 plan=[('ad_42', 'scope_480', 151.0)] unallocated=$9 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=18.847816; dp optimum=18.847816; max spend among optimal plans=151; unfunded fundable rows (ad, scope, largest booking): [('ad_41', 'scope_480', 75.0)]
+          -> no better plan found
+case_308  budget=$120 plan=[('ad_131', 'scope_482', 112.0)] unallocated=$8 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=12.699853; dp optimum=12.699853; max spend among optimal plans=112; unfunded fundable rows (ad, scope, largest booking): [('ad_132', 'scope_482', 55.0)]
+          -> no better plan found
+case_440  budget=$145 plan=[('ad_29', 'scope_556', 138.0)] unallocated=$7 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=19.754854; dp optimum=19.754854; max spend among optimal plans=138; unfunded fundable rows (ad, scope, largest booking): [('ad_28', 'scope_556', 65.0)]
+          -> no better plan found
+case_477  budget=$130 plan=[('ad_12', 'scope_568', 116.0)] unallocated=$14 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=18.328841; dp optimum=18.328841; max spend among optimal plans=116; unfunded fundable rows (ad, scope, largest booking): [('ad_13', 'scope_568', 57.0)]
+          -> no better plan found
+case_520  budget=$130 plan=[('ad_13', 'scope_596', 123.0)] unallocated=$7 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=13.796376; dp optimum=13.796376; max spend among optimal plans=123; unfunded fundable rows (ad, scope, largest booking): [('ad_12', 'scope_596', 60.0)]
+          -> no better plan found
+case_586  budget=$155 plan=[('ad_75', 'scope_638', 139.0)] unallocated=$16 solver_status=[(0, 'Optimization terminated successfully'), (0, 'Optimization terminated successfully')]
+          plan value=29.340369; dp optimum=29.340369; max spend among optimal plans=139; unfunded fundable rows (ad, scope, largest booking): [('ad_76', 'scope_638', 73.0)]
+          -> no better plan found
+requests with a better plan: 0 of 10
+
+==============================================================================
+STEP 8. NULL-cap allocation count before and after Fix A (scored requests)
+==============================================================================
+before: 75 allocations in 67 requests
+after:  69 allocations in 67 requests
+  case_63: NULL-cap count 2 -> 1; removed [('ad_28', 'scope_345', 83.0), ('ad_29', 'scope_345', 62.0)]; added [('ad_28', 'scope_345', 131.0)]
+  case_197: NULL-cap count 2 -> 1; removed [('ad_75', 'scope_417', 69.0), ('ad_76', 'scope_417', 86.0)]; added [('ad_76', 'scope_417', 142.0)]
+  case_440: NULL-cap count 2 -> 1; removed [('ad_28', 'scope_556', 65.0), ('ad_29', 'scope_556', 80.0)]; added [('ad_29', 'scope_556', 138.0)]
+  case_477: NULL-cap count 2 -> 1; removed [('ad_12', 'scope_568', 73.0), ('ad_13', 'scope_568', 57.0)]; added [('ad_12', 'scope_568', 116.0)]
+  case_520: NULL-cap count 2 -> 1; removed [('ad_12', 'scope_596', 60.0), ('ad_13', 'scope_596', 70.0)]; added [('ad_13', 'scope_596', 123.0)]
+  case_586: NULL-cap count 2 -> 1; removed [('ad_75', 'scope_638', 82.0), ('ad_76', 'scope_638', 73.0)]; added [('ad_75', 'scope_638', 139.0)]
+removed allocations in total: 12; added: 6; before - after = 6
+difference equals the 6 missing from 75 -> 69: True
+requests with a NULL-cap allocation: before 67, after 67 (the request count stays the same when each changed request keeps at least one NULL-cap allocation)
+
+Done.

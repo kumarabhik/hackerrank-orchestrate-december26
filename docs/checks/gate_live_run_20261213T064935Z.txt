@@ -1,0 +1,78 @@
+clock (UTC): 2026-12-13T06:49:35Z
+requests with a creative requirement: 20 (scored 20, sample 0)
+requirements: 20; by type: {'visual': 9, 'mixed': 6, 'text': 5}
+(request, ad) pairs: 40; (pair, requirement) judgements needing the text model: 22
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+text model live-confirmed (groq_models_20261213T053027Z.txt, groq_live_check_20261213T053027Z.txt): True
+live-call cap for this run: 40; attempts per call: 3
+
+== Verdicts per pair (verdict | keyword coverage | per requirement: type, raw, final, quote found, reason)
+   case_61 ad_64: unknown | kw 0.60 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_61 ad_63: unknown | kw 0.20 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_64 ad_132: unknown | kw 0.50 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_64 ad_131: unknown | kw 0.00 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_132 ad_09: unknown | kw 1.00 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_132 ad_11: unknown | kw 0.00 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_157 ad_97: unknown | kw 0.75 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_157 ad_98: unknown | kw 0.75 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_171 ad_68: unknown | kw 0.75 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_171 ad_67: unknown | kw 0.50 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_242 ad_97: unknown | kw 1.00 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_242 ad_98: fail | kw 0.00 | mixed/fail->fail quote_found=True (model verdict with verified quote)
+   case_257 ad_63: unknown | kw 0.50 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_257 ad_64: unknown | kw 0.50 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_267 ad_47: pass | kw 1.00 | text/pass->pass quote_found=True (model verdict with verified quote)
+   case_267 ad_46: unknown | kw 0.25 | text/unknown->unknown quote_found=False (model verdict)
+   case_276 ad_46: pass | kw 0.80 | text/pass->pass quote_found=True (model verdict with verified quote)
+   case_276 ad_47: pass | kw 0.60 | text/pass->pass quote_found=True (model verdict with verified quote)
+   case_304 ad_124: unknown | kw 1.00 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_304 ad_123: unknown | kw 0.50 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_326 ad_61: pass | kw 1.00 | text/pass->pass quote_found=True (model verdict with verified quote)
+   case_326 ad_58: fail | kw 0.25 | text/fail->fail quote_found=True (model verdict with verified quote)
+   case_407 ad_51: unknown | kw 0.67 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_407 ad_50: unknown | kw 0.00 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_451 ad_50: unknown | kw 0.67 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_451 ad_51: unknown | kw 0.00 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_452 ad_72: unknown | kw 1.00 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_452 ad_71: fail | kw 0.33 | mixed/fail->fail quote_found=True (model verdict with verified quote)
+   case_516 ad_11: unknown | kw 1.00 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_516 ad_09: unknown | kw 0.00 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_572 ad_131: pass | kw 0.75 | text/pass->pass quote_found=True (model verdict with verified quote)
+   case_572 ad_132: unknown | kw 0.00 | text/unknown->unknown quote_found=False (model verdict)
+   case_581 ad_67: unknown | kw 0.50 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_581 ad_68: unknown | kw 0.25 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_595 ad_71: unknown | kw 1.00 | mixed/pass->unknown quote_found=True (mixed requirement: wording supported, visual part unverified)
+   case_595 ad_72: fail | kw 0.33 | mixed/fail->fail quote_found=True (model verdict with verified quote)
+   case_599 ad_58: pass | kw 0.20 | text/pass->pass quote_found=True (model verdict with verified quote)
+   case_599 ad_61: fail | kw 0.20 | text/fail->fail quote_found=True (model verdict with verified quote)
+   case_610 ad_123: unknown | kw 1.00 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+   case_610 ad_124: unknown | kw 0.40 | visual/None->unknown quote_found=False (visual-only requirement; not judged (no vision model))
+
+pairs judged: 40 of 40
+verdicts: {'unknown': 29, 'fail': 5, 'pass': 6}; decisions: {'excluded_for_review': 29, 'excluded': 5, 'eligible': 6}
+live calls: 22 (cap 40); cache hits: 0; rejections: 0 (quote not found 0); mixed passes capped: 9; cap refusals: 0; provider errors: 0
+demoted keyword passes (keyword coverage 1.00, model verdict not pass): 7 [('case_132', 'ad_09'), ('case_242', 'ad_97'), ('case_304', 'ad_124'), ('case_452', 'ad_72'), ('case_516', 'ad_11'), ('case_595', 'ad_71'), ('case_610', 'ad_123')]
+model passes with keyword coverage below 1.00: 4 [('case_276', 'ad_46'), ('case_276', 'ad_47'), ('case_572', 'ad_131'), ('case_599', 'ad_58')]
+verdicts saved: gate_verdicts_20261213T064935Z.json
+
+== Plans with the gate (verdict map) vs gate-free
+scored plans that change: 17
+   case_61: [('ad_63', 'scope_1087', 140.0)] -> [] unallocated 140.0
+   case_64: [('ad_131', 'scope_1089', 120.0)] -> [] unallocated 120.0
+   case_132: [('ad_09', 'scope_1127', 125.0)] -> [] unallocated 125.0
+   case_157: [('ad_97', 'scope_1141', 130.0)] -> [] unallocated 130.0
+   case_171: [('ad_67', 'scope_1151', 145.0)] -> [] unallocated 145.0
+   case_242: [('ad_97', 'scope_1188', 130.0)] -> [] unallocated 130.0
+   case_257: [('ad_63', 'scope_1192', 140.0)] -> [] unallocated 140.0
+   case_267: [('ad_46', 'scope_1194', 120.0)] -> [('ad_47', 'scope_1194', 120.0)] unallocated 0.0
+   case_304: [('ad_123', 'scope_1227', 155.0)] -> [] unallocated 155.0
+   case_326: [('ad_58', 'scope_1240', 135.0)] -> [('ad_61', 'scope_1240', 135.0)] unallocated 0.0
+   case_407: [('ad_50', 'scope_1279', 125.0)] -> [] unallocated 125.0
+   case_451: [('ad_50', 'scope_1294', 125.0)] -> [] unallocated 125.0
+   case_452: [('ad_71', 'scope_1296', 150.0)] -> [] unallocated 150.0
+   case_516: [('ad_09', 'scope_1325', 125.0)] -> [] unallocated 125.0
+   case_581: [('ad_67', 'scope_1344', 145.0)] -> [] unallocated 145.0
+   case_595: [('ad_71', 'scope_1355', 150.0)] -> [] unallocated 150.0
+   case_610: [('ad_123', 'scope_1369', 155.0)] -> [] unallocated 155.0
+sample allocations (gated): 37/37 []

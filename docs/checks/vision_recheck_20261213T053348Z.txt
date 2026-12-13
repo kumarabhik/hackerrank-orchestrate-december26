@@ -1,0 +1,4 @@
+clock (UTC): 2026-12-13T05:33:48Z
+saved live list groq_models_20261213T053027Z.txt: GROQ_VISION_MODEL: match; image input marked: True
+reply: 'Red'; api model equals the configured id: True; input_tokens=1310 output_tokens=2
+RESULT vision=ok; live calls in this run: 1

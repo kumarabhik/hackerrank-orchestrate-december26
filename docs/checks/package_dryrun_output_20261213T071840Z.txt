@@ -1,0 +1,112 @@
+code dir: C:/Users/kumar/Downloads/XOXO/hackerrank(2)/hackerrank-orchestrate-december26/code
+WOULD PACK (55 files):
+   + evaluation/evaluation.md
+   + evaluation/evaluator.py
+   + evaluation/main.py
+   + evaluation/test_evaluator.py
+   + evaluation/test_main.py
+   + evaluation/usage_report.md
+   + evidence/__init__.py
+   + evidence/data.py
+   + evidence/pack.py
+   + evidence/test_evidence.py
+   + extract/__init__.py
+   + extract/extractor.py
+   + extract/signals.py
+   + extract/test_extract.py
+   + gate/__init__.py
+   + gate/creative.py
+   + gate/guard.py
+   + gate/requirements.py
+   + gate/test_gate.py
+   + gate/test_guard.py
+   + main.py
+   + planner/__init__.py
+   + planner/context.py
+   + planner/planner.py
+   + planner/test_planner.py
+   + providers/__init__.py
+   + providers/base.py
+   + providers/budget.py
+   + providers/envconfig.py
+   + providers/groq_provider.py
+   + providers/models.json
+   + providers/openai_provider.py
+   + providers/test_budget.py
+   + providers/test_envconfig.py
+   + providers/test_providers.py
+   + providers/test_redact_org.py
+   + solver/__init__.py
+   + solver/allocate.py
+   + solver/flags.py
+   + solver/milp.py
+   + solver/rationale.py
+   + solver/test_milp.py
+   + solver/test_rationale.py
+   + solver/textcaps.py
+   + traces/runs/20261213T065841Z_redacted_20261213T071736Z/case_01.json
+   + traces/runs/20261213T065841Z_redacted_20261213T071736Z/case_02.json
+   + traces/usage.jsonl
+   + validator/__init__.py
+   + validator/checks.py
+   + validator/test_validator.py
+   + writer/__init__.py
+   + writer/csvfile.py
+   + writer/format.py
+   + writer/test_nullzero.py
+   + writer/test_writer.py
+EXCLUDED (51 files):
+   - cache/llm/015413e864856fab21fbca8f5b478205d9d675ce3c4ab214f2e1d04b8f514846.json   [top-level directory code/cache/]
+   - cache/llm/02459da7bd5400b07e54937e36de2ba13da76c524f99dffd9b62033421c222c8.json   [top-level directory code/cache/]
+   - cache/llm/0c7544a1fcc3b4a64a89be8593f93484fe6e6489aca1dc82c1473f4df048fdc5.json   [top-level directory code/cache/]
+   - cache/llm/17c40fe71ac4774605705a414c4a214710dcb8dc20e8f0ff8d71345c148ed022.json   [top-level directory code/cache/]
+   - cache/llm/1b3e0dc1764ff517b9c2854417dab2b0e1099fdfafe0b9e0332ac45ec7bdc5f3.json   [top-level directory code/cache/]
+   - cache/llm/22d4b88b27b0734bd8faf2367dad9080657e3e50989984465ffd8e8a5752e438.json   [top-level directory code/cache/]
+   - cache/llm/2f0cfb4aa148885633970a3a513c2c3e8b795de1c0bf39b6df13c33458a1c288.json   [top-level directory code/cache/]
+   - cache/llm/32bf6d83ed00920b48f2ddad6a8bbdbda7f1222ac06666c21bbc8fc2d7cf0370.json   [top-level directory code/cache/]
+   - cache/llm/3caa015f9cba1575511e7c386ebd7461ba090d001b36b536bb61b729d3eece3b.json   [top-level directory code/cache/]
+   - cache/llm/3e66a4dfd910ee7083be51f49f839000533ae4d8c632ac19204ae2f5d15763c3.json   [top-level directory code/cache/]
+   - cache/llm/3f4f56371e95c9fc14540e1fb238ea7488a0c41c1f2e38f2503ee7e09db57d44.json   [top-level directory code/cache/]
+   - cache/llm/5e7c21ab9808bdc79a6b32528f2cbb560ff2955cd1a7f71bc8db7720127a901b.json   [top-level directory code/cache/]
+   - cache/llm/6ed2384ab208250da807ebb0fb6480d6d0f277857fa4a374076c8e623403d8b0.json   [top-level directory code/cache/]
+   - cache/llm/712a38e574d38729bd0fe497cb437aab912887240a39f32d015f748ae6e69bbb.json   [top-level directory code/cache/]
+   - cache/llm/72c9becb217df9753884e5430a6502c07a1c0e9276d7e203707572024f7b50a1.json   [top-level directory code/cache/]
+   - cache/llm/7ddec418cec7a8a5d897bde11084e6e8603db7dc71d0749186b5e35446a85b0b.json   [top-level directory code/cache/]
+   - cache/llm/84cff4e66239c227276bfc463ce49488223f3ea3c291d8a9664c82335e9d3bee.json   [top-level directory code/cache/]
+   - cache/llm/852db72f70120a73880c2f48746d09862209fedbc771a88e8b5548419ac77375.json   [top-level directory code/cache/]
+   - cache/llm/858059e3c30cab3cdffa73da91bc99fd39373f3f8d1149dc68ccd82575649e2c.json   [top-level directory code/cache/]
+   - cache/llm/875cde950d4902f4c4715ac7c31ff59b07ffc7d300d61e492986274e58e68202.json   [top-level directory code/cache/]
+   - cache/llm/89b660bd3e67a22484704ff34cddd14f6413dc384d62df9169eb160ec2571ec1.json   [top-level directory code/cache/]
+   - cache/llm/8c75777f8cb1afeafff9ecfac8f407e2d179e24b23804d0b7663dad512111bac.json   [top-level directory code/cache/]
+   - cache/llm/8c7c0bef80bb4d3ba62b0ea8fb8c9c6287f024fa9a482a2b1ce1eb1912e98df4.json   [top-level directory code/cache/]
+   - cache/llm/8e364ba8f1d79067725c883f2f2ce23d41acbb7a6808853fc3d7299e0470c476.json   [top-level directory code/cache/]
+   - cache/llm/911aa8c9c50191306a29eafd16d7a1d8c52110d416018264f2051af57e1b8a5d.json   [top-level directory code/cache/]
+   - cache/llm/98d44b975a88996f7231fe68299e6b5e3b667eafcdaa0c74fcc51158d0baf0f3.json   [top-level directory code/cache/]
+   - cache/llm/9c97d697539fcc7da397e092f148870b96cc265f05afd12d55262e6e62e4e992.json   [top-level directory code/cache/]
+   - cache/llm/9f3d3a0ebf3d87540ab35839d1937d6ff97cd73481baeed2c6476023396acab2.json   [top-level directory code/cache/]
+   - cache/llm/aae952c1c041d10c6b49f5d7b9f9e420291b05e12872110760405551289d7506.json   [top-level directory code/cache/]
+   - cache/llm/bcdc7ece416f8823ef1e2a19161068dedbee34293fe7b05bf95489363c394574.json   [top-level directory code/cache/]
+   - cache/llm/bf1a35ce678cdccbc6f37a3125c620ed50594b09c8d09ae2718f0d7aced6fa85.json   [top-level directory code/cache/]
+   - cache/llm/c9c237259d5fdeecffc19795013f311f9d6091a888bf92a165deef400d782e03.json   [top-level directory code/cache/]
+   - cache/llm/d352aef723b3e4bcc4292347533c6c06fd213230591727c87eedf46d35575edb.json   [top-level directory code/cache/]
+   - cache/llm/d8a5b7f481fb08a0137c60b6d861850794f99e44036c379da1f4af2a291da91c.json   [top-level directory code/cache/]
+   - cache/llm/e7c8a99a04ae200f2a076e283409dbdcc912be6e3b48050a3094d2b369490af1.json   [top-level directory code/cache/]
+   - cache/llm/eace5b8b9e9e92917abd862610e7d446ec5ca075c30778929539f92beb6e0e9a.json   [top-level directory code/cache/]
+   - cache/llm/ed2b5e0dad77d7ed7144574ea00fb25c928803f46d91cae7a367f93d6d22e2de.json   [top-level directory code/cache/]
+   - cache/llm/ed561036a14bd7056df52cf2f0d7b58ec0c885d6a70687585a7a9c6d16f17029.json   [top-level directory code/cache/]
+   - cache/llm/f1331c86fd0b889c6e1bb29f76b3017fbde9d8eb605ff1710547f8e8e85b1724.json   [top-level directory code/cache/]
+   - cache/llm/f255d8d2d9df1d3f4ec8dbe2512afae0c1c22474078cb14523183d931e0c63ea.json   [top-level directory code/cache/]
+   - cache/llm/f7aa82498bd8f684b8060ce239de927c9397f361cc0992a5d6ec4d7fd967ec0f.json   [top-level directory code/cache/]
+   - cache/llm/fc8728af59f2f8b30fbe1378774af4276a687aaf1eb0d3efc0d8c74280aabfc8.json   [top-level directory code/cache/]
+   - providers/__pycache__/__init__.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/base.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/envconfig.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/groq_provider.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/openai_provider.cpython-311.pyc   [directory __pycache__/]
+   - providers/__pycache__/test_providers.cpython-311.pyc   [directory __pycache__/]
+   - solver/__pycache__/__init__.cpython-311.pyc   [directory __pycache__/]
+   - solver/__pycache__/flags.cpython-311.pyc   [directory __pycache__/]
+   - solver/__pycache__/milp.cpython-311.pyc   [directory __pycache__/]
+REFUSED env files (0; names only, contents not read):
+env files at the repository root, outside the packed tree (not packed, not read): ['.env']
+key-pattern hits in packed files: 0 []

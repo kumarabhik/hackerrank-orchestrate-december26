@@ -1,0 +1,5935 @@
+[
+ {
+  "case_id": "case_36",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1379",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_37",
+  "allocations": [
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_655",
+    "allocation_usd": 65.0
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_656",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 30.0
+ },
+ {
+  "case_id": "case_38",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_329",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_41",
+  "allocations": [
+   {
+    "ad_id": "ad_147",
+    "scope_id": "scope_140",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_43",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_333",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_44",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1380",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_46",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_1082",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_47",
+  "allocations": [
+   {
+    "ad_id": "ad_162",
+    "scope_id": "scope_177",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_48",
+  "allocations": [
+   {
+    "ad_id": "ad_160",
+    "scope_id": "scope_173",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_49",
+  "allocations": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_666",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_50",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_287",
+    "allocation_usd": 47.0
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_288",
+    "allocation_usd": 68.0
+   }
+  ],
+  "unallocated_usd": 51.0
+ },
+ {
+  "case_id": "case_52",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_191",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_54",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_336",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_55",
+  "allocations": [
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_338",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 60.0
+ },
+ {
+  "case_id": "case_57",
+  "allocations": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1085",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_58",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_241",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_59",
+  "allocations": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_340",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_60",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_343",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_61",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1087",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_62",
+  "allocations": [
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_675",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_63",
+  "allocations": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_345",
+    "allocation_usd": 131.0
+   }
+  ],
+  "unallocated_usd": 14.0
+ },
+ {
+  "case_id": "case_64",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1089",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_65",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_347",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_67",
+  "allocations": [
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_349",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_68",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_1092",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_70",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_351",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_71",
+  "allocations": [
+   {
+    "ad_id": "ad_201",
+    "scope_id": "scope_1094",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_72",
+  "allocations": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1097",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_73",
+  "allocations": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_1100",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_74",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_352",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_75",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_1102",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_76",
+  "allocations": [
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_353",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_77",
+  "allocations": [
+   {
+    "ad_id": "ad_158",
+    "scope_id": "scope_167",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_78",
+  "allocations": [
+   {
+    "ad_id": "ad_219",
+    "scope_id": "scope_1104",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_80",
+  "allocations": [
+   {
+    "ad_id": "ad_178",
+    "scope_id": "scope_221",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_81",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_355",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_82",
+  "allocations": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_1381",
+    "allocation_usd": 72.0
+   },
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_1382",
+    "allocation_usd": 53.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_83",
+  "allocations": [
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_356",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 78.0
+ },
+ {
+  "case_id": "case_85",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_213",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_86",
+  "allocations": [
+   {
+    "ad_id": "ad_208",
+    "scope_id": "scope_1106",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_87",
+  "allocations": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_360",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_88",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_289",
+    "allocation_usd": 81.0
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_290",
+    "allocation_usd": 68.0
+   }
+  ],
+  "unallocated_usd": 17.0
+ },
+ {
+  "case_id": "case_89",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_154",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_90",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_683",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_91",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_313",
+    "allocation_usd": 83.0
+   },
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_314",
+    "allocation_usd": 64.0
+   }
+  ],
+  "unallocated_usd": 27.0
+ },
+ {
+  "case_id": "case_93",
+  "allocations": [
+   {
+    "ad_id": "ad_215",
+    "scope_id": "scope_1108",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_94",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_692",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_99",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1111",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_100",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_1383",
+    "allocation_usd": 95.0
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_1384",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_101",
+  "allocations": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_1113",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_102",
+  "allocations": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_361",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_103",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_1115",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_106",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_1118",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_107",
+  "allocations": [
+   {
+    "ad_id": "ad_156",
+    "scope_id": "scope_160",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_109",
+  "allocations": [
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_366",
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_usd": 68.0
+ },
+ {
+  "case_id": "case_111",
+  "allocations": [
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_370",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_112",
+  "allocations": [
+   {
+    "ad_id": "ad_172",
+    "scope_id": "scope_204",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_113",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_311",
+    "allocation_usd": 45.0
+   },
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_312",
+    "allocation_usd": 64.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_114",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_372",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_115",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_704",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_116",
+  "allocations": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_373",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_117",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_706",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_118",
+  "allocations": [
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_376",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 78.0
+ },
+ {
+  "case_id": "case_119",
+  "allocations": [
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_377",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_121",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_319",
+    "allocation_usd": 52.0
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_320",
+    "allocation_usd": 70.0
+   }
+  ],
+  "unallocated_usd": 62.0
+ },
+ {
+  "case_id": "case_122",
+  "allocations": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_326",
+    "allocation_usd": 71.0
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_325",
+    "allocation_usd": 68.0
+   }
+  ],
+  "unallocated_usd": 37.0
+ },
+ {
+  "case_id": "case_123",
+  "allocations": [
+   {
+    "ad_id": "ad_176",
+    "scope_id": "scope_217",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_124",
+  "allocations": [
+   {
+    "ad_id": "ad_114",
+    "scope_id": "scope_381",
+    "allocation_usd": 72.0
+   }
+  ],
+  "unallocated_usd": 73.0
+ },
+ {
+  "case_id": "case_126",
+  "allocations": [
+   {
+    "ad_id": "ad_199",
+    "scope_id": "scope_1120",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_127",
+  "allocations": [
+   {
+    "ad_id": "ad_197",
+    "scope_id": "scope_1122",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_128",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_133",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_129",
+  "allocations": [
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_383",
+    "allocation_usd": 70.0
+   }
+  ],
+  "unallocated_usd": 70.0
+ },
+ {
+  "case_id": "case_131",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1125",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_132",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1127",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_133",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_1130",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_134",
+  "allocations": [
+   {
+    "ad_id": "ad_148",
+    "scope_id": "scope_142",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_135",
+  "allocations": [
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_384",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_138",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_295",
+    "allocation_usd": 58.0
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_296",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 46.0
+ },
+ {
+  "case_id": "case_139",
+  "allocations": [
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_386",
+    "allocation_usd": 80.0
+   }
+  ],
+  "unallocated_usd": 80.0
+ },
+ {
+  "case_id": "case_140",
+  "allocations": [
+   {
+    "ad_id": "ad_113",
+    "scope_id": "scope_1133",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_141",
+  "allocations": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_387",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_142",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_1136",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_143",
+  "allocations": [
+   {
+    "ad_id": "ad_113",
+    "scope_id": "scope_1385",
+    "allocation_usd": 82.0
+   },
+   {
+    "ad_id": "ad_114",
+    "scope_id": "scope_1386",
+    "allocation_usd": 63.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_145",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_389",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_147",
+  "allocations": [
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_391",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_148",
+  "allocations": [
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_722",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 60.0
+ },
+ {
+  "case_id": "case_149",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_393",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_150",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_723",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_724",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 28.0
+ },
+ {
+  "case_id": "case_151",
+  "allocations": [
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_394",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_152",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1139",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_153",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_309",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_310",
+    "allocation_usd": 73.0
+   }
+  ],
+  "unallocated_usd": 43.0
+ },
+ {
+  "case_id": "case_155",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_398",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_156",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_725",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_726",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 28.0
+ },
+ {
+  "case_id": "case_157",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1141",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_158",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1387",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_160",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_1144",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_161",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_208",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_162",
+  "allocations": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_1146",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_164",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_400",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_165",
+  "allocations": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_1388",
+    "allocation_usd": 72.0
+   },
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_1389",
+    "allocation_usd": 53.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_166",
+  "allocations": [
+   {
+    "ad_id": "ad_179",
+    "scope_id": "scope_223",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_168",
+  "allocations": [
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_404",
+    "allocation_usd": 72.0
+   }
+  ],
+  "unallocated_usd": 73.0
+ },
+ {
+  "case_id": "case_169",
+  "allocations": [
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_733",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_170",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_1149",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_171",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1151",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_172",
+  "allocations": [
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_406",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 78.0
+ },
+ {
+  "case_id": "case_173",
+  "allocations": [
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_736",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_175",
+  "allocations": [
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_742",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_176",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_1154",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_177",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_408",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_178",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_744",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_179",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_409",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_180",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_411",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_182",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_307",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_308",
+    "allocation_usd": 73.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_183",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_749",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_184",
+  "allocations": [
+   {
+    "ad_id": "ad_169",
+    "scope_id": "scope_196",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_188",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1156",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_189",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_415",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_190",
+  "allocations": [
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_1159",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_191",
+  "allocations": [
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_757",
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_usd": 75.0
+ },
+ {
+  "case_id": "case_192",
+  "allocations": [
+   {
+    "ad_id": "ad_201",
+    "scope_id": "scope_1161",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_193",
+  "allocations": [
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_1164",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_195",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_1390",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_1391",
+    "allocation_usd": 90.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_196",
+  "allocations": [
+   {
+    "ad_id": "ad_170",
+    "scope_id": "scope_198",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_197",
+  "allocations": [
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_417",
+    "allocation_usd": 142.0
+   }
+  ],
+  "unallocated_usd": 13.0
+ },
+ {
+  "case_id": "case_198",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_1167",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_199",
+  "allocations": [
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_419",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_200",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_200",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_201",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_760",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_761",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 45.0
+ },
+ {
+  "case_id": "case_202",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_421",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_205",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1392",
+    "allocation_usd": 85.0
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_1393",
+    "allocation_usd": 55.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_207",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1394",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1395",
+    "allocation_usd": 50.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_208",
+  "allocations": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_766",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_209",
+  "allocations": [
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_425",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_210",
+  "allocations": [
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_427",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_211",
+  "allocations": [
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_770",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_212",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_772",
+    "allocation_usd": 77.0
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_773",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 43.0
+ },
+ {
+  "case_id": "case_213",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_774",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_214",
+  "allocations": [
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_778",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_215",
+  "allocations": [
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_781",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_216",
+  "allocations": [
+   {
+    "ad_id": "ad_195",
+    "scope_id": "scope_1169",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_217",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1172",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_218",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_429",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_219",
+  "allocations": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_137",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_221",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_1396",
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_1397",
+    "allocation_usd": 55.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_222",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_171",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_224",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1398",
+    "allocation_usd": 45.0
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_1399",
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_225",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_432",
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_usd": 75.0
+ },
+ {
+  "case_id": "case_226",
+  "allocations": [
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_433",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_227",
+  "allocations": [
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_435",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 78.0
+ },
+ {
+  "case_id": "case_228",
+  "allocations": [
+   {
+    "ad_id": "ad_199",
+    "scope_id": "scope_1174",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_229",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_1177",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_231",
+  "allocations": [
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_438",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_232",
+  "allocations": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_440",
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_usd": 68.0
+ },
+ {
+  "case_id": "case_233",
+  "allocations": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_301",
+    "allocation_usd": 96.0
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_302",
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_usd": 44.0
+ },
+ {
+  "case_id": "case_234",
+  "allocations": [
+   {
+    "ad_id": "ad_114",
+    "scope_id": "scope_788",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_235",
+  "allocations": [
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_442",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_236",
+  "allocations": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_1179",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_237",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_1181",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_238",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_444",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_240",
+  "allocations": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_1184",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_241",
+  "allocations": [
+   {
+    "ad_id": "ad_210",
+    "scope_id": "scope_1186",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_242",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1188",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_243",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_447",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_244",
+  "allocations": [
+   {
+    "ad_id": "ad_150",
+    "scope_id": "scope_146",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_245",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_449",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_246",
+  "allocations": [
+   {
+    "ad_id": "ad_207",
+    "scope_id": "scope_1190",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_247",
+  "allocations": [
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_451",
+    "allocation_usd": 107.0
+   }
+  ],
+  "unallocated_usd": 13.0
+ },
+ {
+  "case_id": "case_249",
+  "allocations": [
+   {
+    "ad_id": "ad_193",
+    "scope_id": "scope_792",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_250",
+  "allocations": [
+   {
+    "ad_id": "ad_161",
+    "scope_id": "scope_175",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_251",
+  "allocations": [
+   {
+    "ad_id": "ad_183",
+    "scope_id": "scope_235",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_253",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_453",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_254",
+  "allocations": [
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_454",
+    "allocation_usd": 80.0
+   }
+  ],
+  "unallocated_usd": 80.0
+ },
+ {
+  "case_id": "case_255",
+  "allocations": [
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_798",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_256",
+  "allocations": [
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_800",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_801",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 25.0
+ },
+ {
+  "case_id": "case_257",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1192",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_258",
+  "allocations": [
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_802",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_803",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 35.0
+ },
+ {
+  "case_id": "case_260",
+  "allocations": [
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_457",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 60.0
+ },
+ {
+  "case_id": "case_261",
+  "allocations": [
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_804",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_805",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 25.0
+ },
+ {
+  "case_id": "case_263",
+  "allocations": [
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_459",
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_usd": 68.0
+ },
+ {
+  "case_id": "case_264",
+  "allocations": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_1400",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_1401",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_265",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_808",
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_809",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 40.0
+ },
+ {
+  "case_id": "case_266",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_810",
+    "allocation_usd": 65.0
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_811",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 30.0
+ },
+ {
+  "case_id": "case_267",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1194",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_268",
+  "allocations": [
+   {
+    "ad_id": "ad_203",
+    "scope_id": "scope_1196",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_270",
+  "allocations": [
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_812",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_272",
+  "allocations": [
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_463",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_273",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1199",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_274",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_1202",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_275",
+  "allocations": [
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_257",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 25.0
+ },
+ {
+  "case_id": "case_276",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1204",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_277",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_1207",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_281",
+  "allocations": [
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_469",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_282",
+  "allocations": [
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_471",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_283",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_1210",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_285",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1213",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_287",
+  "allocations": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1216",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_288",
+  "allocations": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1220",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_289",
+  "allocations": [
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_822",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_290",
+  "allocations": [
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_825",
+    "allocation_usd": 80.0
+   }
+  ],
+  "unallocated_usd": 80.0
+ },
+ {
+  "case_id": "case_291",
+  "allocations": [
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_475",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_293",
+  "allocations": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_292",
+    "allocation_usd": 58.0
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_291",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_294",
+  "allocations": [
+   {
+    "ad_id": "ad_152",
+    "scope_id": "scope_150",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_295",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_828",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_296",
+  "allocations": [
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1402",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_297",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_831",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_298",
+  "allocations": [
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_477",
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_usd": 75.0
+ },
+ {
+  "case_id": "case_299",
+  "allocations": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_478",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_300",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_1223",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_302",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_229",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_303",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1225",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_304",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1227",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_305",
+  "allocations": [
+   {
+    "ad_id": "ad_213",
+    "scope_id": "scope_1229",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_306",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1232",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_307",
+  "allocations": [
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_480",
+    "allocation_usd": 151.0
+   }
+  ],
+  "unallocated_usd": 9.0
+ },
+ {
+  "case_id": "case_308",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_482",
+    "allocation_usd": 112.0
+   }
+  ],
+  "unallocated_usd": 8.0
+ },
+ {
+  "case_id": "case_309",
+  "allocations": [
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_484",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_311",
+  "allocations": [
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_486",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 60.0
+ },
+ {
+  "case_id": "case_312",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_838",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_313",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_1403",
+    "allocation_usd": 95.0
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_1404",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_314",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_1235",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_315",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_487",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_316",
+  "allocations": [
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_843",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_317",
+  "allocations": [
+   {
+    "ad_id": "ad_151",
+    "scope_id": "scope_148",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_318",
+  "allocations": [
+   {
+    "ad_id": "ad_154",
+    "scope_id": "scope_156",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_319",
+  "allocations": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_1405",
+    "allocation_usd": 92.0
+   },
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_1406",
+    "allocation_usd": 63.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_320",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_1407",
+    "allocation_usd": 55.0
+   },
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_1408",
+    "allocation_usd": 85.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_322",
+  "allocations": [
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_488",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_323",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_490",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_325",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1238",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_326",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_1240",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_327",
+  "allocations": [
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_492",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 60.0
+ },
+ {
+  "case_id": "case_328",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_1409",
+    "allocation_usd": 90.0
+   },
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_1410",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_329",
+  "allocations": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_493",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_330",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_848",
+    "allocation_usd": 67.0
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_849",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 33.0
+ },
+ {
+  "case_id": "case_331",
+  "allocations": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1243",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_332",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1411",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_1412",
+    "allocation_usd": 50.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_333",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1414",
+    "allocation_usd": 65.0
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1413",
+    "allocation_usd": 85.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_334",
+  "allocations": [
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_850",
+    "allocation_usd": 67.0
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_851",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 33.0
+ },
+ {
+  "case_id": "case_335",
+  "allocations": [
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_853",
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_usd": 75.0
+ },
+ {
+  "case_id": "case_336",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1246",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_337",
+  "allocations": [
+   {
+    "ad_id": "ad_149",
+    "scope_id": "scope_144",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_339",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_498",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_340",
+  "allocations": [
+   {
+    "ad_id": "ad_113",
+    "scope_id": "scope_854",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_342",
+  "allocations": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_860",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_343",
+  "allocations": [
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_500",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_346",
+  "allocations": [
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_504",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_347",
+  "allocations": [
+   {
+    "ad_id": "ad_155",
+    "scope_id": "scope_158",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_348",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_506",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_349",
+  "allocations": [
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_507",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_350",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_1249",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_351",
+  "allocations": [
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_865",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_352",
+  "allocations": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_299",
+    "allocation_usd": 69.0
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_300",
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_usd": 71.0
+ },
+ {
+  "case_id": "case_353",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_867",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_868",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 35.0
+ },
+ {
+  "case_id": "case_354",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_1252",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_355",
+  "allocations": [
+   {
+    "ad_id": "ad_187",
+    "scope_id": "scope_248",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_358",
+  "allocations": [
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_509",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_359",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_1255",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_360",
+  "allocations": [
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_511",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_361",
+  "allocations": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_513",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_362",
+  "allocations": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_874",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_364",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1258",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_365",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_877",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_366",
+  "allocations": [
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_517",
+    "allocation_usd": 72.0
+   }
+  ],
+  "unallocated_usd": 73.0
+ },
+ {
+  "case_id": "case_367",
+  "allocations": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_880",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_370",
+  "allocations": [
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_884",
+    "allocation_usd": 80.0
+   }
+  ],
+  "unallocated_usd": 80.0
+ },
+ {
+  "case_id": "case_371",
+  "allocations": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_1261",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_372",
+  "allocations": [
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_886",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_374",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_305",
+    "allocation_usd": 88.0
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_306",
+    "allocation_usd": 82.0
+   }
+  ],
+  "unallocated_usd": 37.0
+ },
+ {
+  "case_id": "case_375",
+  "allocations": [
+   {
+    "ad_id": "ad_113",
+    "scope_id": "scope_1415",
+    "allocation_usd": 82.0
+   },
+   {
+    "ad_id": "ad_114",
+    "scope_id": "scope_1416",
+    "allocation_usd": 63.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_376",
+  "allocations": [
+   {
+    "ad_id": "ad_205",
+    "scope_id": "scope_1263",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_377",
+  "allocations": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_1266",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_378",
+  "allocations": [
+   {
+    "ad_id": "ad_175",
+    "scope_id": "scope_215",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_379",
+  "allocations": [
+   {
+    "ad_id": "ad_207",
+    "scope_id": "scope_1268",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_380",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_521",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_382",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_525",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_383",
+  "allocations": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1417",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_1418",
+    "allocation_usd": 50.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_384",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_1271",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_385",
+  "allocations": [
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_891",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_386",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_1419",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_1420",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_387",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_892",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_388",
+  "allocations": [
+   {
+    "ad_id": "ad_216",
+    "scope_id": "scope_1273",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_389",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_527",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_390",
+  "allocations": [
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_529",
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_usd": 75.0
+ },
+ {
+  "case_id": "case_391",
+  "allocations": [
+   {
+    "ad_id": "ad_220",
+    "scope_id": "scope_1275",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_392",
+  "allocations": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_1421",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_1422",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_393",
+  "allocations": [
+   {
+    "ad_id": "ad_144",
+    "scope_id": "scope_129",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_394",
+  "allocations": [
+   {
+    "ad_id": "ad_193",
+    "scope_id": "scope_896",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_395",
+  "allocations": [
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_530",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_396",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_898",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_899",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 25.0
+ },
+ {
+  "case_id": "case_397",
+  "allocations": [
+   {
+    "ad_id": "ad_208",
+    "scope_id": "scope_1277",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_398",
+  "allocations": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_900",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_399",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_233",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_400",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_902",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_401",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1423",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_1424",
+    "allocation_usd": 50.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_402",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1425",
+    "allocation_usd": 52.0
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1426",
+    "allocation_usd": 83.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_404",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1427",
+    "allocation_usd": 87.0
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1428",
+    "allocation_usd": 58.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_406",
+  "allocations": [
+   {
+    "ad_id": "ad_114",
+    "scope_id": "scope_534",
+    "allocation_usd": 72.0
+   }
+  ],
+  "unallocated_usd": 73.0
+ },
+ {
+  "case_id": "case_407",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1279",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_408",
+  "allocations": [
+   {
+    "ad_id": "ad_114",
+    "scope_id": "scope_536",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_409",
+  "allocations": [
+   {
+    "ad_id": "ad_213",
+    "scope_id": "scope_1281",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_411",
+  "allocations": [
+   {
+    "ad_id": "ad_171",
+    "scope_id": "scope_202",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_412",
+  "allocations": [
+   {
+    "ad_id": "ad_146",
+    "scope_id": "scope_135",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_413",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_1284",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_414",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_321",
+    "allocation_usd": 73.0
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_322",
+    "allocation_usd": 70.0
+   }
+  ],
+  "unallocated_usd": 41.0
+ },
+ {
+  "case_id": "case_415",
+  "allocations": [
+   {
+    "ad_id": "ad_166",
+    "scope_id": "scope_185",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_416",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_1429",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_1430",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_417",
+  "allocations": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_540",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_418",
+  "allocations": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_542",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_419",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_906",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_907",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 25.0
+ },
+ {
+  "case_id": "case_421",
+  "allocations": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_546",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_422",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_547",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_423",
+  "allocations": [
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_909",
+    "allocation_usd": 70.0
+   }
+  ],
+  "unallocated_usd": 70.0
+ },
+ {
+  "case_id": "case_424",
+  "allocations": [
+   {
+    "ad_id": "ad_157",
+    "scope_id": "scope_165",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_425",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1287",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_426",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_297",
+    "allocation_usd": 58.0
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_298",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 46.0
+ },
+ {
+  "case_id": "case_427",
+  "allocations": [
+   {
+    "ad_id": "ad_185",
+    "scope_id": "scope_244",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_429",
+  "allocations": [],
+  "unallocated_usd": 140.0
+ },
+ {
+  "case_id": "case_430",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_913",
+    "allocation_usd": 72.0
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_914",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 38.0
+ },
+ {
+  "case_id": "case_431",
+  "allocations": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_550",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_432",
+  "allocations": [
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_552",
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_usd": 68.0
+ },
+ {
+  "case_id": "case_433",
+  "allocations": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_253",
+    "allocation_usd": 110.0
+   }
+  ],
+  "unallocated_usd": 30.0
+ },
+ {
+  "case_id": "case_434",
+  "allocations": [
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_918",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_435",
+  "allocations": [
+   {
+    "ad_id": "ad_220",
+    "scope_id": "scope_1289",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_436",
+  "allocations": [
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_920",
+    "allocation_usd": 72.0
+   }
+  ],
+  "unallocated_usd": 73.0
+ },
+ {
+  "case_id": "case_437",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_237",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_438",
+  "allocations": [
+   {
+    "ad_id": "ad_163",
+    "scope_id": "scope_179",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_440",
+  "allocations": [
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_556",
+    "allocation_usd": 138.0
+   }
+  ],
+  "unallocated_usd": 7.0
+ },
+ {
+  "case_id": "case_441",
+  "allocations": [
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_921",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_922",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 25.0
+ },
+ {
+  "case_id": "case_442",
+  "allocations": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_294",
+    "allocation_usd": 58.0
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_293",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_443",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_923",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_444",
+  "allocations": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_925",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_926",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 25.0
+ },
+ {
+  "case_id": "case_446",
+  "allocations": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_324",
+    "allocation_usd": 71.0
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_323",
+    "allocation_usd": 51.0
+   }
+  ],
+  "unallocated_usd": 54.0
+ },
+ {
+  "case_id": "case_447",
+  "allocations": [
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_930",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_448",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1292",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_449",
+  "allocations": [
+   {
+    "ad_id": "ad_173",
+    "scope_id": "scope_206",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_450",
+  "allocations": [
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_933",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_451",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1294",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_452",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1296",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_453",
+  "allocations": [
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_558",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_454",
+  "allocations": [
+   {
+    "ad_id": "ad_215",
+    "scope_id": "scope_1299",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_455",
+  "allocations": [
+   {
+    "ad_id": "ad_216",
+    "scope_id": "scope_1301",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_456",
+  "allocations": [
+   {
+    "ad_id": "ad_195",
+    "scope_id": "scope_1303",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_457",
+  "allocations": [
+   {
+    "ad_id": "ad_167",
+    "scope_id": "scope_189",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_458",
+  "allocations": [
+   {
+    "ad_id": "ad_159",
+    "scope_id": "scope_169",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_459",
+  "allocations": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_1306",
+    "allocation_usd": 110.0
+   }
+  ],
+  "unallocated_usd": 30.0
+ },
+ {
+  "case_id": "case_460",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_935",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_461",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_560",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_462",
+  "allocations": [
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_939",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_463",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_940",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_941",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 28.0
+ },
+ {
+  "case_id": "case_464",
+  "allocations": [
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_943",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_465",
+  "allocations": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_1431",
+    "allocation_usd": 57.0
+   },
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_1432",
+    "allocation_usd": 88.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_466",
+  "allocations": [
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_562",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_467",
+  "allocations": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_945",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_468",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_947",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_469",
+  "allocations": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_1309",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_470",
+  "allocations": [],
+  "unallocated_usd": 135.0
+ },
+ {
+  "case_id": "case_471",
+  "allocations": [
+   {
+    "ad_id": "ad_153",
+    "scope_id": "scope_152",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_472",
+  "allocations": [
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_949",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_950",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 28.0
+ },
+ {
+  "case_id": "case_473",
+  "allocations": [
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_952",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 78.0
+ },
+ {
+  "case_id": "case_474",
+  "allocations": [
+   {
+    "ad_id": "ad_182",
+    "scope_id": "scope_231",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_477",
+  "allocations": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_568",
+    "allocation_usd": 116.0
+   }
+  ],
+  "unallocated_usd": 14.0
+ },
+ {
+  "case_id": "case_479",
+  "allocations": [
+   {
+    "ad_id": "ad_181",
+    "scope_id": "scope_227",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_480",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_955",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_481",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_572",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_482",
+  "allocations": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_574",
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_usd": 68.0
+ },
+ {
+  "case_id": "case_483",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1312",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_484",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_957",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_485",
+  "allocations": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1315",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_486",
+  "allocations": [
+   {
+    "ad_id": "ad_165",
+    "scope_id": "scope_183",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_487",
+  "allocations": [
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_576",
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_usd": 60.0
+ },
+ {
+  "case_id": "case_488",
+  "allocations": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_961",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_490",
+  "allocations": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_317",
+    "allocation_usd": 85.0
+   },
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_318",
+    "allocation_usd": 78.0
+   }
+  ],
+  "unallocated_usd": 41.0
+ },
+ {
+  "case_id": "case_491",
+  "allocations": [
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_964",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_492",
+  "allocations": [
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_967",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 78.0
+ },
+ {
+  "case_id": "case_494",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1318",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_495",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1433",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1434",
+    "allocation_usd": 50.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_497",
+  "allocations": [
+   {
+    "ad_id": "ad_113",
+    "scope_id": "scope_581",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_498",
+  "allocations": [
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_583",
+    "allocation_usd": 72.0
+   }
+  ],
+  "unallocated_usd": 73.0
+ },
+ {
+  "case_id": "case_499",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_970",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_500",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_1435",
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_1436",
+    "allocation_usd": 55.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_501",
+  "allocations": [
+   {
+    "ad_id": "ad_164",
+    "scope_id": "scope_181",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_502",
+  "allocations": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_1321",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_503",
+  "allocations": [
+   {
+    "ad_id": "ad_186",
+    "scope_id": "scope_246",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_505",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_975",
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_976",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 40.0
+ },
+ {
+  "case_id": "case_507",
+  "allocations": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_586",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_510",
+  "allocations": [
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_590",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_512",
+  "allocations": [
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_980",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_981",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 28.0
+ },
+ {
+  "case_id": "case_513",
+  "allocations": [
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_1323",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_514",
+  "allocations": [
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_983",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_515",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1438",
+    "allocation_usd": 65.0
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1437",
+    "allocation_usd": 85.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_516",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1325",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_517",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1328",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_518",
+  "allocations": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_594",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_519",
+  "allocations": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_984",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_520",
+  "allocations": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_596",
+    "allocation_usd": 123.0
+   }
+  ],
+  "unallocated_usd": 7.0
+ },
+ {
+  "case_id": "case_521",
+  "allocations": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_598",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_522",
+  "allocations": [
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_600",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_523",
+  "allocations": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1439",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_1440",
+    "allocation_usd": 50.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_525",
+  "allocations": [
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_601",
+    "allocation_usd": 70.0
+   }
+  ],
+  "unallocated_usd": 70.0
+ },
+ {
+  "case_id": "case_526",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_990",
+    "allocation_usd": 65.0
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_991",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 30.0
+ },
+ {
+  "case_id": "case_528",
+  "allocations": [
+   {
+    "ad_id": "ad_174",
+    "scope_id": "scope_211",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_529",
+  "allocations": [
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_994",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_995",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 28.0
+ },
+ {
+  "case_id": "case_531",
+  "allocations": [
+   {
+    "ad_id": "ad_177",
+    "scope_id": "scope_219",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_532",
+  "allocations": [
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_1441",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_533",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_1442",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_1443",
+    "allocation_usd": 90.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_534",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1331",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_535",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_605",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_536",
+  "allocations": [
+   {
+    "ad_id": "ad_205",
+    "scope_id": "scope_1333",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_537",
+  "allocations": [
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_996",
+    "allocation_usd": 65.0
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_997",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 30.0
+ },
+ {
+  "case_id": "case_538",
+  "allocations": [
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_999",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_539",
+  "allocations": [
+   {
+    "ad_id": "ad_143",
+    "scope_id": "scope_127",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_541",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_250",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_542",
+  "allocations": [
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_606",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_543",
+  "allocations": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1003",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_544",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_1006",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_545",
+  "allocations": [
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_608",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_546",
+  "allocations": [
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1008",
+    "allocation_usd": 72.0
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1009",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 38.0
+ },
+ {
+  "case_id": "case_547",
+  "allocations": [
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1011",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_548",
+  "allocations": [
+   {
+    "ad_id": "ad_113",
+    "scope_id": "scope_609",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_550",
+  "allocations": [
+   {
+    "ad_id": "ad_145",
+    "scope_id": "scope_131",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_551",
+  "allocations": [
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_613",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_552",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1013",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_1014",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 35.0
+ },
+ {
+  "case_id": "case_553",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_615",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_554",
+  "allocations": [
+   {
+    "ad_id": "ad_114",
+    "scope_id": "scope_617",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_555",
+  "allocations": [
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_619",
+    "allocation_usd": 70.0
+   }
+  ],
+  "unallocated_usd": 70.0
+ },
+ {
+  "case_id": "case_556",
+  "allocations": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1015",
+    "allocation_usd": 72.0
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1016",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 38.0
+ },
+ {
+  "case_id": "case_557",
+  "allocations": [
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1018",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_559",
+  "allocations": [
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_622",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_561",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_187",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_562",
+  "allocations": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_623",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_565",
+  "allocations": [
+   {
+    "ad_id": "ad_184",
+    "scope_id": "scope_239",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_567",
+  "allocations": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_1025",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_568",
+  "allocations": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_627",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_569",
+  "allocations": [
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1444",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_570",
+  "allocations": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_1335",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_571",
+  "allocations": [
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_628",
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_usd": 68.0
+ },
+ {
+  "case_id": "case_572",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1337",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_573",
+  "allocations": [
+   {
+    "ad_id": "ad_113",
+    "scope_id": "scope_1340",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_574",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1027",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_575",
+  "allocations": [
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_1029",
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_1030",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 40.0
+ },
+ {
+  "case_id": "case_576",
+  "allocations": [
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_1032",
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_usd": 68.0
+ },
+ {
+  "case_id": "case_577",
+  "allocations": [
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_630",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_578",
+  "allocations": [
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_632",
+    "allocation_usd": 70.0
+   }
+  ],
+  "unallocated_usd": 70.0
+ },
+ {
+  "case_id": "case_579",
+  "allocations": [
+   {
+    "ad_id": "ad_210",
+    "scope_id": "scope_1342",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_580",
+  "allocations": [
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_634",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_581",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1344",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_582",
+  "allocations": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1347",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_584",
+  "allocations": [
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_1033",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_1034",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 45.0
+ },
+ {
+  "case_id": "case_585",
+  "allocations": [
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_1035",
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_1036",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 40.0
+ },
+ {
+  "case_id": "case_586",
+  "allocations": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_638",
+    "allocation_usd": 139.0
+   }
+  ],
+  "unallocated_usd": 16.0
+ },
+ {
+  "case_id": "case_587",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_1351",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_588",
+  "allocations": [
+   {
+    "ad_id": "ad_219",
+    "scope_id": "scope_1353",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_589",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1037",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_590",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_640",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_591",
+  "allocations": [
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1039",
+    "allocation_usd": 77.0
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1040",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 43.0
+ },
+ {
+  "case_id": "case_592",
+  "allocations": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_315",
+    "allocation_usd": 69.0
+   },
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_316",
+    "allocation_usd": 78.0
+   }
+  ],
+  "unallocated_usd": 57.0
+ },
+ {
+  "case_id": "case_593",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_1041",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_595",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1355",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_596",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_162",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_597",
+  "allocations": [
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_642",
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_usd": 63.0
+ },
+ {
+  "case_id": "case_598",
+  "allocations": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_303",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_304",
+    "allocation_usd": 82.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_599",
+  "allocations": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_1358",
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_600",
+  "allocations": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1445",
+    "allocation_usd": 50.0
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_1446",
+    "allocation_usd": 80.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_601",
+  "allocations": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_1361",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_602",
+  "allocations": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1047",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_603",
+  "allocations": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1050",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_604",
+  "allocations": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_644",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_605",
+  "allocations": [
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1053",
+    "allocation_usd": 72.0
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1054",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 38.0
+ },
+ {
+  "case_id": "case_606",
+  "allocations": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1364",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_607",
+  "allocations": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_1367",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_608",
+  "allocations": [
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1056",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_609",
+  "allocations": [
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_646",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 65.0
+ },
+ {
+  "case_id": "case_610",
+  "allocations": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1369",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_611",
+  "allocations": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_1058",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_612",
+  "allocations": [
+   {
+    "ad_id": "ad_197",
+    "scope_id": "scope_1371",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_613",
+  "allocations": [
+   {
+    "ad_id": "ad_180",
+    "scope_id": "scope_225",
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_614",
+  "allocations": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_1373",
+    "allocation_usd": 116.0
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_1373",
+    "allocation_usd": 19.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_617",
+  "allocations": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_1066",
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_618",
+  "allocations": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_1447",
+    "allocation_usd": 95.0
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_1448",
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_619",
+  "allocations": [
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_647",
+    "allocation_usd": 80.0
+   }
+  ],
+  "unallocated_usd": 80.0
+ },
+ {
+  "case_id": "case_620",
+  "allocations": [
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_1068",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_1069",
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_usd": 35.0
+ },
+ {
+  "case_id": "case_621",
+  "allocations": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_648",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_622",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1070",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_624",
+  "allocations": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_1074",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_625",
+  "allocations": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_1375",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_626",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_649",
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_627",
+  "allocations": [
+   {
+    "ad_id": "ad_203",
+    "scope_id": "scope_1377",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_628",
+  "allocations": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_1449",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_1450",
+    "allocation_usd": 90.0
+   }
+  ],
+  "unallocated_usd": 10.0
+ },
+ {
+  "case_id": "case_629",
+  "allocations": [
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_1078",
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_usd": 78.0
+ },
+ {
+  "case_id": "case_631",
+  "allocations": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1451",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_1452",
+    "allocation_usd": 50.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_632",
+  "allocations": [
+   {
+    "ad_id": "ad_168",
+    "scope_id": "scope_194",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_634",
+  "allocations": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_653",
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_635",
+  "allocations": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_654",
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_638",
+  "allocations": [
+   {
+    "ad_id": "ad_188",
+    "scope_id": "scope_1453",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_639",
+  "allocations": [
+   {
+    "ad_id": "ad_188",
+    "scope_id": "scope_1455",
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_640",
+  "allocations": [
+   {
+    "ad_id": "ad_189",
+    "scope_id": "scope_1458",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_641",
+  "allocations": [
+   {
+    "ad_id": "ad_190",
+    "scope_id": "scope_1460",
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_642",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_1462",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ },
+ {
+  "case_id": "case_643",
+  "allocations": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_1464",
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_usd": 0.0
+ }
+]

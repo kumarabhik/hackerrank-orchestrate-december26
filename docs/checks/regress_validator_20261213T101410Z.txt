@@ -1,0 +1,36 @@
+...F..F..
+======================================================================
+FAIL: test_clean_plan_passes_all_eleven (test_validator.PlantedErrors.test_clean_plan_passes_all_eleven)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\validator\test_validator.py", line 52, in test_clean_plan_passes_all_eleven
+    self.assertEqual(len(res), 11)
+AssertionError: 13 != 11
+
+======================================================================
+FAIL: test_over_shared_cap_fails_i11 (test_validator.PlantedErrors.test_over_shared_cap_fails_i11)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\validator\test_validator.py", line 61, in test_over_shared_cap_fails_i11
+    self.assertEqual(failing_for(req, good, t), [])
+AssertionError: Lists differ: ['I13_requested_test_present'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'I13_requested_test_present'
+
+- ['I13_requested_test_present']
++ []
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.048s
+
+FAILED (failures=2)
+
+  case_16 ad_69/scope_93 set to ad limit 30 + 1 -> failing: ['I5_within_ad_limit_and_scope_cap']
+
+  case_16 unallocated +0.01 -> failing: ['I1_budget_balance']
+
+  case_16 +$1 to ad_67/scope_30 (eligible=0) -> failing: ['I2_scope_in_case_and_eligible', 'I4_metrics_confirmed_and_meet_limit']
+
+  case_82 solved plan: [{'ad_variant_id': 'ad_135', 'scope': {'scope_id': 'scope_1381'}, 'allocation_usd': 72}, {'ad_variant_id': 'ad_136', 'scope': {'scope_id': 'scope_1382'}, 'allocation_usd': 38}] unallocated 15

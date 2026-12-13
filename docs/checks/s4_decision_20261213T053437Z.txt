@@ -1,0 +1,13 @@
+clock (UTC): 2026-12-13T05:34:37Z
+source: extract_compare_20261213T053322Z.txt, extract_run_20261213T053129Z.txt, extract_cache_inspect_20261213T053223Z.txt
+criterion 1, self-check 6 of 6: 6 of 6 -> met
+criterion 2, sample mismatches zero or explained: 1 mismatch(es)
+   case_636 test price per arm (USD): expected [25.0], extracted []
+   cause: the model copied the schema placeholder 'ad_N' as an ad_id and filed the per-arm test price under
+   per_ad_values; the verbatim rule rejected that item, so test_prices stayed empty (raw reply in the cache).
+criterion 3, no failed case: met (failed cases [])
+criterion 4, no unexplained rejected value: met (the one rejection is the case_636 item above)
+judgement: the cause is a defect in the extractor prompt. Any question that states a test price can lose it the
+   same way; 14 scored requests carry a test_price signal (call_budget_20261213T052130Z.txt). The fix changes
+   every cache key, so all 8 checked requests must be re-run (8 calls); this block had 1 call left.
+S4 blocked: case_636 lost its test price ($25 per arm) because the extractor prompt's 'ad_N' placeholder was copied into an item that the verbatim rule then rejected; fix the prompt and re-run the 6 self-check and 2 sample requests (8 calls) in the next block

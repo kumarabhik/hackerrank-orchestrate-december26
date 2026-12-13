@@ -1,0 +1,43 @@
+clock (UTC): 2026-12-13T09:08:17Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+daily cap 200 (default); live calls today so far 76; left today 124; pacing 30/min (default)
+gate verdicts: gate_verdicts_20261213T064935Z.json (0 sample pairs)
+token pacing: 8000 tokens per minute (GROQ_TPM default); planner max_tokens 1500
+live-call cap for this run: 47 (S4 9, planner 38); planner attempts per case: 3 (a 429 is waited out and does not count)
+   case_01   s4=ok(cache) planner=ok attempts=3 live=1 finish=['stop', 'stop', 'stop'] reasons=[['rationale is 342 characters (at most 300)'], ['comparisons[0].varied must be a list of strings']]
+   case_02   s4=no_signal planner=ok attempts=1 live=0 finish=['stop'] reasons=[]
+   case_03   s4=no_signal planner=ok attempts=1 live=0 finish=['stop'] reasons=[]
+   case_04   s4=no_signal planner=ok attempts=1 live=0 finish=['stop'] reasons=[]
+   case_05   s4=ok(cache) planner=ok attempts=1 live=0 finish=['stop'] reasons=[]
+   case_06   s4=no_signal planner=fallback attempts=3 live=1 finish=['stop', 'stop', 'stop'] reasons=[['rationale is 335 characters (at most 300)'], ['rationale is 532 characters (at most 300)'], ['rationale is 482 characters (at most 300)']]
+   case_07   s4=no_signal planner=fallback attempts=3 live=3 finish=['stop', 'stop', 'stop'] reasons=[['numbers not in the context or the request: [143]'], ['numbers not in the context or the request: [26, 143]'], ['rationale is 359 characters (at most 300)']]
+   case_08   s4=ok planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_09   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_10   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_11   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_12   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_13   s4=no_signal planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['rationale is 349 characters (at most 300)']]
+   case_14   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_15   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_16   s4=no_signal planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['rationale is 324 characters (at most 300)']]
+   case_17   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_18   s4=no_signal planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['rationale is 310 characters (at most 300)']]
+   case_19   s4=no_signal planner=ok attempts=3 live=3 finish=['stop', 'stop', 'stop'] reasons=[['rationale is 312 characters (at most 300)'], ['rationale is 323 characters (at most 300)']]
+   case_20   s4=no_signal planner=fallback attempts=3 live=3 finish=['stop', 'stop', 'stop'] reasons=[['numbers not in the context or the request: [21.3, 24.3, 87]'], ['numbers not in the context or the request: [34, 80.4, 82.5, 87]'], ['numbers not in the context or the request: [87]']]
+   case_21   s4=no_signal planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['numbers not in the context or the request: [4.12, 4.44]']]
+   case_22   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_23   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_24   s4=ok planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[["comparisons[0] analyzed comparison_id 'outcome-report_780' is not a completed comparison in the context"]]
+   case_25   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_26   s4=no_signal planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['numbers not in the context or the request: [30]']]
+   case_27   s4=no_signal planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['numbers not in the context or the request: [494, 578]']]
+   case_28   s4=ok(cache) planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_29   s4=no_signal planner=stopped attempts=2 live=1 finish=['stop', ''] reasons=[['rationale is 310 characters (at most 300)'], 'CallCapExceeded: groq: live call cap of 38 reached; call ref']
+
+live calls: S4 2, planner 38, total 40 (cap 47); S4: {'requests': 29, 'with_signal': 5, 'ok': 5, 'failed': [], 'live_calls': 2, 'cache_hits': 3, 'rejected_values': 0}
+429 waits: 0 (seconds requested []); token-window waits: 32 (total 1050.3 s)
+planner cache hits: 8
+STOP at case_29: stopped (CallCapExceeded: groq: live call cap of 38 reached; call refused). Cases done are cached; resume with: python -B -I docs/checks/planner_samples_run.py --cap 150
+
+written: docs/checks/planner_samples_20261213T090817Z.txt

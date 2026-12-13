@@ -1,0 +1,10 @@
+clock (UTC): 2026-12-13T10:54:02Z
+GROQ_API_KEY: set / .env
+GROQ_VISION_MODEL: set / .env
+GROQ_VISION_MODEL in the latest live list (groq_models_20261213T053027Z.txt): True
+live calls today 147 of 200; run cap 1
+unique images 56; of them used by ads in requests with a creative requirement 13; already stored 0
+   2ac05aa5357c stored (198 output tokens, finish stop): This advertisement features a storefront for an Amul Ice-cream Parlour. The setting is a m
+
+result: {'stored': 1, 'not reached (cap)': 55}; live calls 1; 429 waits 0
+images captioned (stored) now: 1 of 56; remaining images 55; videos not started (only after all images)

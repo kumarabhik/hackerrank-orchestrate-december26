@@ -1,0 +1,21 @@
+clock (UTC): 2026-12-13T06:15:10Z; draft: draft_scored_after_20261213T060130Z.csv
+verdicts: PASS 209, PENDING 289, WARN 2, FAIL 0
+
+PENDING cases: 289; count per pending stage (a case can wait on several):
+   planner text (S5)            289
+   creative gate (S2a)          11
+   directive extraction (S4)    178
+   media (S6)                   84
+   combinations: {'planner text (S5) + directive extraction (S4)': 112, 'planner text (S5)': 88, 'planner text (S5) + directive extraction (S4) + media (S6)': 66, 'planner text (S5) + media (S6)': 12, 'planner text (S5) + creative gate (S2a) + media (S6)': 6, 'planner text (S5) + creative gate (S2a)': 5}
+
+PASS cases: 209; count per pending stage (a case can wait on several):
+   planner text (S5)            0
+   creative gate (S2a)          0
+   directive extraction (S4)    102
+   media (S6)                   8
+   combinations: {'none': 101, 'directive extraction (S4)': 100, 'media (S6)': 6, 'directive extraction (S4) + media (S6)': 2}
+
+E8 shared-cap check ran on 18 requests; over the cap: 0
+   case_82: E8 shared cap $110 (effective 2026-10-05) on ['ad_135', 'ad_136'] across scopes ['scope_1381', 'scope_1382'] (named ads delivered in ['scope_1381', 'scope_1382']): allocated 110: ok
+   case_143: E8 shared cap $145 (effective 2026-02-03) on ['ad_113', 'ad_114'] across scopes ['scope_1385', 'scope_1386'] (named ads delivered in ['scope_1385', 'scope_1386']): allocated 145: ok
+   case_165: E8 shared cap $125 (effective 2026-10-05) on ['ad_135', 'ad_136'] across scopes ['scope_1388', 'scope_1389'] (named ads delivered in ['scope_1388', 'scope_1389']): allocated 125: ok

@@ -1,0 +1,21 @@
+clock (UTC): 2026-12-13T10:54:15Z
+GROQ_API_KEY: set / .env
+GROQ_VISION_MODEL: set / .env
+GROQ_VISION_MODEL in the latest live list (groq_models_20261213T053027Z.txt): True
+live calls today 148 of 200; run cap 24
+unique images 56; of them used by ads in requests with a creative requirement 13; already stored 1
+   4dca61a27eee stored (113 output tokens, finish stop): A woman with long, reddish-brown braided hair and a black top is shown in profile, interac
+   6caf158879b1 stored (110 output tokens, finish stop): This image displays a modern data center aisle. Rows of tall, black server racks line both
+   92e01a8abb73 stored (93 output tokens, finish stop): A woman with shoulder-length blonde hair, wearing a rust-colored sweater and a long neckla
+   93190b1a7435 stored (475 output tokens, finish stop): This DraftKings advertisement features a dark, textured background with a faint football f
+   9c4da10e0bec stored (160 output tokens, finish stop): This advertisement features a bright red Amul dairy kiosk set against a light blue sky wit
+   a2487de8a1e3 stored (109 output tokens, finish stop): A man in a red sweater and dark trousers reclines in a large, curved grey armchair, his fe
+   a2df500572ea stored (116 output tokens, finish stop): This minimalist advertisement features a series of Apple AirPods Max headphones arranged i
+   b277ccf313c8 stored (101 output tokens, finish stop): A young Black woman with braided hair leans against a white block, holding a black smartph
+   c926cfa43976 stored (109 output tokens, finish stop): Two Black models pose in a rustic room with yellow walls. One sits on a red speaker box we
+   e800580c8f71 stored (264 output tokens, finish stop): This vertical advertisement features a dark, textured background resembling overlapping sc
+   ed212e2f50c4 stored (179 output tokens, finish stop): Two Apple Watch Series 12 smartwatches are displayed against a plain white background. One
+   f0a4bc247d0a FAILED: CallCapExceeded: groq: live call cap of 24 reached; call refused
+
+result: {'cache': 1, 'stored': 11, 'failed': 0, 'not reached (cap)': 44}; live calls 24; 429 waits 13
+images captioned (stored) now: 12 of 56; remaining images 44; videos not started (only after all images)

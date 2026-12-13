@@ -1,0 +1,51 @@
+clock (UTC): 2026-12-13T06:46:36Z
+
+== Test files (last full run = this run)
+   code/evaluation/test_evaluator.py      tests  14  passed
+   code/evaluation/test_main.py           tests   2  passed
+   code/evidence/test_evidence.py         tests   8  passed
+   code/extract/test_extract.py           tests  20  passed
+   code/gate/test_gate.py                 tests  10  passed
+   code/gate/test_guard.py                tests   5  passed
+   code/providers/test_envconfig.py       tests  11  passed
+   code/providers/test_providers.py       tests  22  passed
+   code/solver/test_milp.py               tests   9  passed
+   code/solver/test_rationale.py          tests   5  passed
+   code/validator/test_validator.py       tests   9  passed
+   code/writer/test_nullzero.py           tests   4  passed
+   code/writer/test_writer.py             tests   6  passed
+full offline suite: 125 of 125 tests passed across 13 test files
+
+== Modules under code/ (one row per file)
+   module                           tested  how       test files (tests in them; passed)
+   code/evaluation/evaluator.py     yes     indirect  test_evaluator.py (14; yes)
+   code/evaluation/main.py          yes     subprocess test_main.py (2; yes)
+   code/evidence/__init__.py        yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_evidence.py (8; yes); test_validator.py (9; yes)
+   code/evidence/data.py            yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_evidence.py (8; yes); test_validator.py (9; yes)
+   code/evidence/pack.py            yes     indirect  test_evaluator.py (14; yes); test_main.py (2; yes); test_evidence.py (8; yes); test_validator.py (9; yes)
+   code/extract/__init__.py         yes     direct    test_evaluator.py (14; yes); test_extract.py (20; yes)
+   code/extract/extractor.py        yes     direct    test_evaluator.py (14; yes); test_extract.py (20; yes)
+   code/extract/signals.py          yes     indirect  test_evaluator.py (14; yes); test_extract.py (20; yes)
+   code/gate/__init__.py            yes     direct    test_evaluator.py (14; yes); test_gate.py (10; yes); test_guard.py (5; yes); test_writer.py (6; yes)
+   code/gate/creative.py            yes     indirect  test_evaluator.py (14; yes); test_gate.py (10; yes); test_guard.py (5; yes); test_writer.py (6; yes)
+   code/gate/guard.py               yes     direct    test_guard.py (5; yes); test_writer.py (6; yes)
+   code/gate/requirements.py        yes     indirect  test_evaluator.py (14; yes); test_guard.py (5; yes); test_writer.py (6; yes)
+   code/main.py                     yes     subprocess test_guard.py (5; yes)
+   code/providers/__init__.py       yes     direct    test_extract.py (20; yes); test_gate.py (10; yes); test_envconfig.py (11; yes); test_providers.py (22; yes)
+   code/providers/base.py           yes     indirect  test_extract.py (20; yes); test_gate.py (10; yes); test_envconfig.py (11; yes); test_providers.py (22; yes)
+   code/providers/envconfig.py      yes     indirect  test_extract.py (20; yes); test_gate.py (10; yes); test_envconfig.py (11; yes); test_providers.py (22; yes)
+   code/providers/groq_provider.py  yes     indirect  test_extract.py (20; yes); test_gate.py (10; yes); test_envconfig.py (11; yes); test_providers.py (22; yes)
+   code/providers/openai_provider.py yes     indirect  test_extract.py (20; yes); test_gate.py (10; yes); test_envconfig.py (11; yes); test_providers.py (22; yes)
+   code/solver/__init__.py          yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_milp.py (9; yes); test_rationale.py (5; yes); test_validator.py (9; yes); test_nullzero.py (4; yes); test_writer.py (6; yes)
+   code/solver/allocate.py          yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_validator.py (9; yes); test_nullzero.py (4; yes)
+   code/solver/flags.py             yes     indirect  test_evaluator.py (14; yes); test_main.py (2; yes); test_milp.py (9; yes); test_rationale.py (5; yes); test_validator.py (9; yes); test_nullzero.py (4; yes); test_writer.py (6; yes)
+   code/solver/milp.py              yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_milp.py (9; yes); test_rationale.py (5; yes); test_validator.py (9; yes); test_nullzero.py (4; yes); test_writer.py (6; yes)
+   code/solver/rationale.py         yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_rationale.py (5; yes); test_validator.py (9; yes); test_nullzero.py (4; yes); test_writer.py (6; yes)
+   code/solver/textcaps.py          yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_milp.py (9; yes); test_validator.py (9; yes); test_nullzero.py (4; yes)
+   code/validator/__init__.py       yes     direct    test_evaluator.py (14; yes); test_validator.py (9; yes)
+   code/validator/checks.py         yes     indirect  test_evaluator.py (14; yes); test_validator.py (9; yes)
+   code/writer/__init__.py          yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_validator.py (9; yes); test_nullzero.py (4; yes); test_writer.py (6; yes)
+   code/writer/csvfile.py           yes     indirect  test_evaluator.py (14; yes); test_main.py (2; yes); test_validator.py (9; yes); test_nullzero.py (4; yes); test_writer.py (6; yes)
+   code/writer/format.py            yes     direct    test_evaluator.py (14; yes); test_main.py (2; yes); test_validator.py (9; yes); test_nullzero.py (4; yes); test_writer.py (6; yes)
+
+modules: 29; with tests: 29; without: 0 []

@@ -1,0 +1,16 @@
+test_atomic_failure_leaves_old_file_and_no_temp (test_writer.Writer.test_atomic_failure_leaves_old_file_and_no_temp) ... ok
+test_compact_utf8_json_and_int_money (test_writer.Writer.test_compact_utf8_json_and_int_money) ... ok
+test_header_is_exactly_dataset_output_csv (test_writer.Writer.test_header_is_exactly_dataset_output_csv) ... ok
+test_lf_line_endings_and_round_trip (test_writer.Writer.test_lf_line_endings_and_round_trip) ... C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\writer\test_writer.py:49: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\kumar\\AppData\\Local\\Temp\\tmp_efh9yi_\\draft.csv' mode='r' encoding='utf-8'>
+  back = list(csv.DictReader(open(p, encoding="utf-8", newline="")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_root_output_refused_when_guard_fails (test_writer.Writer.test_root_output_refused_when_guard_fails) ... ok
+test_root_output_refused_without_go_ahead (test_writer.Writer.test_root_output_refused_without_go_ahead) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.073s
+
+OK
+
+  refusal: refusing to write output.csv: STOPPED: GROQ_API_KEY is not set, and 1 requests have 1 text or mixed creative requirements ({'text': 1}). Without the key the creative gate marks those ads unknown and excludes them by rule, so the plans would be wrong. No output was written. Set GROQ_API_KEY in the environment or in .env at the repository root and run again.

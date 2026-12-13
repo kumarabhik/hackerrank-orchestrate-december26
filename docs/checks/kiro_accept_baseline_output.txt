@@ -1,0 +1,43 @@
+======================================================================
+task01
+======================================================================
+RESULT task01: NOT DELIVERED (code/tests/test_solver.py missing)
+======================================================================
+task02
+======================================================================
+RESULT task02: NOT DELIVERED (code/tests/test_cutoff.py missing (and P1.3 not done))
+======================================================================
+task03
+======================================================================
+RESULT task03: NOT DELIVERED (code/providers/test_providers_extra.py missing)
+======================================================================
+task04
+======================================================================
+RESULT task04: NOT DELIVERED (code/README.md missing)
+======================================================================
+task05
+======================================================================
+RESULT task05: NOT DELIVERED (code/prompts/ missing)
+======================================================================
+task06
+======================================================================
+RESULT task06: NOT DELIVERED (code/evaluation/main.py empty)
+======================================================================
+task07
+======================================================================
+RESULT task07: NOT DELIVERED (code/evaluation/test_evaluation.py missing)
+======================================================================
+task08
+======================================================================
+RESULT task08: NOT DELIVERED (build_usage_report.py or pricing.json missing)
+
+| task | result | note |
+|---|---|---|
+| task01 | NOT DELIVERED | code/tests/test_solver.py missing |
+| task02 | NOT DELIVERED | code/tests/test_cutoff.py missing (and P1.3 not done) |
+| task03 | NOT DELIVERED | code/providers/test_providers_extra.py missing |
+| task04 | NOT DELIVERED | code/README.md missing |
+| task05 | NOT DELIVERED | code/prompts/ missing |
+| task06 | NOT DELIVERED | code/evaluation/main.py empty |
+| task07 | NOT DELIVERED | code/evaluation/test_evaluation.py missing |
+| task08 | NOT DELIVERED | build_usage_report.py or pricing.json missing |

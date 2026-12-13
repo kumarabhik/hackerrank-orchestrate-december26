@@ -1,0 +1,43 @@
+test_fallback_after_three_failures_keeps_decision_and_records_it (test_planner.Attempts.test_fallback_after_three_failures_keeps_decision_and_records_it) ... ok
+test_retry_with_reasons_then_success (test_planner.Attempts.test_retry_with_reasons_then_success) ... ok
+test_three_provider_errors_stop_without_fallback_text (test_planner.Attempts.test_three_provider_errors_stop_without_fallback_text) ... ok
+test_brief_and_completed_comparison_case_01 (test_planner.Context.test_brief_and_completed_comparison_case_01) ... ok
+test_feasibility_matches_worked_636_and_637 (test_planner.Context.test_feasibility_matches_worked_636_and_637) ... ok
+test_segment_window_case_34 (test_planner.Context.test_segment_window_case_34) ... ok
+test_number_not_in_evidence_still_rejected (test_planner.Per100.test_number_not_in_evidence_still_rejected) ... FAIL
+test_per_100_unit_accepted_when_listed (test_planner.Per100.test_per_100_unit_accepted_when_listed) ... FAIL
+test_good_reply_accepted_and_decision_cells_unchanged (test_planner.Reply.test_good_reply_accepted_and_decision_cells_unchanged) ... ok
+test_invented_number_unknown_id_bad_timestamp_rejected (test_planner.Reply.test_invented_number_unknown_id_bad_timestamp_rejected) ... ok
+
+======================================================================
+FAIL: test_number_not_in_evidence_still_rejected (test_planner.Per100.test_number_not_in_evidence_still_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\planner\test_planner.py", line 160, in test_number_not_in_evidence_still_rejected
+    self.assertTrue(errs and "100" in errs[0] and "133" in errs[0])
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_per_100_unit_accepted_when_listed (test_planner.Per100.test_per_100_unit_accepted_when_listed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\planner\test_planner.py", line 151, in test_per_100_unit_accepted_when_listed
+    self.assertNotIn(100.0, allowed_numbers(ctx))          # 100 is not a value in this case's evidence
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 100.0 unexpectedly found in {0.0, 0.71, 1.0, 0.7, 1.84, 2.0, 1.8, 3.0, 4.0, 5.3, 5.0, 5.28, 6.0, 7.1, 7.0, 7.14, 9.0, 10.0, 11.0, 15.0, 17.0, 18.0, 280.0, 24.0, 29.0, 549.0, 8.0, 42.0, 301.0, 48.0, 54.0, 580.0, 980.0, 598.0, 7.8, 100.0, 2026.0, 1.99}
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.054s
+
+FAILED (failures=2)
+
+  fallback -> status fallback, calls 3, rationale tail: elds left empty. Last reason: creative_recommendations must be a list of objects; comparisons must be a list of objects.
+
+  case_01 ab-test_01 arms (cost per outcome, uninstall %): [(6, 12), (9, 4)]
+  case_636 feasibility {'per_arm_usd': 25, 'arms': 2, 'estimated_cost_usd': 50, 'available_for_test_usd': 60, 'fits_budget': True, 'shortfall_usd': 0, 'room_above_test_usd': 10, 'per_arm_affordable_usd': 30}
+  case_637 feasibility {'per_arm_usd': 25, 'arms': 2, 'estimated_cost_usd': 50, 'available_for_test_usd': 30, 'fits_budget': False, 'shortfall_usd': 20, 'room_above_test_usd': 0, 'per_arm_affordable_usd': 15}
+  case_34 video-segment_473: 00:04–00:07.8 clicks 29 starts 549 per 100 5.28
+  unlisted numbers -> ['numbers not in the context or the request: [133]']
+
+  merged proposed test: cost 50 available 60 fits True
+  rejected for: ["creative_recommendations[0].source_id 'video-segment_99999' is not in the context", 'creative_recommendations[0].reference timestamp 00:05 is not a segment bound in the context', 'creative_recommendations[0].reference timestamp 00:09 is not a segment bound in the context', 'comparisons[0] proposed comparison_id must be null', 'numbers not in the context or the request: [47.3]']

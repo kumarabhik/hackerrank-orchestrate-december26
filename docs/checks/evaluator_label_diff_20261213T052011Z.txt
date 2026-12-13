@@ -1,0 +1,21 @@
+clock (UTC): 2026-12-13T05:20:11Z
+before: docs/checks/evaluator_samples_20261212T200902Z.txt  after: fresh run on docs/checks/sample_writer_20261212T200621Z.csv
+BEFORE (37 samples): PASS 22, PENDING 0, WARN 15, FAIL 0
+AFTER  (37 samples): PASS 23, PENDING 14, WARN 0, FAIL 0
+label changes: 15
+   case_01   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_03   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_08   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_10   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_11   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_13   WARN -> PASS   before: no allocation   |   after: no allocation, matching the worked sample
+   case_17   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_20   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_24   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_28   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_32   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_33   WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_34   WARN -> PENDING   before: no allocation; question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet; no allocation, matching the worked sample
+   case_636  WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+   case_637  WARN -> PENDING   before: question asks for a test or creative change; text stages (S5) not built yet   |   after: question asks for a test or creative change; needs the text stage (S5), not built yet
+cases in both files: 37 of 37

@@ -1,0 +1,35 @@
+test_40_call_cap (test_gate.CapAndCache.test_40_call_cap) ... ok
+test_cache_hit_makes_no_second_call (test_gate.CapAndCache.test_cache_hit_makes_no_second_call) ... ok
+test_full_keyword_coverage_with_model_unknown_stays_unknown (test_gate.KeywordsNeverPass.test_full_keyword_coverage_with_model_unknown_stays_unknown) ... ok
+test_full_keyword_coverage_without_a_model_is_unknown (test_gate.KeywordsNeverPass.test_full_keyword_coverage_without_a_model_is_unknown) ... FAIL
+test_no_key_makes_no_call_and_says_so (test_gate.NoKey.test_no_key_makes_no_call_and_says_so) ... ok
+test_visual_requirement_never_reaches_the_model (test_gate.NoKey.test_visual_requirement_never_reaches_the_model) ... ok
+test_mixed_pass_is_capped_to_unknown (test_gate.Verdicts.test_mixed_pass_is_capped_to_unknown) ... ok
+test_non_verbatim_quote_rejected_and_counted (test_gate.Verdicts.test_non_verbatim_quote_rejected_and_counted) ... ok
+test_quote_from_cta_is_accepted (test_gate.Verdicts.test_quote_from_cta_is_accepted) ... ok
+test_verbatim_quote_accepted (test_gate.Verdicts.test_verbatim_quote_accepted) ... ok
+
+======================================================================
+FAIL: test_full_keyword_coverage_without_a_model_is_unknown (test_gate.KeywordsNeverPass.test_full_keyword_coverage_without_a_model_is_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\kumar\Downloads\XOXO\hackerrank(2)\hackerrank-orchestrate-december26\code\gate\test_gate.py", line 96, in test_full_keyword_coverage_without_a_model_is_unknown
+    self.assertEqual(cov, 1.0)
+AssertionError: 0.75 != 1.0
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.546s
+
+FAILED (failures=1)
+
+  45 distinct prompts -> live calls=40, client calls=40, refused=5
+
+  same prompt twice -> client calls=1, second cache_hit=True
+
+  keyword coverage=0.75, no model -> verdict=unknown
+
+  no key -> status='gate skipped: no GROQ_API_KEY'; text=unknown (gate skipped: no GROQ_API_KEY); mixed=unknown; visual=unknown (visual-only requirement; not judged (no vision model))
+
+  paraphrased quote -> verdict=unknown reason='quote is not a verbatim substring of ad_copy or cta'
+
+  verbatim quote -> verdict=pass quote='Plan cost and capacity' rejected=False

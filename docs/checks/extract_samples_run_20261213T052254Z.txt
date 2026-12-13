@@ -1,0 +1,7 @@
+clock (UTC): 2026-12-13T05:22:54Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+latest live list: groq_models_20261213T051804Z.txt; GROQ_TEXT_MODEL in it: False
+latest live check: groq_live_check_20261213T051804Z.txt; it printed 'match' for this id: False
+Blocked: GROQ_TEXT_MODEL is not a live-confirmed id. Save the chosen id in .env, re-run docs/checks/groq_live_check.py, then this script. No call made.
+live calls in this run: 0

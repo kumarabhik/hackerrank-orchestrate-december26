@@ -1,0 +1,4 @@
+prompt version planner-v1; context sha256 2814c65512b1
+case_01 first attempt: Groq input_tokens 2840; prompt characters 11043; utf-8 bytes 11080
+bytes per reported token 3.901; characters per reported token 3.888
+estimator ceil(utf8_bytes / 3) gives 3694 (over-estimates when bytes/token > 3)

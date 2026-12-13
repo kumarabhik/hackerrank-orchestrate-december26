@@ -1,0 +1,16 @@
+clock (UTC): 2026-12-12T18:46:07Z
+-- static checks of docs/checks/provider_smoke.py (protected, read only)
+   provider_smoke.py:21: CAP = 5
+   provider_smoke.py:47: if not os.environ.get("GROQ_API_KEY", "").strip():
+   provider_smoke.py:50: p = GroqProvider(live_call_cap=CAP)
+   provider_smoke.py:97: if not os.environ.get("OPENAI_API_KEY", "").strip():
+   provider_smoke.py:100: p = OpenAIProvider(live_call_cap=CAP)
+live-call cap is 5: True
+key read only through os.environ.get(...).strip() for presence: True (2 lines)
+output lines that could print an environment value or key: 0 []
+the provider reads the key from the environment only: True
+-- run (Groq only; OpenAI is not called in Block 2b)
+smoke test skipped: no GROQ_API_KEY
+API clients built: 0; live calls: groq=0 (cap 5)
+no call made: True
+provider_smoke_output.txt written by this run: False

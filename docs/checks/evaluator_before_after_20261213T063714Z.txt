@@ -1,0 +1,17 @@
+clock (UTC): 2026-12-13T06:37:14Z
+samples BEFORE (recorded, evaluator_label_diff_20261213T052011Z.txt): PASS 23, PENDING 14, WARN 0, FAIL 0
+samples AFTER  (fresh, sample_writer_20261213T063643Z.csv): PASS 19, PENDING 18, WARN 0, FAIL 0
+drafts written: draft_scored_before_20261213T063714Z.csv, draft_scored_after_20261213T063714Z.csv (500 rows each)
+scored BEFORE (no shared-cap constraint): PASS 101, PENDING 388, WARN 2, FAIL 9
+scored AFTER  (shared caps as hard constraints): PASS 101, PENDING 397, WARN 2, FAIL 0
+verdict changes on the scored set: 9
+   case_82: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+   case_207: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+   case_221: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+   case_332: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+   case_333: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+   case_375: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+   case_392: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+   case_416: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+   case_523: FAIL -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4
+scored FAIL verdicts after: 0 []

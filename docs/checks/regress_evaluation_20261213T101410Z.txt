@@ -1,0 +1,25 @@
+................
+----------------------------------------------------------------------
+Ran 16 tests in 1.689s
+
+OK
+  late + unknown citation -> FAIL unknown ids ['ad-limit_999999'] | records after as_of ['outcome-report_01@2026-05-29']
+
+  case_13 -> PASS: no allocation, matching the worked sample
+
+  case_34 -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; depends on unfinished stage(s) S4, S6; no allocation, matching the worked sample
+
+  wrong spend -> FAIL ad_03/scope_54 spend_usd 66.0 vs 65.0
+
+  case_170 measured secondary 0 -> PENDING
+  case_58 pending primary written as 0 -> FAIL: ad_184/scope_241 primary.value 0 vs None
+  case_16 funds scope_30 (eligible=0) -> FAIL: funded scope not in the case or not eligible: ['scope_30']
+
+  case_82 over the shared cap -> FAIL: over the shared cap: shared cap $110 (effective 2026-10-05) on ['ad_135', 'ad_136'] across scopes ['scope_1381', 'scope_1382'] (named ads de
+  case_02 allocation +$20 with unallocated -3 -> FAIL: total allocation 174 above the budget 171 (unallocated -3)
+
+  case_36 depends on S4 only, stage not done -> PENDING: depends on unfinished stage(s) S4
+  case_36 with S4 done -> PASS
+  case_49 no dependency -> PASS
+
+  exit=0; TOTAL cases 37: PASS 19, PENDING 18, WARN 0, FAIL 0; requests with no row: 0; file written: True

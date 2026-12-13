@@ -1,0 +1,20 @@
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.862s
+
+OK
+
+  45 distinct prompts -> live calls=40, client calls=40, refused=5
+
+  same prompt twice -> client calls=1, second cache_hit=True
+
+  keyword coverage=1.00, no model -> verdict=unknown
+
+  no key -> status='gate skipped: no GROQ_API_KEY'; text=unknown (gate skipped: no GROQ_API_KEY); mixed=unknown; visual=unknown (visual-only requirement; not judged (no vision model))
+
+  paraphrased quote -> verdict=unknown reason='quote is not a verbatim substring of ad_copy or cta'
+
+  verbatim quote -> verdict=pass quote='Plan cost and capacity' rejected=False
+
+  exit=2
+  stderr: STOPPED: GROQ_API_KEY is not set, and 11 requests have 11 text or mixed creative requirements ({'mixed': 6, 'text': 5}). Without the key the creative gate marks those ads unknown and excludes them by rule, so the plans would be wrong. No output was written. Set GROQ_API_KEY in the environment or in .env at the repository root and run again.

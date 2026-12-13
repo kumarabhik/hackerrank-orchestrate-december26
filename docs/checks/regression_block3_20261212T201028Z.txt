@@ -1,0 +1,11 @@
+clock (UTC): 2026-12-12T20:10:28Z
+code/providers/test_providers.py   ran  19  OK  warnings: 0
+code/providers/test_envconfig.py   ran  11  OK  warnings: 0
+code/gate/test_gate.py             ran  10  OK  warnings: 0
+code/gate/test_guard.py            ran   5  OK  warnings: 0
+code/solver/test_rationale.py      ran   5  OK  warnings: 0
+code/evidence/test_evidence.py     ran   8  OK  warnings: 0
+code/writer/test_writer.py         ran   6  OK  warnings: 0
+code/validator/test_validator.py   ran   8  OK  warnings: 0
+code/evaluation/test_evaluator.py  ran   4  OK  warnings: 0
+TOTAL tests: 76; all suites OK: True

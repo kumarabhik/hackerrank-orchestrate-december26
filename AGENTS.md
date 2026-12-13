@@ -61,3 +61,19 @@ Follow [SUBMISSION.md](SUBMISSION.md) for local artifacts and uploads, and [agen
 Participants can upload manually from the HackerRank challenge page or ask for MCP-assisted upload. Present both options when asked how to submit. MCP is optional for browser upload.
 
 For upload slots, accepted formats, and deadlines, use the official December challenge page or the selected challenge's live Orchestrate MCP context. When asked where to submit, give the verified December challenge URL if available. If the URL or a deadline cannot be verified, say it is unavailable. Give a deadline with its timezone when the official source provides one.
+
+## Working rules v3
+
+Added by the coding agent for master prompt v3. The original text above is unchanged; a copy is at `docs/checks/AGENTS_original.md`.
+
+- **R1.** Before any change, read: AGENTS.md, problem_statement.md, SUBMISSION.md, README.md (and any README in dataset/ or docs/), agent_trace_instructions.md, log.txt, docs/DESIGN.md, docs/DECISIONS.md, docs/VERIFICATION.md, every docs/checks/*_output.txt, and the other non-draft markdown files. If a file is added later, read it too.
+- **R2.** Blocks have 10 to 20 steps. Blocks that change the solver or any figure have at most 15 steps.
+- **R3.** Every number is printed by a script in docs/checks/. No hardcoded answers.
+- **R4.** Never edit these protected files: everything under dataset/ (including sample_output.csv and sample_marketing_requests.csv), docs/DESIGN.md, docs/DECISIONS.md and docs/VERIFICATION.md. New versions are written as `*_v2.md` or `*_v3.md`.
+- **R5.** API keys come only from environment variables (GROQ_API_KEY, OPENAI_API_KEY). Never write a key to a file, log, trace, error message or printed output. Before finishing a session, grep docs/, code/ and log.txt for common key patterns and print the count (it must be 0).
+- **R6.** Do not commit unless the user asks. Do not write output.csv unless the user asks. Do not call a paid API without its key set. Cap live calls at 5 per provider in smoke tests.
+- **R7.** Every session appends one entry to log.txt: timestamp, user prompt, a labelled summary of the response, actions taken, and context. Append only; keep the existing content.
+- **R8.** Each Kiro task file (docs/kiro/TASK_NN.md) has a goal, exact input files, an exact output path and an acceptance command. A Kiro result is accepted only after the claude-code side runs that command and prints the result.
+- **R9.** Use graphify only if it is installed and working. The current status is recorded in docs/system.md under "Tools: graphify". If it does not work, say so there and continue without it.
+- **R10.** Commands must work on Windows and Linux. Use `python` or `py`, quote paths that contain spaces, and do not depend on a shell-specific feature.
+- **R11.** A failed check is not patched. Fix the cause, re-run the check, and print both runs.

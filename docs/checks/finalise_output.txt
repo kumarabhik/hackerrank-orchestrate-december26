@@ -1,0 +1,611 @@
+
+==============================================================================
+1a. Creative requirements in question text (rule-based extractor)
+==============================================================================
+  case_61   [placement-approval requirement] "football-season first-app-session explainer"
+  case_64   [placement-approval requirement] "views-without-conversions creative and copy"
+  case_132  [placement-approval requirement] "Apple Watch close-up"
+  case_157  [placement-approval requirement] "first app order browsing wording and visual"
+  case_171  [placement-approval requirement] "weekend retailer availability multipack video"
+  case_242  [placement-approval requirement] "early-access drop wording and visual"
+  case_257  [placement-approval requirement] "Battle Royale first-session explainer"
+  case_267  [placement-approval requirement] "cost and capacity sizing guide message"
+  case_276  [placement-approval requirement] "AI factory build and infrastructure guide message"
+  case_304  [placement-approval requirement] "QuietComfort Coastal Collection headphones creative"
+  case_326  [placement-approval requirement] "scheduled-post preview wording with checklist"
+  case_407  [placement-approval requirement] "Country Home play-focused creative"
+  case_451  [placement-approval requirement] "Cozy Cottage unboxing or gift-focused copy"
+  case_452  [placement-approval requirement] "Parbhani participating parlour wording and storefront creative"
+  case_516  [placement-approval requirement] "AirPods Max 2 creative"
+  case_572  [placement-approval requirement] "first sandbox publish walkthrough copy"
+  case_581  [placement-approval requirement] "festive get-together multipack video"
+  case_595  [placement-approval requirement] "Panchvati, Nashik parlour wording and storefront creative"
+  case_599  [placement-approval requirement] "calendar-first text proof with no checklist"
+  case_610  [placement-approval requirement] "Coastal Collection open-ear earbuds still"
+
+question-text pointers to a requirement stated elsewhere (no content in the question): 36 requests
+  case_52   pointer: ['artwork clearance', 'what must be displayed if you fund either supplied caption']
+  case_61   pointer: ['what exactly should we keep visible']
+  case_64   pointer: ['what exactly should we keep visible']
+  case_75   pointer: ['visual cue must survive a refresh']
+  case_86   pointer: ['approved context']
+  case_93   pointer: ['active inventory requirement']
+  case_132  pointer: ['what exactly should we keep visible']
+  case_157  pointer: ['what exactly should we keep visible']
+  case_171  pointer: ['what exactly should we keep visible']
+  case_237  pointer: ['on-screen wording must be retained']
+  case_242  pointer: ['what exactly should we keep visible']
+  case_246  pointer: ['current production clearance']
+  case_257  pointer: ['what exactly should we keep visible']
+  case_267  pointer: ['what exactly should we keep visible']
+  case_268  pointer: ['keeps the required screen']
+  case_276  pointer: ['what exactly should we keep visible']
+  case_304  pointer: ['what exactly should we keep visible']
+  case_305  pointer: ['inside the clearance']
+  case_326  pointer: ['what exactly should we keep visible']
+  case_376  pointer: ['current account clearance']
+  case_379  pointer: ['current production clearance']
+  case_397  pointer: ['approved context']
+  case_407  pointer: ['what exactly should we keep visible']
+  case_409  pointer: ['inside the clearance']
+  case_451  pointer: ['what exactly should we keep visible']
+  case_452  pointer: ['what exactly should we keep visible']
+  case_454  pointer: ['active inventory requirement']
+  case_457  pointer: ['artwork clearance', 'what must be displayed if you fund either supplied caption']
+  case_516  pointer: ['what exactly should we keep visible']
+  case_536  pointer: ['current account clearance']
+  case_572  pointer: ['what exactly should we keep visible']
+  case_581  pointer: ['what exactly should we keep visible']
+  case_595  pointer: ['what exactly should we keep visible']
+  case_599  pointer: ['what exactly should we keep visible']
+  case_610  pointer: ['what exactly should we keep visible']
+  case_627  pointer: ['keeps the required screen']
+
+manual-review candidates (no requirement extracted, but creative-type words present): 285
+  case_01: ['opening', 'video']
+  case_02: ['show']
+  case_03: ['creative']
+  case_05: ['still']
+  case_08: ['show']
+  case_09: ['copy']
+  case_10: ['creative', 'still']
+  case_12: ['show']
+  case_15: ['shows', 'still']
+  case_16: ['show']
+  case_17: ['creative', 'wording']
+  case_18: ['show']
+  case_20: ['creative', 'show']
+  case_24: ['shows']
+  case_26: ['show']
+  case_27: ['show']
+  case_28: ['still']
+  case_29: ['show']
+  case_30: ['copy']
+  case_31: ['show', 'still']
+  case_32: ['still']
+  case_33: ['creative']
+  case_34: ['opening']
+  case_37: ['creative']
+  case_38: ['creative']
+  case_41: ['creative']
+  case_47: ['creative']
+  case_48: ['creative']
+  case_52: ['artwork', 'caption', 'opening']
+  case_55: ['creative']
+  case_60: ['creative']
+  case_68: ['creative', 'still']
+  case_71: ['copy', 'creative', 'image']
+  case_72: ['creative', 'still']
+  case_75: ['visual']
+  case_77: ['creative']
+  case_78: ['copy', 'creative', 'image', 'still']
+  case_80: ['creative']
+  case_82: ['creative', 'show']
+  case_83: ['creative']
+  case_85: ['creative']
+  case_86: ['copy', 'creative', 'image', 'opening']
+  case_88: ['opening']
+  case_89: ['creative']
+  case_93: ['copy', 'creative', 'image']
+  case_100: ['creative']
+  case_101: ['image', 'visual']
+  case_103: ['artwork']
+  case_106: ['creative', 'still']
+  case_107: ['still']
+  case_109: ['creative']
+  case_111: ['creative']
+  case_112: ['creative']
+  case_116: ['creative']
+  case_119: ['creative']
+  case_123: ['creative']
+  case_124: ['creative']
+  case_126: ['copy', 'creative', 'image']
+  case_127: ['copy', 'creative', 'image', 'show']
+  case_128: ['creative']
+  case_131: ['creative', 'still']
+  case_134: ['creative']
+  case_138: ['video']
+  case_141: ['creative']
+  case_143: ['creative']
+  case_147: ['creative', 'show']
+  case_150: ['creative']
+  case_151: ['creative']
+  case_156: ['creative']
+  case_160: ['creative', 'still']
+  case_162: ['caption', 'creative', 'opening']
+  case_164: ['creative']
+  case_165: ['creative', 'show']
+  case_166: ['creative']
+  case_168: ['creative']
+  case_170: ['creative', 'still']
+  case_172: ['creative']
+  case_176: ['creative', 'still']
+  case_179: ['creative']
+  case_180: ['creative']
+  case_184: ['creative']
+  case_188: ['caption', 'still']
+  case_190: ['creative', 'still']
+  case_192: ['copy', 'creative', 'image']
+  case_193: ['creative', 'still']
+  case_195: ['creative']
+  case_196: ['creative']
+  case_200: ['creative']
+  case_201: ['creative']
+  case_205: ['creative']
+  case_207: ['creative']
+  case_210: ['creative']
+  case_212: ['creative']
+  case_216: ['copy', 'creative', 'image', 'video']
+  case_218: ['creative']
+  case_219: ['caption', 'opening']
+  case_221: ['creative']
+  case_222: ['creative']
+  case_224: ['creative']
+  case_226: ['creative', 'show']
+  case_228: ['copy', 'creative', 'image']
+  case_229: ['creative', 'still']
+  case_231: ['creative']
+  case_232: ['creative']
+  case_235: ['creative']
+  case_236: ['opening', 'video']
+  case_237: ['on-screen', 'wording']
+  case_241: ['copy', 'creative', 'image']
+  case_243: ['creative']
+  case_244: ['creative']
+  case_246: ['copy', 'creative', 'image']
+  case_249: ['copy', 'creative', 'image']
+  case_250: ['creative']
+  case_251: ['creative']
+  case_256: ['creative']
+  case_258: ['creative']
+  case_260: ['creative']
+  case_261: ['creative']
+  case_263: ['creative']
+  case_264: ['creative']
+  case_265: ['creative']
+  case_266: ['creative']
+  case_268: ['copy', 'creative', 'cut', 'image']
+  case_275: ['creative', 'image', 'still']
+  case_281: ['creative']
+  case_282: ['still']
+  case_283: ['creative', 'still']
+  case_293: ['video']
+  case_294: ['creative']
+  case_299: ['creative']
+  case_300: ['creative', 'still']
+  case_302: ['creative']
+  case_303: ['show']
+  case_305: ['artwork', 'copy', 'creative', 'image']
+  case_309: ['creative']
+  case_313: ['creative']
+  case_317: ['creative']
+  case_318: ['creative']
+  case_319: ['creative']
+  case_320: ['creative', 'show']
+  case_322: ['creative']
+  case_323: ['creative']
+  case_328: ['creative', 'show']
+  case_330: ['creative']
+  case_331: ['creative', 'still']
+  case_332: ['creative', 'show']
+  case_333: ['creative']
+  case_334: ['creative']
+  case_337: ['creative']
+  case_347: ['creative']
+  case_353: ['creative']
+  case_355: ['opening']
+  case_358: ['creative']
+  case_359: ['creative', 'still']
+  case_360: ['creative']
+  case_361: ['creative']
+  case_366: ['creative']
+  case_371: ['creative', 'still']
+  case_374: ['show']
+  case_375: ['creative']
+  case_376: ['copy', 'creative', 'image', 'video']
+  case_377: ['creative', 'still']
+  case_378: ['creative']
+  case_379: ['copy', 'creative', 'image']
+  case_380: ['cut']
+  case_383: ['creative']
+  case_384: ['creative', 'still']
+  case_386: ['creative']
+  case_388: ['copy', 'creative', 'image']
+  case_391: ['copy', 'creative', 'image']
+  case_392: ['creative']
+  case_393: ['creative']
+  case_394: ['copy', 'creative', 'image']
+  case_395: ['creative']
+  case_396: ['creative']
+  case_397: ['copy', 'creative', 'image', 'opening']
+  case_399: ['creative']
+  case_401: ['creative', 'show']
+  case_402: ['creative']
+  case_404: ['creative']
+  case_406: ['creative']
+  case_408: ['creative']
+  case_409: ['artwork', 'copy', 'creative', 'image']
+  case_411: ['creative']
+  case_412: ['caption', 'opening']
+  case_415: ['creative']
+  case_416: ['creative']
+  case_417: ['creative']
+  case_419: ['creative']
+  case_424: ['creative']
+  case_426: ['cut']
+  case_427: ['creative']
+  case_430: ['creative']
+  case_432: ['creative']
+  case_435: ['copy', 'creative', 'image']
+  case_437: ['creative']
+  case_438: ['creative']
+  case_441: ['creative']
+  case_442: ['video']
+  case_444: ['creative']
+  case_453: ['creative']
+  case_454: ['copy', 'creative', 'image']
+  case_455: ['copy', 'creative', 'image']
+  case_456: ['copy', 'creative', 'image', 'video']
+  case_457: ['artwork', 'caption', 'opening']
+  case_458: ['creative']
+  case_459: ['copy', 'opening']
+  case_461: ['creative']
+  case_463: ['creative']
+  case_465: ['creative']
+  case_466: ['creative']
+  case_471: ['creative']
+  case_472: ['creative']
+  case_474: ['creative']
+  case_479: ['creative']
+  case_481: ['creative']
+  case_482: ['creative']
+  case_486: ['creative']
+  case_494: ['creative', 'still']
+  case_495: ['creative']
+  case_497: ['creative']
+  case_500: ['creative']
+  case_501: ['creative']
+  case_503: ['creative']
+  case_505: ['creative']
+  case_507: ['creative']
+  case_510: ['creative']
+  case_512: ['creative']
+  case_513: ['image']
+  case_515: ['creative']
+  case_518: ['still']
+  case_521: ['creative', 'show']
+  case_523: ['creative']
+  case_525: ['creative']
+  case_526: ['creative']
+  case_528: ['creative']
+  case_529: ['creative']
+  case_531: ['creative']
+  case_533: ['creative']
+  case_536: ['copy', 'creative', 'image', 'video']
+  case_537: ['creative']
+  case_539: ['creative']
+  case_541: ['opening']
+  case_542: ['creative']
+  case_546: ['creative']
+  case_550: ['creative']
+  case_551: ['creative']
+  case_552: ['creative']
+  case_553: ['creative']
+  case_556: ['creative']
+  case_561: ['creative']
+  case_562: ['creative', 'show']
+  case_570: ['creative', 'wording']
+  case_571: ['creative']
+  case_575: ['creative']
+  case_577: ['creative']
+  case_578: ['creative']
+  case_579: ['copy', 'creative', 'image']
+  case_580: ['creative']
+  case_584: ['creative']
+  case_585: ['creative']
+  case_586: ['show']
+  case_588: ['copy', 'creative', 'image', 'still']
+  case_590: ['creative']
+  case_591: ['creative']
+  case_596: ['still']
+  case_598: ['show']
+  case_600: ['creative']
+  case_601: ['creative', 'still']
+  case_605: ['creative']
+  case_612: ['copy', 'creative', 'image', 'show']
+  case_613: ['creative']
+  case_614: ['cut']
+  case_618: ['creative']
+  case_620: ['creative']
+  case_625: ['artwork', 'copy']
+  case_627: ['copy', 'creative', 'cut', 'image']
+  case_628: ['creative']
+  case_631: ['creative']
+  case_632: ['creative']
+  case_637: ['copy']
+  case_638: ['copy', 'creative', 'image', 'shows']
+  case_639: ['artwork', 'copy', 'creative', 'image', 'shows']
+  case_642: ['video']
+  case_643: ['video']
+
+==============================================================================
+1b. Counts
+==============================================================================
+requests with >=1 extracted requirement: 20 (scored 20, sample 0)
+requirements extracted: 20; by category: {'placement-approval requirement': 20}
+requirements naming a specific ad_id: 0
+
+==============================================================================
+1c. The 9 requests where the ad_id tie rule funded an ad the gate rules out (from decisions_output.txt)
+==============================================================================
+parsed from decisions_output.txt: 9 ['case_61', 'case_64', 'case_171', 'case_267', 'case_304', 'case_326', 'case_407', 'case_452', 'case_516']
+
+case_61 requirement(s): [('placement-approval requirement', 'football-season first-app-session explainer')]
+   ad_63: copy="Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format." | cta=Install Now | media=media/draftkings/battle-royale-app-1697032385453118.jpg | segments=none
+   ad_64: copy="New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like." | cta=Install Now | media=media/draftkings/football-season-app-1321092556798997.jpg | segments=none
+
+case_64 requirement(s): [('placement-approval requirement', 'views-without-conversions creative and copy')]
+   ad_131: copy="New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published." | cta=Learn More | media=media/linkedin/designed-to-work-1117316390974202.jpg | segments=none
+   ad_132: copy="3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads" | cta=Try the campaign exercise | media=media/linkedin/views-without-conversions-1132163459198338.jpg | segments=none
+
+case_171 requirement(s): [('placement-approval requirement', 'weekend retailer availability multipack video')]
+   ad_67: copy="Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer." | cta=Learn more | media=media/red-bull/festive-plans-1-1141689365129194.mp4 | segments=none
+   ad_68: copy="Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer." | cta=Learn more | media=media/red-bull/festive-plans-2-4732549503647523.mp4 | segments=none
+
+case_267 requirement(s): [('placement-approval requirement', 'cost and capacity sizing guide message')]
+   ad_46: copy="Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make." | cta=Learn more | media=media/nvidia/ai-factory-build-1713723466935127.jpg | segments=none
+   ad_47: copy="Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team." | cta=Download | media=media/nvidia/ai-factory-roi-1124811817134233.jpg | segments=none
+
+case_304 requirement(s): [('placement-approval requirement', 'QuietComfort Coastal Collection headphones creative')]
+   ad_123: copy="Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection." | cta=Shop Now | media=media/bose/coastal-sport-open-earbuds-2400310990780695.jpg | segments=none
+   ad_124: copy="QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection" | cta=Check availability | media=media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4 | segments=none
+
+case_326 requirement(s): [('placement-approval requirement', 'scheduled-post preview wording with checklist')]
+   ad_58: copy="Schedule a test post
+Open on the calendar" | cta=Schedule a test post | media=- | segments=none
+   ad_61: copy="Schedule a test post
+Open on the scheduled post preview
+Scheduling checklist" | cta=Schedule a test post | media=- | segments=none
+
+case_407 requirement(s): [('placement-approval requirement', 'Country Home play-focused creative')]
+   ad_50: copy="Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order." | cta=Shop now | media=media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4 | segments=none
+   ad_51: copy="Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble." | cta=Shop Now | media=media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4 | segments=none
+
+case_452 requirement(s): [('placement-approval requirement', 'Parbhani participating parlour wording and storefront creative')]
+   ad_71: copy="In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter." | cta=Learn more | media=media/amul/nashik-scooping-parlour-1931441694681199.jpg | segments=none
+   ad_72: copy="Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store." | cta=Learn more | media=media/amul/parbhani-parlour-1705825387657865.jpg | segments=none
+
+case_516 requirement(s): [('placement-approval requirement', 'AirPods Max 2 creative')]
+   ad_09: copy="Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target" | cta=Shop Now | media=media/target/apple-watch-series-12-1413050974101019.jpg | segments=none
+   ad_11: copy="Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target" | cta=Shop Now | media=media/target/airpods-max-sound-waves-3648227128660176.jpg | segments=none
+
+==============================================================================
+1d. Creative verdict table (question-text requirements; text fields only)
+==============================================================================
+  case_61   ad_63   unknown [visual] visual-only requirement; no vision model configured
+  case_61   ad_64   unknown [visual] visual-only requirement; no vision model configured
+  case_64   ad_131  fail    [mixed] ad_131.ad_copy/cta contains none of the wording terms ['conversion', 'without']
+  case_64   ad_132  unknown [mixed] wording coverage 0.5; visual part needs a vision model
+  case_132  ad_09   unknown [visual] visual-only requirement; no vision model configured
+  case_132  ad_11   unknown [visual] visual-only requirement; no vision model configured
+  case_157  ad_97   unknown [mixed] wording coverage 0.75; visual part needs a vision model
+  case_157  ad_98   unknown [mixed] wording coverage 0.75; visual part needs a vision model
+  case_171  ad_67   unknown [visual] visual-only requirement; no vision model configured
+  case_171  ad_68   unknown [visual] visual-only requirement; no vision model configured
+  case_242  ad_97   unknown [mixed] wording coverage 1.0; visual part needs a vision model
+  case_242  ad_98   fail    [mixed] ad_98.ad_copy/cta contains none of the wording terms ['acces', 'drop', 'early']
+  case_257  ad_63   unknown [visual] visual-only requirement; no vision model configured
+  case_257  ad_64   unknown [visual] visual-only requirement; no vision model configured
+  case_267  ad_46   unknown [text] partial text coverage 0.25
+  case_267  ad_47   pass    [text] ad_47.ad_copy/cta covers 1.0 of key terms ['capacity', 'cost', 'guide', 'siz']
+  case_276  ad_46   unknown [text] partial text coverage 0.8
+  case_276  ad_47   unknown [text] partial text coverage 0.6
+  case_304  ad_123  unknown [visual] visual-only requirement; no vision model configured
+  case_304  ad_124  unknown [visual] visual-only requirement; no vision model configured
+  case_326  ad_58   unknown [text] partial text coverage 0.25
+  case_326  ad_61   pass    [text] ad_61.ad_copy/cta covers 1.0 of key terms ['checklist', 'post', 'preview', 'schedul']
+  case_407  ad_50   unknown [visual] visual-only requirement; no vision model configured
+  case_407  ad_51   unknown [visual] visual-only requirement; no vision model configured
+  case_451  ad_50   unknown [mixed] wording coverage 0.67; visual part needs a vision model
+  case_451  ad_51   fail    [mixed] ad_51.ad_copy/cta contains none of the wording terms ['cottage', 'cozy', 'gift']
+  case_452  ad_71   unknown [mixed] wording coverage 0.33; visual part needs a vision model
+  case_452  ad_72   unknown [mixed] wording coverage 1.0; visual part needs a vision model
+  case_516  ad_09   unknown [visual] visual-only requirement; no vision model configured
+  case_516  ad_11   unknown [visual] visual-only requirement; no vision model configured
+  case_572  ad_131  unknown [text] partial text coverage 0.75
+  case_572  ad_132  fail    [text] ad_132.ad_copy/cta contains none of key terms ['first', 'publish', 'sandbox', 'walkthrough']
+  case_581  ad_67   unknown [visual] visual-only requirement; no vision model configured
+  case_581  ad_68   unknown [visual] visual-only requirement; no vision model configured
+  case_595  ad_71   unknown [mixed] wording coverage 1.0; visual part needs a vision model
+  case_595  ad_72   unknown [mixed] wording coverage 0.33; visual part needs a vision model
+  case_599  ad_58   unknown [text] partial text coverage 0.2
+  case_599  ad_61   unknown [text] partial text coverage 0.2
+  case_610  ad_123  unknown [visual] visual-only requirement; no vision model configured
+  case_610  ad_124  unknown [visual] visual-only requirement; no vision model configured
+verdict counts (request, ad) pairs: {'unknown': 34, 'fail': 4, 'pass': 2}; pairs: 40
+requirement types: {'visual': 9, 'mixed': 6, 'text': 5}
+
+==============================================================================
+1d-b. Supplementary: creative conditions in the date-selected ad_limits.reason (not question text)
+==============================================================================
+(request, ad, scope) rows whose selected limit reason states a creative condition: 20 in 10 requests (scored 10, sample 0); text-only verdicts: {'unknown': 20}
+(info) rows whose selected limit reason says 'indivisible booking / no partial placement': 20 in 10 requests
+   overlap between creative-condition rows and indivisible rows: 0
+   e.g. ('case_71', 'ad_201', 'scope_1094'): ad-limit_820: Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does n
+   e.g. ('case_71', 'ad_200', 'scope_1094'): ad-limit_819: Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does n
+   e.g. ('case_126', 'ad_199', 'scope_1120'): ad-limit_807: Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved pack
+   e.g. ('case_126', 'ad_198', 'scope_1120'): ad-limit_808: Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved pack
+
+==============================================================================
+1f. Gated exact solver
+==============================================================================
+samples matching sample_output.csv with gate: 37/37; non-matching: []
+scored plans changed by the gate vs ungated: 20 ['case_61', 'case_64', 'case_132', 'case_157', 'case_171', 'case_242', 'case_257', 'case_267', 'case_276', 'case_304', 'case_326', 'case_407', 'case_451', 'case_452', 'case_516', 'case_572', 'case_581', 'case_595', 'case_599', 'case_610']
+scored requests where the gate leaves no fundable candidate (no allocation): 18 ['case_61', 'case_64', 'case_132', 'case_157', 'case_171', 'case_242', 'case_257', 'case_276', 'case_304', 'case_407', 'case_451', 'case_452', 'case_516', 'case_572', 'case_581', 'case_595', 'case_599', 'case_610']
+   case_61: ungated [('ad_63', 'scope_1087', 140.0)] -> gated []; verdicts [('ad_63', 'unknown'), ('ad_64', 'unknown')]
+   case_64: ungated [('ad_131', 'scope_1089', 120.0)] -> gated []; verdicts [('ad_131', 'fail'), ('ad_132', 'unknown')]
+   case_171: ungated [('ad_67', 'scope_1151', 145.0)] -> gated []; verdicts [('ad_67', 'unknown'), ('ad_68', 'unknown')]
+   case_267: ungated [('ad_46', 'scope_1194', 120.0)] -> gated [('ad_47', 'scope_1194', 120.0)]; verdicts [('ad_46', 'unknown'), ('ad_47', 'pass')]
+   case_304: ungated [('ad_123', 'scope_1227', 155.0)] -> gated []; verdicts [('ad_123', 'unknown'), ('ad_124', 'unknown')]
+   case_326: ungated [('ad_58', 'scope_1240', 135.0)] -> gated [('ad_61', 'scope_1240', 135.0)]; verdicts [('ad_58', 'unknown'), ('ad_61', 'pass')]
+   case_407: ungated [('ad_50', 'scope_1279', 125.0)] -> gated []; verdicts [('ad_50', 'unknown'), ('ad_51', 'unknown')]
+   case_452: ungated [('ad_71', 'scope_1296', 150.0)] -> gated []; verdicts [('ad_71', 'unknown'), ('ad_72', 'unknown')]
+   case_516: ungated [('ad_09', 'scope_1325', 125.0)] -> gated []; verdicts [('ad_09', 'unknown'), ('ad_11', 'unknown')]
+(supplementary) gate incl. limit-reason conditions: samples matching 37/37; scored plans changed vs ungated: 30; scored plans with no allocation: 30
+
+==============================================================================
+1g. Indivisible bookings ('No partial placement') in the gated exact plans
+==============================================================================
+indivisible (request, ad, scope) rows in scored requests: 20; plans that book a partial amount: 10 [('case_54', 'ad_41', 'scope_336', 'ad-limit_713', 150.0, 89.0), ('case_63', 'ad_28', 'scope_345', 'ad-limit_707', 131.0, 83.0), ('case_197', 'ad_76', 'scope_417', 'ad-limit_727', 142.0, 86.0), ('case_247', 'ad_132', 'scope_451', 'ad-limit_733', 107.0, 67.0), ('case_307', 'ad_42', 'scope_480', 'ad-limit_718', 151.0, 85.0), ('case_308', 'ad_131', 'scope_482', 'ad-limit_734', 112.0, 65.0), ('case_440', 'ad_29', 'scope_556', 'ad-limit_712', 138.0, 80.0), ('case_477', 'ad_12', 'scope_568', 'ad-limit_719', 116.0, 73.0), ('case_520', 'ad_13', 'scope_596', 'ad-limit_724', 123.0, 70.0), ('case_586', 'ad_75', 'scope_638', 'ad-limit_728', 139.0, 82.0)]
+requests with indivisible rows: ['case_54', 'case_63', 'case_197', 'case_247', 'case_307', 'case_308', 'case_440', 'case_477', 'case_520', 'case_586']
+
+==============================================================================
+2a. Solver library
+==============================================================================
+scipy version: 1.17.1
+scipy.optimize.milp module: scipy.optimize._milp | file: optimize\_milp.py
+
+==============================================================================
+2c. Determinism: run the gated exact pipeline twice on all 500
+==============================================================================
+requests differing between run 1 and run 2: 0
+MILP result statuses observed (status, message): {(0, 'Optimization terminated successfully'): 4036}
+
+==============================================================================
+2d. Exact vs greedy after the gate
+==============================================================================
+agree: 491; disagree: 9 ['case_59', 'case_145', 'case_245', 'case_282', 'case_291', 'case_343', 'case_346', 'case_518', 'case_626']
+disagreements that are full-budget-alternative requests: 9
+
+==============================================================================
+3a. Brief sentences about spend/budget limits
+==============================================================================
+  amazon.md              per-scope-spend-wording=False | - **Testing allowance** Up to USD 320 of the total.
+  amul.md                per-scope-spend-wording=False | - **Testing allowance** Up to USD 220 of the total.
+  apple.md               per-scope-spend-wording=False | - **Testing allowance** Up to USD 390 of the total.
+  att.md                 per-scope-spend-wording=False | - **Testing allowance** Up to USD 350 of the total.
+  barnes-and-noble.md    per-scope-spend-wording=False | - **Testing allowance** Up to USD 220 of the total.
+  bose.md                per-scope-spend-wording=False | - **Testing allowance** Up to USD 340 of the total.
+  cadbury.md             per-scope-spend-wording=False | - **Testing allowance** Up to USD 320 of the total.
+  chagee.md              per-scope-spend-wording=False | - **Testing allowance** Up to USD 240 of the total.
+  cursor.md              per-scope-spend-wording=False | - **Testing allowance** Up to USD 330 of the total.
+  dailyobjects.md        per-scope-spend-wording=False | - **Testing allowance** Up to USD 230 of the total.
+  draftkings.md          per-scope-spend-wording=False | - **Testing allowance** Up to USD 300 of the total.
+  fanout.md              per-scope-spend-wording=False | - **Testing allowance** Up to USD 280 of the total.
+  flipkart.md            per-scope-spend-wording=False | - **Testing allowance** Up to USD 330 of the total.
+  github.md              per-scope-spend-wording=False | - **Testing allowance** Up to USD 260 of the total.
+  hersheys.md            per-scope-spend-wording=False | - **Testing allowance** Up to USD 310 of the total.
+  ikea.md                per-scope-spend-wording=False | - **Testing allowance** Up to USD 300 of the total.
+  jbl.md                 per-scope-spend-wording=False | - **Testing allowance** Up to USD 280 of the total.
+  linkedin.md            per-scope-spend-wording=False | - **Testing allowance** Up to USD 250 of the total.
+  lovable.md             per-scope-spend-wording=False | - **Testing allowance** Up to USD 300 of the total.
+  nike.md                per-scope-spend-wording=False | - **Testing allowance** Up to USD 270 of the total.
+  nvidia.md              per-scope-spend-wording=False | - **Testing allowance** Up to USD 400 of the total.
+  postman.md             per-scope-spend-wording=False | - **Testing allowance** Up to USD 280 of the total.
+  puma.md                per-scope-spend-wording=False | - **Testing allowance** Up to USD 370 of the total.
+  ramp.md                per-scope-spend-wording=False | - **Testing allowance** Up to USD 380 of the total.
+  red-bull.md            per-scope-spend-wording=False | - **Testing allowance** Up to USD 360 of the total.
+  renault.md             per-scope-spend-wording=False | - **Testing allowance** Up to USD 420 of the total.
+  samsung.md             per-scope-spend-wording=False | - **Testing allowance** Up to USD 310 of the total.
+  starbucks.md           per-scope-spend-wording=False | - **Testing allowance** Up to USD 280 of the total.
+  stripe.md              per-scope-spend-wording=False | - **Testing allowance** Up to USD 310 of the total.
+  target.md              per-scope-spend-wording=False | - **Testing allowance** Up to USD 320 of the total.
+matching sentences: 30; of which mention both a scope word and a spend word: 0
+
+==============================================================================
+3b. Brief total budget vs sum of request budgets
+==============================================================================
+  campaign_01 ikea.md                brief_total=600.0 requests=17 sum_request_budgets=2183.0 max_request=171.0 ratio_sum_to_total=3.64
+  campaign_02 target.md              brief_total=650.0 requests=21 sum_request_budgets=2685.0 max_request=185.0 ratio_sum_to_total=4.13
+  campaign_03 starbucks.md           brief_total=580.0 requests=19 sum_request_budgets=2405.0 max_request=180.0 ratio_sum_to_total=4.15
+  campaign_04 cadbury.md             brief_total=640.0 requests=17 sum_request_budgets=2434.0 max_request=182.0 ratio_sum_to_total=3.8
+  campaign_05 postman.md             brief_total=560.0 requests=17 sum_request_budgets=2400.0 max_request=160.0 ratio_sum_to_total=4.29
+  campaign_06 att.md                 brief_total=700.0 requests=17 sum_request_budgets=2660.0 max_request=215.0 ratio_sum_to_total=3.8
+  campaign_07 dailyobjects.md        brief_total=460.0 requests=17 sum_request_budgets=2645.0 max_request=207.0 ratio_sum_to_total=5.75
+  campaign_08 apple.md               brief_total=780.0 requests=17 sum_request_budgets=2680.0 max_request=200.0 ratio_sum_to_total=3.44
+  campaign_09 samsung.md             brief_total=620.0 requests=17 sum_request_budgets=2737.0 max_request=177.0 ratio_sum_to_total=4.41
+  campaign_10 nvidia.md              brief_total=800.0 requests=17 sum_request_budgets=2120.0 max_request=200.0 ratio_sum_to_total=2.65
+  campaign_11 barnes-and-noble.md    brief_total=440.0 requests=21 sum_request_budgets=2625.0 max_request=125.0 ratio_sum_to_total=5.97
+  campaign_12 ramp.md                brief_total=770.0 requests=17 sum_request_budgets=2412.0 max_request=200.0 ratio_sum_to_total=3.13
+  campaign_13 fanout.md              brief_total=560.0 requests=17 sum_request_budgets=2398.0 max_request=174.0 ratio_sum_to_total=4.28
+  campaign_14 draftkings.md          brief_total=600.0 requests=17 sum_request_budgets=2411.0 max_request=171.0 ratio_sum_to_total=4.02
+  campaign_15 red-bull.md            brief_total=720.0 requests=19 sum_request_budgets=2810.0 max_request=200.0 ratio_sum_to_total=3.9
+  campaign_16 amul.md                brief_total=450.0 requests=19 sum_request_budgets=2828.0 max_request=150.0 ratio_sum_to_total=6.28
+  campaign_17 renault.md             brief_total=810.0 requests=18 sum_request_budgets=2848.0 max_request=204.0 ratio_sum_to_total=3.52
+  campaign_18 amazon.md              brief_total=640.0 requests=17 sum_request_budgets=2742.0 max_request=182.0 ratio_sum_to_total=4.28
+  campaign_19 flipkart.md            brief_total=670.0 requests=20 sum_request_budgets=2401.0 max_request=191.0 ratio_sum_to_total=3.58
+  campaign_20 nike.md                brief_total=540.0 requests=17 sum_request_budgets=2272.0 max_request=184.0 ratio_sum_to_total=4.21
+  campaign_21 puma.md                brief_total=740.0 requests=17 sum_request_budgets=2280.0 max_request=200.0 ratio_sum_to_total=3.08
+  campaign_22 chagee.md              brief_total=480.0 requests=18 sum_request_budgets=2419.0 max_request=176.0 ratio_sum_to_total=5.04
+  campaign_23 stripe.md              brief_total=620.0 requests=19 sum_request_budgets=2697.0 max_request=177.0 ratio_sum_to_total=4.35
+  campaign_24 lovable.md             brief_total=600.0 requests=17 sum_request_budgets=2491.0 max_request=171.0 ratio_sum_to_total=4.15
+  campaign_25 jbl.md                 brief_total=570.0 requests=17 sum_request_budgets=2562.0 max_request=162.0 ratio_sum_to_total=4.49
+  campaign_26 bose.md                brief_total=690.0 requests=21 sum_request_budgets=3297.0 max_request=197.0 ratio_sum_to_total=4.78
+  campaign_27 hersheys.md            brief_total=620.0 requests=17 sum_request_budgets=2737.0 max_request=177.0 ratio_sum_to_total=4.41
+  campaign_28 linkedin.md            brief_total=510.0 requests=17 sum_request_budgets=2065.0 max_request=145.0 ratio_sum_to_total=4.05
+  campaign_29 cursor.md              brief_total=660.0 requests=17 sum_request_budgets=2188.0 max_request=188.0 ratio_sum_to_total=3.32
+  campaign_30 github.md              brief_total=530.0 requests=19 sum_request_budgets=2531.0 max_request=151.0 ratio_sum_to_total=4.78
+
+==============================================================================
+3c. NULL-cap eligible scopes per campaign
+==============================================================================
+  campaign_01 ikea.md                null_cap_eligible_scopes=2
+  campaign_02 target.md              null_cap_eligible_scopes=5
+  campaign_03 starbucks.md           null_cap_eligible_scopes=2
+  campaign_04 cadbury.md             null_cap_eligible_scopes=2
+  campaign_05 postman.md             null_cap_eligible_scopes=2
+  campaign_06 att.md                 null_cap_eligible_scopes=4
+  campaign_07 dailyobjects.md        null_cap_eligible_scopes=2
+  campaign_08 apple.md               null_cap_eligible_scopes=7
+  campaign_09 samsung.md             null_cap_eligible_scopes=5
+  campaign_10 nvidia.md              null_cap_eligible_scopes=1
+  campaign_11 barnes-and-noble.md    null_cap_eligible_scopes=0
+  campaign_12 ramp.md                null_cap_eligible_scopes=2
+  campaign_13 fanout.md              null_cap_eligible_scopes=2
+  campaign_14 draftkings.md          null_cap_eligible_scopes=3
+  campaign_15 red-bull.md            null_cap_eligible_scopes=5
+  campaign_16 amul.md                null_cap_eligible_scopes=6
+  campaign_17 renault.md             null_cap_eligible_scopes=2
+  campaign_18 amazon.md              null_cap_eligible_scopes=0
+  campaign_19 flipkart.md            null_cap_eligible_scopes=0
+  campaign_20 nike.md                null_cap_eligible_scopes=3
+  campaign_21 puma.md                null_cap_eligible_scopes=5
+  campaign_22 chagee.md              null_cap_eligible_scopes=0
+  campaign_23 stripe.md              null_cap_eligible_scopes=6
+  campaign_24 lovable.md             null_cap_eligible_scopes=4
+  campaign_25 jbl.md                 null_cap_eligible_scopes=5
+  campaign_26 bose.md                null_cap_eligible_scopes=0
+  campaign_27 hersheys.md            null_cap_eligible_scopes=2
+  campaign_28 linkedin.md            null_cap_eligible_scopes=0
+  campaign_29 cursor.md              null_cap_eligible_scopes=3
+  campaign_30 github.md              null_cap_eligible_scopes=0
+total: 80 in 23 campaigns
+
+==============================================================================
+3d/3e. D1 final numbers (gated exact pipeline)
+==============================================================================
+NULL-cap allocations taking >=50% of the remaining budget: 53 in 51 requests
+   case_ids: ['case_38', 'case_63', 'case_70', 'case_74', 'case_115', 'case_116', 'case_119', 'case_179', 'case_191', 'case_197', 'case_205', 'case_231', 'case_235', 'case_254', 'case_298', 'case_312', 'case_319', 'case_328', 'case_333', 'case_348', 'case_360', 'case_370', 'case_386', 'case_398', 'case_400', 'case_408', 'case_416', 'case_417', 'case_422', 'case_440', 'case_453', 'case_461', 'case_465', 'case_466', 'case_477', 'case_481', 'case_487', 'case_497', 'case_515', 'case_520', 'case_542', 'case_544', 'case_548', 'case_554', 'case_567', 'case_586', 'case_600', 'case_604', 'case_618', 'case_631', 'case_634']
+D1 plan changes, NULL=$0 vs NULL=no stated cap (gated pipeline): 67; examples ['case_38', 'case_63', 'case_70', 'case_74', 'case_109']
+
+Done.

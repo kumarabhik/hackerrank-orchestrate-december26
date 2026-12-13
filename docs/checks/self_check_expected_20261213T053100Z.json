@@ -1,0 +1,107 @@
+{
+ "created": "20261213T053100Z",
+ "cases": {
+  "case_36": {
+   "objective": "net_value",
+   "outcome_value_usd": "",
+   "per_ad_values": [
+    {
+     "ad_id": "ad_09",
+     "value_usd": "22"
+    },
+    {
+     "ad_id": "ad_11",
+     "value_usd": "25"
+    }
+   ],
+   "sentences": [
+    "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11."
+   ]
+  },
+  "case_44": {
+   "objective": "net_value",
+   "outcome_value_usd": "",
+   "per_ad_values": [
+    {
+     "ad_id": "ad_50",
+     "value_usd": "22"
+    },
+    {
+     "ad_id": "ad_51",
+     "value_usd": "25"
+    }
+   ],
+   "sentences": [
+    "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51."
+   ]
+  },
+  "case_158": {
+   "objective": "net_value",
+   "outcome_value_usd": "",
+   "per_ad_values": [
+    {
+     "ad_id": "ad_123",
+     "value_usd": "22"
+    },
+    {
+     "ad_id": "ad_124",
+     "value_usd": "25"
+    }
+   ],
+   "sentences": [
+    "The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124."
+   ]
+  },
+  "case_296": {
+   "objective": "net_value",
+   "outcome_value_usd": "",
+   "per_ad_values": [
+    {
+     "ad_id": "ad_123",
+     "value_usd": "18"
+    },
+    {
+     "ad_id": "ad_124",
+     "value_usd": "25"
+    }
+   ],
+   "sentences": [
+    "The signed contribution terms published and effective on 2026-06-16 are $18 per qualifying unit for ad_123 and $25 for ad_124."
+   ]
+  },
+  "case_532": {
+   "objective": "net_value",
+   "outcome_value_usd": "",
+   "per_ad_values": [
+    {
+     "ad_id": "ad_09",
+     "value_usd": "18"
+    },
+    {
+     "ad_id": "ad_11",
+     "value_usd": "25"
+    }
+   ],
+   "sentences": [
+    "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11."
+   ]
+  },
+  "case_569": {
+   "objective": "net_value",
+   "outcome_value_usd": "",
+   "per_ad_values": [
+    {
+     "ad_id": "ad_50",
+     "value_usd": "18"
+    },
+    {
+     "ad_id": "ad_51",
+     "value_usd": "25"
+    }
+   ],
+   "sentences": [
+    "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_50 and $25 for ad_51."
+   ]
+  }
+ }
+}

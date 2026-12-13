@@ -1,0 +1,18 @@
+clock (UTC): 2026-12-13T05:31:29Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+latest live list groq_models_20261213T053027Z.txt: GROQ_TEXT_MODEL in it: True
+latest live check groq_live_check_20261213T053027Z.txt: text model matched and replied: True
+live-call cap for this run: 9
+   case_36   signals=['per_ad_value'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_44   signals=['per_ad_value'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_158  signals=['per_ad_value'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_296  signals=['per_ad_value'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_532  signals=['per_ad_value'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_569  signals=['per_ad_value'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_28   signals=['extra_gate'] status=ok attempts=1 live=1 cache_hit=False rejected=0 
+   case_636  signals=['test_price'] status=ok attempts=1 live=1 cache_hit=False rejected=1 
+      rejected per_ad_values: value of 'ad_id' is not verbatim in its quote
+requests 8; with a signal 8; ok 8; failed cases []
+calls made: 8 (cap 9); cache hits: 0; values rejected for not being verbatim: 1
+saved: docs/checks/extract_run_20261213T053129Z.json

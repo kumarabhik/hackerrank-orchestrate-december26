@@ -1,0 +1,20 @@
+test_blank_environment_value_falls_through_to_dotenv (test_envconfig.EnvLoader.test_blank_environment_value_falls_through_to_dotenv) ... ok
+test_dotenv_used_when_variable_unset (test_envconfig.EnvLoader.test_dotenv_used_when_variable_unset) ... ok
+test_empty_model_names_are_not_set (test_envconfig.EnvLoader.test_empty_model_names_are_not_set) ... ok
+test_environment_wins_over_dotenv (test_envconfig.EnvLoader.test_environment_wins_over_dotenv) ... ok
+test_groq_model_names_read_from_dotenv (test_envconfig.EnvLoader.test_groq_model_names_read_from_dotenv) ... ok
+test_missing_dotenv_is_fine (test_envconfig.EnvLoader.test_missing_dotenv_is_fine) ... ok
+test_parser_rules (test_envconfig.EnvLoader.test_parser_rules) ... ok
+test_provider_uses_dotenv_fallback (test_envconfig.EnvLoader.test_provider_uses_dotenv_fallback) ... ok
+test_report_holds_no_values (test_envconfig.EnvLoader.test_report_holds_no_values) ... ok
+test_value_never_in_exception_messages (test_envconfig.EnvLoader.test_value_never_in_exception_messages) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.110s
+
+OK
+
+  report: [('GROQ_API_KEY', 'set', '.env'), ('OPENAI_API_KEY', 'not set', 'none'), ('GROQ_TEXT_MODEL', 'not set', 'none'), ('GROQ_VISION_MODEL', 'not set', 'none'), ('OPENAI_MODEL', 'set', '.env'), ('LLM_REQUESTS_PER_MINUTE', 'set', '.env'), ('LLM_DAILY_REQUEST_CAP', 'not set', 'none')]
+
+  missing-key message: GROQ_API_KEY is not set in the process environment or in the .env file at the repository root; set it in one of them and run again (no value is ever shown)
+  unreadable-file message: cannot read bad.env: UnicodeDecodeError

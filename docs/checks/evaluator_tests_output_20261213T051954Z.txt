@@ -1,0 +1,18 @@
+test_clean_row_is_not_fail (test_evaluator.Evaluator.test_clean_row_is_not_fail) ... ok
+test_late_and_unknown_citations_fail (test_evaluator.Evaluator.test_late_and_unknown_citations_fail) ... ok
+test_no_allocation_against_a_funded_sample_is_warn (test_evaluator.Evaluator.test_no_allocation_against_a_funded_sample_is_warn) ... ok
+test_no_allocation_matching_sample_is_pass_and_text_stage_is_pending (test_evaluator.Evaluator.test_no_allocation_matching_sample_is_pass_and_text_stage_is_pending) ... ok
+test_scope_from_another_case_fails (test_evaluator.Evaluator.test_scope_from_another_case_fails) ... ok
+test_wrong_metric_value_fails (test_evaluator.Evaluator.test_wrong_metric_value_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.073s
+
+OK
+  late + unknown citation -> FAIL unknown ids ['ad-limit_999999'] | records after as_of ['outcome-report_01@2026-05-29']
+
+  case_13 -> PASS: no allocation, matching the worked sample
+
+  case_34 -> PENDING: question asks for a test or creative change; needs the text stage (S5), not built yet; no allocation, matching the worked sample
+
+  wrong spend -> FAIL ad_03/scope_54 spend_usd 66.0 vs 65.0

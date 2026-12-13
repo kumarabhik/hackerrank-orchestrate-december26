@@ -1,0 +1,30 @@
+clock (UTC): 2026-12-13T05:33:08Z
+extract run: extract_run_20261213T053129Z.json; expected: self_check_expected_20261213T053100Z.json
+
+== STEP 6. Self-check: per-ad values
+   case_36   expected [('ad_09', 22.0), ('ad_11', 25.0)]  extracted [('ad_09', 22.0), ('ad_11', 25.0)]  -> match  (status ok, rejected 0)
+             effective date extracted: 2026-12-15
+   case_44   expected [('ad_50', 22.0), ('ad_51', 25.0)]  extracted [('ad_50', 22.0), ('ad_51', 25.0)]  -> match  (status ok, rejected 0)
+             effective date extracted: 2026-12-15
+   case_158  expected [('ad_123', 22.0), ('ad_124', 25.0)]  extracted [('ad_123', 22.0), ('ad_124', 25.0)]  -> match  (status ok, rejected 0)
+             effective date extracted: 2026-06-16
+   case_296  expected [('ad_123', 18.0), ('ad_124', 25.0)]  extracted [('ad_123', 18.0), ('ad_124', 25.0)]  -> match  (status ok, rejected 0)
+             effective date extracted: 2026-06-16
+   case_532  expected [('ad_09', 18.0), ('ad_11', 25.0)]  extracted [('ad_09', 18.0), ('ad_11', 25.0)]  -> match  (status ok, rejected 0)
+             effective date extracted: 2026-12-15
+   case_569  expected [('ad_50', 18.0), ('ad_51', 25.0)]  extracted [('ad_50', 18.0), ('ad_51', 25.0)]  -> match  (status ok, rejected 0)
+             effective date extracted: 2026-12-15
+self-check: 6 of 6 match
+
+== STEP 7. Samples against their worked answers
+   case_28: status ok; rejected []
+      test price per arm (USD)                   expected []  extracted []  -> match
+      per-ad values                              expected []  extracted []  -> match
+      extra gates                                expected: not checkable from the worked answer; extracted ['Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.']
+   case_636: status ok; rejected [['per_ad_values', "value of 'ad_id' is not verbatim in its quote"]]
+      test price per arm (USD)                   expected [25.0]  extracted []  -> MISMATCH
+      per-ad values                              expected []  extracted []  -> match
+      ordering: rollout booked before the test   expected True  extracted True  -> match
+      extra gates                                expected: not checkable from the worked answer; extracted []
+samples: 4 of 5 checkable fields match; mismatches: 1
+   MISMATCH case_636 test price per arm (USD): expected [25.0], extracted []

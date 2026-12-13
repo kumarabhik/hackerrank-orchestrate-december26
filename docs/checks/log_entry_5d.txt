@@ -1,0 +1,22 @@
+## [STAMP] Kiro block 5d: planner built; live sample run STOPPED at case_02 (HTTP 429)
+
+User Prompt:
+Block 5d: planner, one call per case, may not change amounts, statuses or values; fallback to deterministic text after 3 failures, recorded in the rationale; 37 samples at most 40 calls. (summary; no secrets)
+
+Agent Response Summary:
+Built code/planner/: context.py (request, brief matched by its Campaign ID line, fixed decision, candidate rows with scope dimensions, case ads with gate verdicts, completed A/B comparisons with each arm's numbers recomputed by code, video segments with mm:ss windows and CTA clicks per 100 starts, test feasibility from the extractor's per-arm price) and planner.py (one call; reply checked for ids in the context, analyzed comparisons that exist, proposed tests with null id, timestamps that are segment bounds, and every number present in the context or the question; test costs and analyzed arms set by code; decision cells never touched; 3 attempts, then deterministic text with the reason in the rationale; 3 provider errors for one case stop the run). Added code/providers/budget.py (daily cap counted from usage.jsonl, pacing). Offline: planner 8 of 8, budget 2 of 2; context numbers match the worked samples (case_01 arms $6/12% and $9/4%; case_34 00:04-00:07.8 at 5.28 per 100; case_636 50/60/true; case_637 50/30/false). Live run on the samples: case_01 fell back (rationale 316 characters, then the number 100, then 429); case_02 failed 3 times with 429. Stop rule fired. Cause: Groq on_demand tier limit of 8000 tokens per minute for openai/gpt-oss-120b; each request asked for 6702 tokens, mostly the 6000-token max_tokens reservation; the backoff (10 s, 20 s) was shorter than the 46 s the server asked for (E75). Found E76: provider error text includes the Groq organization id, now in 3 files (not a key; not in log.txt or usage.jsonl). Found E77: PowerShell '>' outputs are UTF-16; the audit reader fixed and re-run. Requirement audit re-run: done 11, partial 22, not started 23, not verified 3.
+
+Actions:
+- Live calls this block: 6 (2 ok, 4 failed 429); total live calls 50; usage.jsonl 52 -> 58 lines
+- Created code/planner/__init__.py, context.py, planner.py, test_planner.py; code/providers/budget.py, test_budget.py; docs/checks/sample_text_fields.py, planner_inputs_probe.py, planner_samples_run.py
+- Edited docs/checks/requirements_audit.py (BOM-aware reader)
+- New outputs: docs/checks/sample_text_fields_20261213T065146Z.txt, planner_inputs_probe_20261213T065225Z.txt, planner_tests_output_20261213T065831Z.txt, budget_tests_output_20261213T065831Z.txt, planner_samples_20261213T065841Z.txt (contains the organization id, E76), code/traces/runs/20261213T065841Z/case_01.json and case_02.json (contain the organization id, E76), api_usage_output_20261213T070043Z.txt (key-pattern matches 0), test_inventory_20261213T070047Z.txt (135 of 135), requirements_audit_20261213T070043Z.txt (failed, kept) and requirements_audit_20261213T070159Z.txt
+- Edited docs/system.md (E75, E76 open; E77 closed), docs/roadmap.md (current step, P3.5)
+- Protected hashes 147 of 147 match; .env never opened; no output.csv; no commits; the 3 files with the organization id were not changed (rule: never overwrite docs/checks/ or code/traces/)
+
+Context:
+tool=Kiro CLI
+model=Auto
+Branch: main
+Stopped at: Block 5d step 7 (live planner run on the 37 samples), stop rule "a live call fails 3 times for the same case".
+Open: E75, E76, E74, E50, E34, E54, E56, E65, E21, E25.

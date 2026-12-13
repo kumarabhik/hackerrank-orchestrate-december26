@@ -1,0 +1,501 @@
+case_36   PASS     evidence, eligibility and numbers check out
+case_37   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_38   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_41   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_43   PASS     evidence, eligibility and numbers check out
+case_44   PASS     evidence, eligibility and numbers check out
+case_46   PASS     evidence, eligibility and numbers check out
+case_47   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_48   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_49   PASS     evidence, eligibility and numbers check out
+case_50   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_52   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_54   PASS     evidence, eligibility and numbers check out
+case_55   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_57   PASS     evidence, eligibility and numbers check out
+case_58   PASS     evidence, eligibility and numbers check out
+case_59   PASS     evidence, eligibility and numbers check out
+case_60   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_61   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_62   PASS     evidence, eligibility and numbers check out
+case_63   PASS     evidence, eligibility and numbers check out
+case_64   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_65   PASS     evidence, eligibility and numbers check out
+case_67   PASS     evidence, eligibility and numbers check out
+case_68   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_70   PASS     evidence, eligibility and numbers check out
+case_71   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_72   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_73   PASS     evidence, eligibility and numbers check out
+case_74   PASS     evidence, eligibility and numbers check out
+case_75   PASS     evidence, eligibility and numbers check out
+case_76   PASS     evidence, eligibility and numbers check out
+case_77   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_78   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_80   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_81   PASS     evidence, eligibility and numbers check out
+case_82   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_83   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_85   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_86   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_87   PASS     evidence, eligibility and numbers check out
+case_88   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_89   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_90   PASS     evidence, eligibility and numbers check out
+case_91   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_93   PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_94   PASS     evidence, eligibility and numbers check out
+case_99   PASS     evidence, eligibility and numbers check out
+case_100  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_101  PASS     evidence, eligibility and numbers check out
+case_102  PASS     evidence, eligibility and numbers check out
+case_103  PASS     evidence, eligibility and numbers check out
+case_106  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_107  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_109  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_111  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_112  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_113  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_114  PASS     evidence, eligibility and numbers check out
+case_115  PASS     evidence, eligibility and numbers check out
+case_116  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_117  PASS     evidence, eligibility and numbers check out
+case_118  PASS     evidence, eligibility and numbers check out
+case_119  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_121  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_122  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_123  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_124  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_126  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_127  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_128  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_129  PASS     evidence, eligibility and numbers check out
+case_131  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_132  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_133  PASS     evidence, eligibility and numbers check out
+case_134  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_135  PASS     evidence, eligibility and numbers check out
+case_138  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_139  PASS     evidence, eligibility and numbers check out
+case_140  PASS     evidence, eligibility and numbers check out
+case_141  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_142  PASS     evidence, eligibility and numbers check out
+case_143  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_145  PASS     evidence, eligibility and numbers check out
+case_147  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_148  PASS     evidence, eligibility and numbers check out
+case_149  PASS     evidence, eligibility and numbers check out
+case_150  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_151  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_152  PASS     evidence, eligibility and numbers check out
+case_153  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_155  PASS     evidence, eligibility and numbers check out
+case_156  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_157  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_158  PASS     evidence, eligibility and numbers check out
+case_160  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_161  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_162  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_164  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_165  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_166  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_168  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_169  PASS     evidence, eligibility and numbers check out
+case_170  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_171  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_172  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_173  PASS     evidence, eligibility and numbers check out
+case_175  PASS     evidence, eligibility and numbers check out
+case_176  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_177  PASS     evidence, eligibility and numbers check out
+case_178  PASS     evidence, eligibility and numbers check out
+case_179  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_180  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_182  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_183  PASS     evidence, eligibility and numbers check out
+case_184  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_188  PASS     evidence, eligibility and numbers check out
+case_189  PASS     evidence, eligibility and numbers check out
+case_190  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_191  PASS     evidence, eligibility and numbers check out
+case_192  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_193  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_195  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_196  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_197  PASS     evidence, eligibility and numbers check out
+case_198  PASS     evidence, eligibility and numbers check out
+case_199  PASS     evidence, eligibility and numbers check out
+case_200  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_201  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_202  PASS     evidence, eligibility and numbers check out
+case_205  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_207  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_208  PASS     evidence, eligibility and numbers check out
+case_209  PASS     evidence, eligibility and numbers check out
+case_210  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_211  PASS     evidence, eligibility and numbers check out
+case_212  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_213  PASS     evidence, eligibility and numbers check out
+case_214  PASS     evidence, eligibility and numbers check out
+case_215  PASS     evidence, eligibility and numbers check out
+case_216  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_217  PASS     evidence, eligibility and numbers check out
+case_218  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_219  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_221  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_222  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_224  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_225  PASS     evidence, eligibility and numbers check out
+case_226  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_227  PASS     evidence, eligibility and numbers check out
+case_228  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_229  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_231  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_232  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_233  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_234  PASS     evidence, eligibility and numbers check out
+case_235  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_236  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_237  PASS     evidence, eligibility and numbers check out
+case_238  PASS     evidence, eligibility and numbers check out
+case_240  PASS     evidence, eligibility and numbers check out
+case_241  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_242  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_243  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_244  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_245  PASS     evidence, eligibility and numbers check out
+case_246  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_247  PASS     evidence, eligibility and numbers check out
+case_249  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_250  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_251  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_253  PASS     evidence, eligibility and numbers check out
+case_254  PASS     evidence, eligibility and numbers check out
+case_255  PASS     evidence, eligibility and numbers check out
+case_256  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_257  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_258  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_260  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_261  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_263  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_264  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_265  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_266  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_267  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_268  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_270  PASS     evidence, eligibility and numbers check out
+case_272  PASS     evidence, eligibility and numbers check out
+case_273  PASS     evidence, eligibility and numbers check out
+case_274  PASS     evidence, eligibility and numbers check out
+case_275  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_276  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_277  PASS     evidence, eligibility and numbers check out
+case_281  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_282  PASS     evidence, eligibility and numbers check out
+case_283  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_285  PASS     evidence, eligibility and numbers check out
+case_287  PASS     evidence, eligibility and numbers check out
+case_288  PASS     evidence, eligibility and numbers check out
+case_289  PASS     evidence, eligibility and numbers check out
+case_290  PASS     evidence, eligibility and numbers check out
+case_291  PASS     evidence, eligibility and numbers check out
+case_293  PASS     evidence, eligibility and numbers check out
+case_294  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_295  PASS     evidence, eligibility and numbers check out
+case_296  PASS     evidence, eligibility and numbers check out
+case_297  PASS     evidence, eligibility and numbers check out
+case_298  PASS     evidence, eligibility and numbers check out
+case_299  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_300  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_302  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_303  PASS     evidence, eligibility and numbers check out
+case_304  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_305  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_306  PASS     evidence, eligibility and numbers check out
+case_307  PASS     evidence, eligibility and numbers check out
+case_308  PASS     evidence, eligibility and numbers check out
+case_309  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_311  PASS     evidence, eligibility and numbers check out
+case_312  PASS     evidence, eligibility and numbers check out
+case_313  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_314  PASS     evidence, eligibility and numbers check out
+case_315  PASS     evidence, eligibility and numbers check out
+case_316  PASS     evidence, eligibility and numbers check out
+case_317  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_318  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_319  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_320  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_322  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_323  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_325  PASS     evidence, eligibility and numbers check out
+case_326  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_327  PASS     evidence, eligibility and numbers check out
+case_328  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_329  PASS     evidence, eligibility and numbers check out
+case_330  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_331  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_332  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_333  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_334  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_335  PASS     evidence, eligibility and numbers check out
+case_336  PASS     evidence, eligibility and numbers check out
+case_337  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_339  PASS     evidence, eligibility and numbers check out
+case_340  PASS     evidence, eligibility and numbers check out
+case_342  PASS     evidence, eligibility and numbers check out
+case_343  PASS     evidence, eligibility and numbers check out
+case_346  PASS     evidence, eligibility and numbers check out
+case_347  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_348  PASS     evidence, eligibility and numbers check out
+case_349  PASS     evidence, eligibility and numbers check out
+case_350  PASS     evidence, eligibility and numbers check out
+case_351  PASS     evidence, eligibility and numbers check out
+case_352  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_353  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_354  PASS     evidence, eligibility and numbers check out
+case_355  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_358  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_359  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_360  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_361  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_362  PASS     evidence, eligibility and numbers check out
+case_364  PASS     evidence, eligibility and numbers check out
+case_365  PASS     evidence, eligibility and numbers check out
+case_366  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_367  PASS     evidence, eligibility and numbers check out
+case_370  PASS     evidence, eligibility and numbers check out
+case_371  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_372  PASS     evidence, eligibility and numbers check out
+case_374  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_375  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_376  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_377  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_378  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_379  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_380  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_382  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_383  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_384  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_385  PASS     evidence, eligibility and numbers check out
+case_386  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_387  PASS     evidence, eligibility and numbers check out
+case_388  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_389  PASS     evidence, eligibility and numbers check out
+case_390  PASS     evidence, eligibility and numbers check out
+case_391  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_392  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_393  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_394  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_395  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_396  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_397  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_398  PASS     evidence, eligibility and numbers check out
+case_399  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_400  PASS     evidence, eligibility and numbers check out
+case_401  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_402  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_404  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_406  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_407  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_408  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_409  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_411  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_412  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_413  PASS     evidence, eligibility and numbers check out
+case_414  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_415  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_416  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_417  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_418  PASS     evidence, eligibility and numbers check out
+case_419  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_421  PASS     evidence, eligibility and numbers check out
+case_422  PASS     evidence, eligibility and numbers check out
+case_423  PASS     evidence, eligibility and numbers check out
+case_424  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_425  PASS     evidence, eligibility and numbers check out
+case_426  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_427  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_429  WARN     no allocation (no worked sample to compare); question asks for a test or creative change; needs the text stage (S5), not built yet
+case_430  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_431  PASS     evidence, eligibility and numbers check out
+case_432  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_433  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_434  PASS     evidence, eligibility and numbers check out
+case_435  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_436  PASS     evidence, eligibility and numbers check out
+case_437  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_438  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_440  PASS     evidence, eligibility and numbers check out
+case_441  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_442  PASS     evidence, eligibility and numbers check out
+case_443  PASS     evidence, eligibility and numbers check out
+case_444  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_446  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_447  PASS     evidence, eligibility and numbers check out
+case_448  PASS     evidence, eligibility and numbers check out
+case_449  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_450  PASS     evidence, eligibility and numbers check out
+case_451  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_452  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_453  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_454  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_455  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_456  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_457  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_458  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_459  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_460  PASS     evidence, eligibility and numbers check out
+case_461  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_462  PASS     evidence, eligibility and numbers check out
+case_463  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_464  PASS     evidence, eligibility and numbers check out
+case_465  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_466  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_467  PASS     evidence, eligibility and numbers check out
+case_468  PASS     evidence, eligibility and numbers check out
+case_469  PASS     evidence, eligibility and numbers check out
+case_470  WARN     no allocation (no worked sample to compare)
+case_471  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_472  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_473  PASS     evidence, eligibility and numbers check out
+case_474  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_477  PASS     evidence, eligibility and numbers check out
+case_479  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_480  PASS     evidence, eligibility and numbers check out
+case_481  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_482  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_483  PASS     evidence, eligibility and numbers check out
+case_484  PASS     evidence, eligibility and numbers check out
+case_485  PASS     evidence, eligibility and numbers check out
+case_486  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_487  PASS     evidence, eligibility and numbers check out
+case_488  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_490  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_491  PASS     evidence, eligibility and numbers check out
+case_492  PASS     evidence, eligibility and numbers check out
+case_494  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_495  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_497  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_498  PASS     evidence, eligibility and numbers check out
+case_499  PASS     evidence, eligibility and numbers check out
+case_500  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_501  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_502  PASS     evidence, eligibility and numbers check out
+case_503  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_505  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_507  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_510  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_512  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_513  PASS     evidence, eligibility and numbers check out
+case_514  PASS     evidence, eligibility and numbers check out
+case_515  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_516  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_517  PASS     evidence, eligibility and numbers check out
+case_518  PASS     evidence, eligibility and numbers check out
+case_519  PASS     evidence, eligibility and numbers check out
+case_520  PASS     evidence, eligibility and numbers check out
+case_521  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_522  PASS     evidence, eligibility and numbers check out
+case_523  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_525  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_526  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_528  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_529  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_531  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_532  PASS     evidence, eligibility and numbers check out
+case_533  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_534  PASS     evidence, eligibility and numbers check out
+case_535  PASS     evidence, eligibility and numbers check out
+case_536  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_537  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_538  PASS     evidence, eligibility and numbers check out
+case_539  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_541  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_542  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_543  PASS     evidence, eligibility and numbers check out
+case_544  PASS     evidence, eligibility and numbers check out
+case_545  PASS     evidence, eligibility and numbers check out
+case_546  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_547  PASS     evidence, eligibility and numbers check out
+case_548  PASS     evidence, eligibility and numbers check out
+case_550  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_551  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_552  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_553  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_554  PASS     evidence, eligibility and numbers check out
+case_555  PASS     evidence, eligibility and numbers check out
+case_556  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_557  PASS     evidence, eligibility and numbers check out
+case_559  PASS     evidence, eligibility and numbers check out
+case_561  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_562  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_565  PASS     evidence, eligibility and numbers check out
+case_567  PASS     evidence, eligibility and numbers check out
+case_568  PASS     evidence, eligibility and numbers check out
+case_569  PASS     evidence, eligibility and numbers check out
+case_570  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_571  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_572  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_573  PASS     evidence, eligibility and numbers check out
+case_574  PASS     evidence, eligibility and numbers check out
+case_575  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_576  PASS     evidence, eligibility and numbers check out
+case_577  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_578  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_579  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_580  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_581  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_582  PASS     evidence, eligibility and numbers check out
+case_584  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_585  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_586  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_587  PASS     evidence, eligibility and numbers check out
+case_588  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_589  PASS     evidence, eligibility and numbers check out
+case_590  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_591  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_592  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_593  PASS     evidence, eligibility and numbers check out
+case_595  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_596  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_597  PASS     evidence, eligibility and numbers check out
+case_598  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_599  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_600  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_601  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_602  PASS     evidence, eligibility and numbers check out
+case_603  PASS     evidence, eligibility and numbers check out
+case_604  PASS     evidence, eligibility and numbers check out
+case_605  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_606  PASS     evidence, eligibility and numbers check out
+case_607  PASS     evidence, eligibility and numbers check out
+case_608  PASS     evidence, eligibility and numbers check out
+case_609  PASS     evidence, eligibility and numbers check out
+case_610  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_611  PASS     evidence, eligibility and numbers check out
+case_612  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_613  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_614  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_617  PASS     evidence, eligibility and numbers check out
+case_618  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_619  PASS     evidence, eligibility and numbers check out
+case_620  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_621  PASS     evidence, eligibility and numbers check out
+case_622  PASS     evidence, eligibility and numbers check out
+case_624  PASS     evidence, eligibility and numbers check out
+case_625  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_626  PASS     evidence, eligibility and numbers check out
+case_627  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_628  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_629  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_631  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_632  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_634  PASS     evidence, eligibility and numbers check out
+case_635  PASS     evidence, eligibility and numbers check out
+case_638  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_639  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_640  PASS     evidence, eligibility and numbers check out
+case_641  PASS     evidence, eligibility and numbers check out
+case_642  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+case_643  PENDING  question asks for a test or creative change; needs the text stage (S5), not built yet
+TOTAL cases 500: PASS 209, PENDING 289, WARN 2, FAIL 0; requests with no row: 0

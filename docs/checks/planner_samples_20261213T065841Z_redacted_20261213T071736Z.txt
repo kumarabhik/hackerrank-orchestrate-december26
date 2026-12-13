@@ -1,0 +1,11 @@
+clock (UTC): 2026-12-13T06:58:41Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+daily cap 200 (default); live calls today so far 43; left today 157; pacing 30/min (default)
+gate verdicts: gate_verdicts_20261213T064935Z.json (0 sample pairs)
+planner live-call cap for this run: 40; attempts per case: 3
+   case_01   s4=failed planner=fallback attempts=3 live=3 reasons=[['rationale is 316 characters (at most 300)'], ['numbers not in the context or the request: [100]'], 'ProviderCallError: groq: RateLimitError after 1 attempt(s): ']
+   case_02   s4=no_signal planner=call_failed attempts=3 live=3 reasons=['ProviderCallError: groq: RateLimitError after 1 attempt(s): ', 'ProviderCallError: groq: RateLimitError after 1 attempt(s): ', 'ProviderCallError: groq: RateLimitError after 1 attempt(s): ']
+
+live calls (planner): 6 (cap 40); S4 cache-only: {'requests': 2, 'with_signal': 1, 'ok': 0, 'failed': ['case_01'], 'live_calls': 0, 'cache_hits': 0, 'rejected_values': 0}
+STOP at case_02: call_failed (ProviderCallError: groq: RateLimitError after 1 attempt(s): Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `<redacted-org>). Cases done are cached; resume with: python -B -I docs/checks/planner_samples_run.py --cap 40

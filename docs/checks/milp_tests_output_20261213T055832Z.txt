@@ -1,0 +1,18 @@
+test_cap_of_zero_allocates_nothing (test_milp.SharedCapConstraint.test_cap_of_zero_allocates_nothing) ... ok
+test_cap_only_binds_the_named_ads (test_milp.SharedCapConstraint.test_cap_only_binds_the_named_ads) ... ok
+test_cap_works_with_an_all_or_nothing_row (test_milp.SharedCapConstraint.test_cap_works_with_an_all_or_nothing_row) ... ok
+test_plan_exactly_at_the_cap_is_accepted (test_milp.SharedCapConstraint.test_plan_exactly_at_the_cap_is_accepted) ... ok
+test_plan_over_the_cap_is_reduced_to_fit (test_milp.SharedCapConstraint.test_plan_over_the_cap_is_reduced_to_fit) ... ok
+test_plan_under_the_cap_is_unchanged (test_milp.SharedCapConstraint.test_plan_under_the_cap_is_unchanged) ... ok
+test_cap_in_force_at_as_of (test_milp.TextCapParser.test_cap_in_force_at_as_of) ... ok
+test_cap_without_coverage_is_not_guessed (test_milp.TextCapParser.test_cap_without_coverage_is_not_guessed) ... ok
+test_no_cap_sentence_gives_none (test_milp.TextCapParser.test_no_cap_sentence_gives_none) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.025s
+
+OK
+  cap 0 -> ([], 140)
+  over cap: free ([('ad_1', 'scope_1', 70.0), ('ad_2', 'scope_2', 70.0)], 0.0); cap 110 -> ([('ad_1', 'scope_1', 70.0), ('ad_2', 'scope_2', 40.0)], 30.0) (total 110)
+
+  under cap 130, budget 100: free ([('ad_1', 'scope_1', 70.0), ('ad_2', 'scope_2', 30.0)], 0.0) capped ([('ad_1', 'scope_1', 70.0), ('ad_2', 'scope_2', 30.0)], 0.0)

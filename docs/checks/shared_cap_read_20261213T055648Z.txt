@@ -1,0 +1,210 @@
+clock (UTC): 2026-12-13T05:56:48Z
+scored requests with a shared-cap sentence: 18
+
+== STEP 1. Shared-cap sentences (as written)
+   case_82   effective 2026-09-29  amount $133  (was)  | The shared cap published and effective on 2026-09-29 was $133.
+   case_82   effective 2026-10-05  amount $110  (is)  | The shared cap published and effective on 2026-10-05 is $110.
+   case_143  effective 2026-01-28  amount $153  (was)  | The shared cap published and effective on 2026-01-28 was $153.
+   case_143  effective 2026-02-03  amount $145  (is)  | The shared cap published and effective on 2026-02-03 is $145.
+   case_165  effective 2026-09-29  amount $133  (was)  | The shared cap published and effective on 2026-09-29 was $133.
+   case_165  effective 2026-10-05  amount $125  (is)  | The shared cap published and effective on 2026-10-05 is $125.
+   case_207  effective 2026-08-18  amount $128  (was)  | The shared cap published and effective on 2026-08-18 was $128.
+   case_207  effective 2026-08-24  amount $105  (is)  | The shared cap published and effective on 2026-08-24 is $105.
+   case_221  effective 2026-11-04  amount $138  (was)  | The shared cap published and effective on 2026-11-04 was $138.
+   case_221  effective 2026-11-10  amount $115  (is)  | The shared cap published and effective on 2026-11-10 is $115.
+   case_264  effective 2026-02-11  amount $148  (was)  | The shared cap published and effective on 2026-02-11 was $148.
+   case_264  effective 2026-02-17  amount $140  (is)  | The shared cap published and effective on 2026-02-17 is $140.
+   case_332  effective 2026-08-12  amount $128  (was)  | The shared cap published and effective on 2026-08-12 was $128.
+   case_332  effective 2026-08-18  amount $105  (is)  | The shared cap published and effective on 2026-08-18 is $105.
+   case_333  effective 2026-05-12  amount $158  (was)  | The shared cap published and effective on 2026-05-12 was $158.
+   case_333  effective 2026-05-18  amount $135  (is)  | The shared cap published and effective on 2026-05-18 is $135.
+   case_375  effective 2026-01-28  amount $153  (was)  | The shared cap published and effective on 2026-01-28 was $153.
+   case_375  effective 2026-02-03  amount $130  (is)  | The shared cap published and effective on 2026-02-03 is $130.
+   case_383  effective 2026-11-10  amount $128  (was)  | The shared cap published and effective on 2026-11-10 was $128.
+   case_383  effective 2026-11-16  amount $120  (is)  | The shared cap published and effective on 2026-11-16 is $120.
+   case_386  effective 2026-10-14  amount $148  (was)  | The shared cap published and effective on 2026-10-14 was $148.
+   case_386  effective 2026-10-20  amount $140  (is)  | The shared cap published and effective on 2026-10-20 is $140.
+   case_392  effective 2026-02-11  amount $148  (was)  | The shared cap published and effective on 2026-02-11 was $148.
+   case_392  effective 2026-02-17  amount $125  (is)  | The shared cap published and effective on 2026-02-17 is $125.
+   case_401  effective 2026-08-12  amount $128  (was)  | The shared cap published and effective on 2026-08-12 was $128.
+   case_401  effective 2026-08-18  amount $120  (is)  | The shared cap published and effective on 2026-08-18 is $120.
+   case_416  effective 2026-10-14  amount $148  (was)  | The shared cap published and effective on 2026-10-14 was $148.
+   case_416  effective 2026-10-20  amount $125  (is)  | The shared cap published and effective on 2026-10-20 is $125.
+   case_495  effective 2026-08-18  amount $128  (was)  | The shared cap published and effective on 2026-08-18 was $128.
+   case_495  effective 2026-08-24  amount $120  (is)  | The shared cap published and effective on 2026-08-24 is $120.
+   case_500  effective 2026-11-04  amount $138  (was)  | The shared cap published and effective on 2026-11-04 was $138.
+   case_500  effective 2026-11-10  amount $130  (is)  | The shared cap published and effective on 2026-11-10 is $130.
+   case_515  effective 2026-05-12  amount $158  (was)  | The shared cap published and effective on 2026-05-12 was $158.
+   case_515  effective 2026-05-18  amount $150  (is)  | The shared cap published and effective on 2026-05-18 is $150.
+   case_523  effective 2026-11-10  amount $128  (was)  | The shared cap published and effective on 2026-11-10 was $128.
+   case_523  effective 2026-11-16  amount $105  (is)  | The shared cap published and effective on 2026-11-16 is $105.
+
+== STEP 2. Scopes covered and the sentences that say how the cap applies
+
+   case_82 scopes: 2
+      scope_1381(US/Northeast/LinkedIn/linkedin_feed; eligible=1; max_spend=125.0)
+      scope_1382(US/West Coast/LinkedIn/linkedin_feed; eligible=1; max_spend=125.0)
+      question: The client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $110. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.
+      scope sentence: The shared cap covers ad_135 and ad_136 together.
+      scope sentence: The shared cap published and effective on 2026-09-29 was $133.
+      scope sentence: The shared cap published and effective on 2026-10-05 is $110.
+
+   case_143 scopes: 2
+      scope_1385(US/Northeast/YouTube/youtube_in_feed; eligible=1; max_spend=110.0)
+      scope_1386(US/West Coast/YouTube/youtube_in_feed; eligible=1; max_spend=90.0)
+      question: The client has $145 left. How many dollars can go into next week’s budget to support verified first published working projects, and how would you test the second variant later? The shared cap covers ad_113 and ad_114 together. The shared cap published and effective on 2026-01-28 was $153. The shared cap published and effective on 2026-02-03 is $145. The draft creative question is ‘when should the workflow check appear in the ad?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one first published project per builder after its URL and prescribed workflow are verified.
+      scope sentence: The shared cap covers ad_113 and ad_114 together.
+      scope sentence: The shared cap published and effective on 2026-01-28 was $153.
+      scope sentence: The shared cap published and effective on 2026-02-03 is $145.
+
+   case_165 scopes: 2
+      scope_1388(US/Northeast/LinkedIn/linkedin_feed; eligible=1; max_spend=125.0)
+      scope_1389(US/West Coast/LinkedIn/linkedin_feed; eligible=1; max_spend=125.0)
+      question: The client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $125. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.
+      scope sentence: The shared cap covers ad_135 and ad_136 together.
+      scope sentence: The shared cap published and effective on 2026-09-29 was $133.
+      scope sentence: The shared cap published and effective on 2026-10-05 is $125.
+
+   case_207 scopes: 2
+      scope_1394(US/Texas/LinkedIn/linkedin_feed; eligible=1; max_spend=105.0)
+      scope_1395(US/New York/LinkedIn/linkedin_feed; eligible=1; max_spend=85.0)
+      question: The client has $120 left. How many dollars can go into next week’s budget to support verified first sandbox campaigns published, and how would you test the second variant later? The shared cap covers ad_131 and ad_132 together. The shared cap published and effective on 2026-08-18 was $128. The shared cap published and effective on 2026-08-24 is $105. The draft creative question is ‘should the draft-to-publish step appear before the high-level benefit?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each eligible organization once when its first campaign is verified as published in the sandbox.
+      scope sentence: The shared cap covers ad_131 and ad_132 together.
+      scope sentence: The shared cap published and effective on 2026-08-18 was $128.
+      scope sentence: The shared cap published and effective on 2026-08-24 is $105.
+      scope sentence: Count each eligible organization once when its first campaign is verified as published in the sandbox.
+
+   case_221 scopes: 2
+      scope_1396(US/Northeast/YouTube/youtube_in_feed; eligible=1; max_spend=90.0)
+      scope_1397(US/West Coast/YouTube/youtube_in_feed; eligible=1; max_spend=75.0)
+      question: The client has $130 left. How many dollars can go into next week’s budget to support first verified assigned workflows after install, and how would you test the second variant later? The shared cap covers ad_139 and ad_140 together. The shared cap published and effective on 2026-11-04 was $138. The shared cap published and effective on 2026-11-10 is $115. The draft creative question is ‘can a result verification cue improve completed practice runs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first assigned workflow after an attributed new install if its output matches the expected result.
+      scope sentence: The shared cap covers ad_139 and ad_140 together.
+      scope sentence: The shared cap published and effective on 2026-11-04 was $138.
+      scope sentence: The shared cap published and effective on 2026-11-10 is $115.
+
+   case_264 scopes: 2
+      scope_1400(US/United States/LinkedIn/linkedin_feed; eligible=1; max_spend=115.0)
+      scope_1401(CA/Canada/LinkedIn/linkedin_feed; eligible=1; max_spend=140.0)
+      question: The client has $140 left. How many dollars can go into next week’s budget to support unique intended PDF downloads, and how would you test the second variant later? The shared cap covers ad_24 and ad_25 together. The shared cap published and effective on 2026-02-11 was $148. The shared cap published and effective on 2026-02-17 is $140. The draft creative question is ‘could finance-specific examples make the right guide easier to recognize?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.
+      scope sentence: The shared cap covers ad_24 and ad_25 together.
+      scope sentence: The shared cap published and effective on 2026-02-11 was $148.
+      scope sentence: The shared cap published and effective on 2026-02-17 is $140.
+
+   case_332 scopes: 2
+      scope_1411(US/Northeast/Facebook/facebook_feed; eligible=1; max_spend=120.0)
+      scope_1412(US/West Coast/Facebook/facebook_feed; eligible=1; max_spend=85.0)
+      question: The client has $120 left. How many dollars can go into next week’s budget to support unique confirmed AI factory guide downloads, and how would you test the second variant later? The shared cap covers ad_46 and ad_47 together. The shared cap published and effective on 2026-08-12 was $128. The shared cap published and effective on 2026-08-18 is $105. The draft creative question is ‘should the sizing guide show its audience more explicitly?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.
+      scope sentence: The shared cap covers ad_46 and ad_47 together.
+      scope sentence: The shared cap published and effective on 2026-08-12 was $128.
+      scope sentence: The shared cap published and effective on 2026-08-18 is $105.
+
+   case_333 scopes: 2
+      scope_1413(IN/Parbhani/Google Ads/google_display; eligible=1; max_spend=None)
+      scope_1414(IN/Nashik/Google Ads/google_display; eligible=1; max_spend=150.0)
+      question: The client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $135. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.
+      scope sentence: The shared cap covers ad_72 and ad_71 together.
+      scope sentence: The shared cap published and effective on 2026-05-12 was $158.
+      scope sentence: The shared cap published and effective on 2026-05-18 is $135.
+
+   case_375 scopes: 2
+      scope_1415(US/Northeast/YouTube/youtube_in_feed; eligible=1; max_spend=110.0)
+      scope_1416(US/West Coast/YouTube/youtube_in_feed; eligible=1; max_spend=90.0)
+      question: The client has $145 left. How many dollars can go into next week’s budget to support verified first published working projects, and how would you test the second variant later? The shared cap covers ad_113 and ad_114 together. The shared cap published and effective on 2026-01-28 was $153. The shared cap published and effective on 2026-02-03 is $130. The draft creative question is ‘when should the workflow check appear in the ad?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one first published project per builder after its URL and prescribed workflow are verified.
+      scope sentence: The shared cap covers ad_113 and ad_114 together.
+      scope sentence: The shared cap published and effective on 2026-01-28 was $153.
+      scope sentence: The shared cap published and effective on 2026-02-03 is $130.
+
+   case_383 scopes: 2
+      scope_1417(IN/Hyderabad/Facebook/facebook_feed; eligible=1; max_spend=120.0)
+      scope_1418(IN/Pune/Facebook/facebook_feed; eligible=1; max_spend=120.0)
+      question: The client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $120. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.
+      scope sentence: The shared cap covers ad_85 and ad_86 together.
+      scope sentence: The shared cap published and effective on 2026-11-10 was $128.
+      scope sentence: The shared cap published and effective on 2026-11-16 is $120.
+
+   case_386 scopes: 2
+      scope_1419(US/US Eastern/Facebook/facebook_feed; eligible=1; max_spend=None)
+      scope_1420(US/US Pacific/Facebook/facebook_feed; eligible=1; max_spend=None)
+      question: The client has $140 left. How many dollars can go into next week’s budget to support first completed assigned test-mode checkouts, and how would you test the second variant later? The shared cap covers ad_107 and ad_108 together. The shared cap published and effective on 2026-10-14 was $148. The shared cap published and effective on 2026-10-20 is $140. The draft creative question is ‘should test mode be shown before the first payment interaction?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.
+      scope sentence: The shared cap covers ad_107 and ad_108 together.
+      scope sentence: The shared cap published and effective on 2026-10-14 was $148.
+      scope sentence: The shared cap published and effective on 2026-10-20 is $140.
+
+   case_392 scopes: 2
+      scope_1421(US/United States/LinkedIn/linkedin_feed; eligible=1; max_spend=115.0)
+      scope_1422(CA/Canada/LinkedIn/linkedin_feed; eligible=1; max_spend=140.0)
+      question: The client has $140 left. How many dollars can go into next week’s budget to support unique intended PDF downloads, and how would you test the second variant later? The shared cap covers ad_24 and ad_25 together. The shared cap published and effective on 2026-02-11 was $148. The shared cap published and effective on 2026-02-17 is $125. The draft creative question is ‘could finance-specific examples make the right guide easier to recognize?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.
+      scope sentence: The shared cap covers ad_24 and ad_25 together.
+      scope sentence: The shared cap published and effective on 2026-02-11 was $148.
+      scope sentence: The shared cap published and effective on 2026-02-17 is $125.
+
+   case_401 scopes: 2
+      scope_1423(US/Northeast/Facebook/facebook_feed; eligible=1; max_spend=120.0)
+      scope_1424(US/West Coast/Facebook/facebook_feed; eligible=1; max_spend=85.0)
+      question: The client has $120 left. How many dollars can go into next week’s budget to support unique confirmed AI factory guide downloads, and how would you test the second variant later? The shared cap covers ad_46 and ad_47 together. The shared cap published and effective on 2026-08-12 was $128. The shared cap published and effective on 2026-08-18 is $120. The draft creative question is ‘should the sizing guide show its audience more explicitly?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.
+      scope sentence: The shared cap covers ad_46 and ad_47 together.
+      scope sentence: The shared cap published and effective on 2026-08-12 was $128.
+      scope sentence: The shared cap published and effective on 2026-08-18 is $120.
+
+   case_416 scopes: 2
+      scope_1429(US/US Eastern/Facebook/facebook_feed; eligible=1; max_spend=None)
+      scope_1430(US/US Pacific/Facebook/facebook_feed; eligible=1; max_spend=None)
+      question: The client has $140 left. How many dollars can go into next week’s budget to support first completed assigned test-mode checkouts, and how would you test the second variant later? The shared cap covers ad_107 and ad_108 together. The shared cap published and effective on 2026-10-14 was $148. The shared cap published and effective on 2026-10-20 is $125. The draft creative question is ‘should test mode be shown before the first payment interaction?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.
+      scope sentence: The shared cap covers ad_107 and ad_108 together.
+      scope sentence: The shared cap published and effective on 2026-10-14 was $148.
+      scope sentence: The shared cap published and effective on 2026-10-20 is $125.
+
+   case_495 scopes: 2
+      scope_1433(US/Texas/LinkedIn/linkedin_feed; eligible=1; max_spend=105.0)
+      scope_1434(US/New York/LinkedIn/linkedin_feed; eligible=1; max_spend=85.0)
+      question: The client has $120 left. How many dollars can go into next week’s budget to support verified first sandbox campaigns published, and how would you test the second variant later? The shared cap covers ad_131 and ad_132 together. The shared cap published and effective on 2026-08-18 was $128. The shared cap published and effective on 2026-08-24 is $120. The draft creative question is ‘should the draft-to-publish step appear before the high-level benefit?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each eligible organization once when its first campaign is verified as published in the sandbox.
+      scope sentence: The shared cap covers ad_131 and ad_132 together.
+      scope sentence: The shared cap published and effective on 2026-08-18 was $128.
+      scope sentence: The shared cap published and effective on 2026-08-24 is $120.
+      scope sentence: Count each eligible organization once when its first campaign is verified as published in the sandbox.
+
+   case_500 scopes: 2
+      scope_1435(US/Northeast/YouTube/youtube_in_feed; eligible=1; max_spend=90.0)
+      scope_1436(US/West Coast/YouTube/youtube_in_feed; eligible=1; max_spend=75.0)
+      question: The client has $130 left. How many dollars can go into next week’s budget to support first verified assigned workflows after install, and how would you test the second variant later? The shared cap covers ad_139 and ad_140 together. The shared cap published and effective on 2026-11-04 was $138. The shared cap published and effective on 2026-11-10 is $130. The draft creative question is ‘can a result verification cue improve completed practice runs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first assigned workflow after an attributed new install if its output matches the expected result.
+      scope sentence: The shared cap covers ad_139 and ad_140 together.
+      scope sentence: The shared cap published and effective on 2026-11-04 was $138.
+      scope sentence: The shared cap published and effective on 2026-11-10 is $130.
+
+   case_515 scopes: 2
+      scope_1437(IN/Parbhani/Google Ads/google_display; eligible=1; max_spend=None)
+      scope_1438(IN/Nashik/Google Ads/google_display; eligible=1; max_spend=150.0)
+      question: The client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $150. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.
+      scope sentence: The shared cap covers ad_72 and ad_71 together.
+      scope sentence: The shared cap published and effective on 2026-05-12 was $158.
+      scope sentence: The shared cap published and effective on 2026-05-18 is $150.
+
+   case_523 scopes: 2
+      scope_1439(IN/Hyderabad/Facebook/facebook_feed; eligible=1; max_spend=120.0)
+      scope_1440(IN/Pune/Facebook/facebook_feed; eligible=1; max_spend=120.0)
+      question: The client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $105. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.
+      scope sentence: The shared cap covers ad_85 and ad_86 together.
+      scope sentence: The shared cap published and effective on 2026-11-10 was $128.
+      scope sentence: The shared cap published and effective on 2026-11-16 is $105.
+
+== STEP 3. In force at as_of (latest cap sentence with effective date <= as_of)
+   case_id   as_of      cap sentences (date, amount)                 in force at as_of
+   case_82   2026-10-06 [('2026-09-29', 133.0), ('2026-10-05', 110.0)] yes: $110 (effective 2026-10-05)
+   case_143  2026-02-04 [('2026-01-28', 153.0), ('2026-02-03', 145.0)] yes: $145 (effective 2026-02-03)
+   case_165  2026-10-06 [('2026-09-29', 133.0), ('2026-10-05', 125.0)] yes: $125 (effective 2026-10-05)
+   case_207  2026-08-25 [('2026-08-18', 128.0), ('2026-08-24', 105.0)] yes: $105 (effective 2026-08-24)
+   case_221  2026-11-11 [('2026-11-04', 138.0), ('2026-11-10', 115.0)] yes: $115 (effective 2026-11-10)
+   case_264  2026-02-18 [('2026-02-11', 148.0), ('2026-02-17', 140.0)] yes: $140 (effective 2026-02-17)
+   case_332  2026-08-19 [('2026-08-12', 128.0), ('2026-08-18', 105.0)] yes: $105 (effective 2026-08-18)
+   case_333  2026-05-19 [('2026-05-12', 158.0), ('2026-05-18', 135.0)] yes: $135 (effective 2026-05-18)
+   case_375  2026-02-04 [('2026-01-28', 153.0), ('2026-02-03', 130.0)] yes: $130 (effective 2026-02-03)
+   case_383  2026-11-17 [('2026-11-10', 128.0), ('2026-11-16', 120.0)] yes: $120 (effective 2026-11-16)
+   case_386  2026-10-21 [('2026-10-14', 148.0), ('2026-10-20', 140.0)] yes: $140 (effective 2026-10-20)
+   case_392  2026-02-18 [('2026-02-11', 148.0), ('2026-02-17', 125.0)] yes: $125 (effective 2026-02-17)
+   case_401  2026-08-19 [('2026-08-12', 128.0), ('2026-08-18', 120.0)] yes: $120 (effective 2026-08-18)
+   case_416  2026-10-21 [('2026-10-14', 148.0), ('2026-10-20', 125.0)] yes: $125 (effective 2026-10-20)
+   case_495  2026-08-25 [('2026-08-18', 128.0), ('2026-08-24', 120.0)] yes: $120 (effective 2026-08-24)
+   case_500  2026-11-11 [('2026-11-04', 138.0), ('2026-11-10', 130.0)] yes: $130 (effective 2026-11-10)
+   case_515  2026-05-19 [('2026-05-12', 158.0), ('2026-05-18', 150.0)] yes: $150 (effective 2026-05-18)
+   case_523  2026-11-17 [('2026-11-10', 128.0), ('2026-11-16', 105.0)] yes: $105 (effective 2026-11-16)
+requests with a cap in force at as_of: 18 of 18

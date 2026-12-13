@@ -1,0 +1,36 @@
+clock (UTC): 2026-12-13T10:25:22Z
+GROQ_API_KEY: set / .env
+GROQ_TEXT_MODEL: set / .env
+daily cap 200 (default); live calls today so far 126; left today 74; pacing 30/min (default)
+gate verdicts: gate_verdicts_20261213T064935Z.json (0 sample pairs)
+token pacing: 8000 tokens per minute (GROQ_TPM default); planner max_tokens 1500
+live-call cap for this run: 30 (S4 7, planner 23); planner attempts per case: 3 (a 429 is waited out and does not count)
+   case_29   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_30   s4=ok planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['I13 the question asks for a test, but comparisons has no proposed test']]
+   case_31   s4=ok planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[["comparisons[0] analyzed comparison_id 'cohort_cmp_1' is not a completed comparison in the context"]]
+   case_32   s4=ok planner=fallback attempts=3 live=3 finish=['stop', 'stop', 'stop'] reasons=[['I13 the question asks for a test, but comparisons has no proposed test'], ['numbers not in the context, the request or the derived list: [28]'], ['I13 the question asks for a test, but comparisons has no proposed test']]
+   case_33   s4=ok planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_34   s4=ok planner=ok attempts=2 live=2 finish=['stop', 'stop'] reasons=[['I13 the question asks for a test, but comparisons has no proposed test']]
+   case_35   s4=no_signal planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_636  s4=ok(cache) planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+   case_637  s4=ok planner=ok attempts=1 live=1 finish=['stop'] reasons=[]
+
+live calls: S4 6, planner 14, total 20 (cap 30); S4: {'requests': 9, 'with_signal': 7, 'ok': 7, 'failed': [], 'live_calls': 6, 'cache_hits': 1, 'rejected_values': 0}
+429 waits: 0 (seconds requested []); token-window waits: 12 (total 573.4 s)
+planner cache hits: 0
+attempts: 14; finish reason length: 0 (cases []); parse failures: 0; rationale-length retries: 0; evidence refs dropped for unknown ids: 1
+planner status: {'ok': 8, 'fallback': 1}; failed cases (three-failure rule): []; fallbacks: ['case_32']
+decision cells unchanged vs the writer row: 9/9
+validator I1-I11 failures: 1 {'I13_requested_test_present': 1}
+evaluator verdicts: {'PASS': 2, 'PENDING': 7}
+sample allocations: 9/9
+   comparisons | proposed: 5
+   comparisons_json | worked empty, we have: 0
+   comparisons_json | worked has, we do not: 1
+   comparisons_json | worked has, we have: 5
+   creative_recommendations_json | worked empty, we have: 0
+   creative_recommendations_json | worked has, we do not: 6
+   creative_recommendations_json | worked has, we have: 0
+rows written: planner_samples_20261213T102522Z.csv; traces: code/traces/runs/20261213T102522Z (9 files)
+
+written: docs/checks/planner_samples_20261213T102522Z.txt
